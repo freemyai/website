@@ -7,7 +7,7 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-11-16T09:44:56.394Z",
-      "last_checked_at": "2026-11-28T10:09:00+08:00",
+      "last_checked_at": "2026-12-01T10:01:42+08:00",
       "reason": "本机自动浏览器先前出现加载或截图超时。11月28日的独立 Chrome 已正常渲染三维菜单并出现界面变化；尚未确认完整体验或本机表现，不判定失效，保留待核验。",
       "evidence": [
         {
@@ -49,11 +49,16 @@
           "checked_at": "2026-11-28T10:09:00+08:00",
           "method": "independent_chrome_recheck",
           "observation": "Grok 独立 Chrome 环境（非本机）10:08–10:09 渲染三维菜单并验证切换界面，HTTP 200；未验证完整体验。报告 freemy-availability-20261128-three，加载与交互后两图文件及 SHA256 核验匹配。"
+        },
+        {
+          "checked_at": "2026-12-01T10:01:42+08:00",
+          "method": "full_inventory_http_get_and_recheck",
+          "observation": "10:00:16 和 10:01:42 普通 GET 均 HTTP 200、标题正常；尚不代表完整体验。本轮独立浏览器复查已派发，尚未取得交付证据，保持待核验。"
         }
       ],
       "action": "保留上架并继续复查",
-      "independent_review_request_id": "freemy-availability-20261128-three",
-      "independent_review_status": "completed_partial_interaction_verified"
+      "independent_review_request_id": "freemy-availability-20261201-four",
+      "independent_review_status": "pending_delivery"
     },
     {
       "work_id": "koi-pond",
@@ -61,7 +66,7 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-11-16T09:50:14.962Z",
-      "last_checked_at": "2026-11-28T10:12:00+08:00",
+      "last_checked_at": "2026-12-01T10:01:42+08:00",
       "reason": "11月28日独立 Chrome 可用 WebGL，原站页面及依赖 HTTP 200，但池塘长时间停在 Ready，未渲染或交互。疑似应用问题，仍不能排除设备渲染停滞；本机浏览连接故障，待另一正常浏览环境确认，不直接判为失效。",
       "evidence": [
         {
@@ -108,20 +113,25 @@
           "checked_at": "2026-11-28T10:12:00+08:00",
           "method": "independent_chrome_recheck",
           "observation": "Grok 独立 Chrome 环境 WebGL 可用，主页面及依赖 HTTP 200；10:10–10:12 由 Compiling shaders 进入 Ready，持续超过一分钟仍无池塘场景，无法完成互动。报告 freemy-availability-20261128-three，两张实拍图及 SHA256 已核验；无明确控制台错误，仍留环境限制不确定性。"
+        },
+        {
+          "checked_at": "2026-12-01T10:01:42+08:00",
+          "method": "full_inventory_http_get_and_recheck",
+          "observation": "10:00:25 和 10:01:42 普通 GET 均 HTTP 200，标题和导览正常；尚未确认场景渲染或互动。本轮独立复查等待交付，保留待核验。"
         }
       ],
       "action": "保留上架并继续复查",
-      "independent_review_request_id": "freemy-availability-20261128-three",
-      "independent_review_status": "completed_unresolved_rendering"
+      "independent_review_request_id": "freemy-availability-20261201-four",
+      "independent_review_status": "pending_delivery"
     },
     {
       "work_id": "inference-lab",
       "original_url": "https://sglang-learning.vercel.app/",
       "previous_editorial_status": "published",
-      "status": "unavailable",
+      "status": "recovered_pending_review",
       "first_detected_at": "2026-11-25T09:58:59+08:00",
-      "last_checked_at": "2026-11-28T10:12:00+08:00",
-      "reason": "原站重复请求返回 HTTP 402，Vercel 明确标记 DEPLOYMENT_DISABLED；真实桌面浏览器也显示 Deployment Paused / This deployment is temporarily paused，未提供课程体验。现阶段确认原站暂停，保留原始资料和双语短链，等待恢复复审；暂停原因未知。",
+      "last_checked_at": "2026-12-01T10:24:57+08:00",
+      "reason": "此前重复 HTTP 402 / DEPLOYMENT_DISABLED 并经桌面浏览器确认暂停；12月1日三次普通 GET 已返回真实课程工作台（HTTP 200），原站部署恢复迹象明确。完整访客互动及上架条件仍待复审，不自动恢复作品推荐。",
       "evidence": [
         {
           "checked_at": "2026-11-25T09:58:59+08:00",
@@ -152,9 +162,72 @@
           "checked_at": "2026-11-28T10:12:00+08:00",
           "method": "independent_chrome_recheck",
           "observation": "Grok 独立 Chrome 在原站仍见官方暂停页，独立 HTTP 402 / DEPLOYMENT_DISABLED，页面说明 This deployment is temporarily paused。报告 freemy-availability-20261128-three，实拍图文件和 SHA256 已核验，未见恢复。"
+        },
+        {
+          "checked_at": "2026-12-01T10:00:35+08:00",
+          "method": "full_inventory_http_get",
+          "observation": "原站 HTTP 200，HTML 标题 Inference Lab · 推理与发现，正文返回课程及学习工作台，不再是暂停页。"
+        },
+        {
+          "checked_at": "2026-12-01T10:24:57+08:00",
+          "method": "delayed_http_confirmation",
+          "observation": "10:01:42 与 10:24:57 普通 GET 再次均 HTTP 200、真实课程标题返回，无 DEPLOYMENT_DISABLED。独立访客浏览复查已派发但报告尚未到达；不声称实际交互已恢复。"
         }
       ],
-      "action": "暂时下架作品推荐、列表和合集，保留原始资料、中英文详情和原分享短链；下轮复查原站，恢复后标为待复审。"
+      "action": "记录原站恢复迹象、待复审。保持作品 verification.availability=unavailable，保留原始资料、中英文详情和原分享短链，不自动恢复推荐、列表或合集。",
+      "independent_review_request_id": "freemy-availability-20261201-four",
+      "independent_review_status": "pending_delivery"
+    },
+    {
+      "work_id": "what-the-water-keeps",
+      "original_url": "https://what-the-water-keeps.vercel.app/",
+      "previous_editorial_status": "published",
+      "status": "unavailable",
+      "first_detected_at": "2026-12-01T10:00:46+08:00",
+      "last_checked_at": "2026-12-01T10:24:57+08:00",
+      "reason": "三次间隔普通 GET 均 HTTP 503 / DEPLOYMENT_PAUSED，明确部署暂停错误页，原站当前无法提供体验。暂停具体原因未知。",
+      "evidence": [
+        {
+          "checked_at": "2026-12-01T10:00:46+08:00",
+          "method": "full_inventory_http_get",
+          "observation": "HTTP 503，x-vercel-error: DEPLOYMENT_PAUSED，HTML 标题 503: SERVICE_UNAVAILABLE，正文明确部署暂停。"
+        },
+        {
+          "checked_at": "2026-12-01T10:01:42+08:00",
+          "method": "ordinary_http_recheck",
+          "observation": "再次普通 GET 仍 HTTP 503 / DEPLOYMENT_PAUSED；Vercel 官方文档 https://vercel.com/docs/errors/deployment_paused 说明此错误表示部署暂停。"
+        },
+        {
+          "checked_at": "2026-12-01T10:24:57+08:00",
+          "method": "delayed_http_confirmation",
+          "observation": "约24分钟后普通 GET 仍确认 HTTP 503，x-vercel-error: DEPLOYMENT_PAUSED，标题 503: SERVICE_UNAVAILABLE。不是单次超时或 WebGL 问题；独立浏览器报告尚未交付。"
+        }
+      ],
+      "action": "暂时下架作品推荐、列表、合集，保留 published、中英文详情、原始资料及原分享短链和历史；后续复查恢复，不能自动恢复上架。",
+      "independent_review_request_id": "freemy-availability-20261201-four",
+      "independent_review_status": "pending_delivery"
+    },
+    {
+      "work_id": "scenario-agent-fps",
+      "original_url": "https://www.scenario.com/explorations/agent-built-aaa-browser-game/",
+      "previous_editorial_status": "published",
+      "status": "pending_verification",
+      "first_detected_at": "2026-12-01T10:00:45+08:00",
+      "last_checked_at": "2026-12-01T10:24:57+08:00",
+      "reason": "普通访问触发 HTTP 429 与网站安全检查，无法区分检测环境限流与真正失效；不是明确的部署暂停。不能据此确认作品不可用。",
+      "evidence": [
+        {
+          "checked_at": "2026-12-01T10:00:45+08:00",
+          "method": "full_inventory_http_get",
+          "observation": "HTTP 429，HTML 标题 Vercel Security Checkpoint。"
+        },
+        {
+          "checked_at": "2026-12-01T10:24:57+08:00",
+          "method": "delayed_http_confirmation",
+          "observation": "等待约24分钟后相同普通 GET 仍 HTTP 429，安全检查页；不绕过、不执行额外互动，也不认定为确定失效。"
+        }
+      ],
+      "action": "记录待核验，保持原上架状态；后续只做普通可用性复查。"
     }
   ]
 }

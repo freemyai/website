@@ -5669,9 +5669,9 @@
     "verification": {
       "level": "interaction_tested",
       "availability": "unavailable",
-      "last_checked_at": "2026-11-25",
-      "note": "2026-11-17：本机桌面 Chrome 切换英文并进入第一课，在交互实验中点击推进请求，界面切至 Tokenize 并高亮相应伪代码；其他课程、AI 助手和手机未测。2026-11-25：原站重复返回 HTTP 402，桌面浏览器确认部署已暂停，暂无法体验。",
-      "note_en": "2026-11-17: Local desktop Chrome switched to English, opened the first lesson and advanced the request to Tokenize, highlighting the corresponding pseudocode. Other lessons, the AI tutor and mobile were not tested. 2026-11-25: Repeated HTTP 402 responses and a desktop browser confirmed the deployment is paused and temporarily unavailable."
+      "last_checked_at": "2026-12-01",
+      "note": "2026-11-17：本机桌面 Chrome 切换英文并进入第一课，在交互实验中点击推进请求，界面切至 Tokenize 并高亮相应伪代码；其他课程、AI 助手和手机未测。2026-11-25：原站重复返回 HTTP 402，桌面浏览器确认部署已暂停。2026-12-01：原站再次返回课程页面，但体验恢复仍待复审，暂不恢复推荐。",
+      "note_en": "2026-11-17: Local desktop Chrome switched to English, opened the first lesson and advanced the request to Tokenize, highlighting the corresponding pseudocode. Other lessons, the AI tutor and mobile were not tested. 2026-11-25: Repeated HTTP 402 responses and a desktop browser confirmed the deployment was paused. 2026-12-01: The course page returned, but recovery of the experience is pending review; recommendations remain disabled."
     },
     "media": {
       "poster": {
@@ -8124,10 +8124,10 @@
     ],
     "verification": {
       "level": "interaction_tested",
-      "availability": "available",
-      "last_checked_at": "2026-11-19",
-      "note": "本机与 Grok Bot 桌面测试点击开船并尝试划行；完整旅程、声音和手机未测试。",
-      "note_en": "Local and Grok Bot desktop checks launched the boat and attempted paddling; the full journey, audio and mobile were not tested."
+      "availability": "unavailable",
+      "last_checked_at": "2026-12-01",
+      "note": "2026-11-19：本机与 Grok Bot 桌面测试点击开船并尝试划行；完整旅程、声音和手机未测试。2026-12-01：多次普通访问均返回 HTTP 503 / DEPLOYMENT_PAUSED，原站部署暂停，暂无法体验。",
+      "note_en": "2026-11-19: Local and Grok Bot desktop checks launched the boat and attempted paddling; the full journey, audio and mobile were not tested. 2026-12-01: Repeated ordinary requests returned HTTP 503 / DEPLOYMENT_PAUSED; the original deployment is paused and temporarily unavailable."
     },
     "media": {
       "poster": {
