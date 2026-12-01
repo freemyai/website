@@ -7,8 +7,8 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-11-16T09:44:56.394Z",
-      "last_checked_at": "2026-12-01T10:01:42+08:00",
-      "reason": "本机自动浏览器先前出现加载或截图超时。11月28日的独立 Chrome 已正常渲染三维菜单并出现界面变化；尚未确认完整体验或本机表现，不判定失效，保留待核验。",
+      "last_checked_at": "2026-12-01T10:08:53+08:00",
+      "reason": "本机自动浏览器先前出现加载或截图超时。12月1日独立 Chrome 再次正常渲染三维主菜单，但未验证完整体验或本机表现，不判定失效，保留待核验。",
       "evidence": [
         {
           "checked_at": "2026-11-16T09:44:56.394Z",
@@ -54,11 +54,16 @@
           "checked_at": "2026-12-01T10:01:42+08:00",
           "method": "full_inventory_http_get_and_recheck",
           "observation": "10:00:16 和 10:01:42 普通 GET 均 HTTP 200、标题正常；尚不代表完整体验。本轮独立浏览器复查已派发，尚未取得交付证据，保持待核验。"
+        },
+        {
+          "checked_at": "2026-12-01T10:08:53+08:00",
+          "method": "independent_chrome_recheck",
+          "observation": "Grok 独立 Chrome 非本机，HTTP 200，启动后公开三维主菜单已正常渲染；页内截图超时，实际桌面菜单截图成功，未操作子菜单或开始对战。报告 freemy-availability-20261201-four 与两张截图于18:35实际交付并核对 SHA256、字节数和画面；仅菜单证据，保留待核验。"
         }
       ],
       "action": "保留上架并继续复查",
       "independent_review_request_id": "freemy-availability-20261201-four",
-      "independent_review_status": "pending_delivery"
+      "independent_review_status": "completed_partial_menu_verified"
     },
     {
       "work_id": "koi-pond",
@@ -66,8 +71,8 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-11-16T09:50:14.962Z",
-      "last_checked_at": "2026-12-01T10:01:42+08:00",
-      "reason": "11月28日独立 Chrome 可用 WebGL，原站页面及依赖 HTTP 200，但池塘长时间停在 Ready，未渲染或交互。疑似应用问题，仍不能排除设备渲染停滞；本机浏览连接故障，待另一正常浏览环境确认，不直接判为失效。",
+      "last_checked_at": "2026-12-01T10:10:23+08:00",
+      "reason": "11月28日及12月1日两个时点的独立 Chrome 均能加载页面，但 Ready 后场景仍未渲染或互动。独立浏览环境使用软件渲染，不能排除环境/硬件限制；本机浏览连接故障，待另一正常环境确认，不直接判为失效。",
       "evidence": [
         {
           "checked_at": "2026-11-16T09:50:14.962Z",
@@ -118,11 +123,16 @@
           "checked_at": "2026-12-01T10:01:42+08:00",
           "method": "full_inventory_http_get_and_recheck",
           "observation": "10:00:25 和 10:01:42 普通 GET 均 HTTP 200，标题和导览正常；尚未确认场景渲染或互动。本轮独立复查等待交付，保留待核验。"
+        },
+        {
+          "checked_at": "2026-12-01T10:10:23+08:00",
+          "method": "independent_chrome_recheck",
+          "observation": "Grok 独立 Chrome 156 普通软件渲染环境 HTTP 200，10:09:22–10:10:23 从 Planting the garden 至 Ready，仍仅显示暗色画布和导览/UI，无池塘场景；未进行水面交互。报告与两图18:35实际到达，SHA256、字节数匹配，已独立查看画面。无法区分软件 WebGL 环境限制与应用故障，继续待核。"
         }
       ],
       "action": "保留上架并继续复查",
       "independent_review_request_id": "freemy-availability-20261201-four",
-      "independent_review_status": "pending_delivery"
+      "independent_review_status": "completed_unresolved_rendering"
     },
     {
       "work_id": "inference-lab",
@@ -172,11 +182,16 @@
           "checked_at": "2026-12-01T10:24:57+08:00",
           "method": "delayed_http_confirmation",
           "observation": "10:01:42 与 10:24:57 普通 GET 再次均 HTTP 200、真实课程标题返回，无 DEPLOYMENT_DISABLED。独立访客浏览复查已派发但报告尚未到达；不声称实际交互已恢复。"
+        },
+        {
+          "checked_at": "2026-12-01T10:05:27+08:00",
+          "method": "independent_chrome_recheck",
+          "observation": "10:05:17–10:05:27 Grok 独立 Chrome HTTP 200，公开访客学习工作台正常渲染，无旧暂停错误；两张截图 SHA256完全相同，均为同一工作台状态，不代表两次互动。未点击例子、未登录或填邮箱。报告与两图18:35实际交付，哈希和字节数匹配；原站页面恢复得到浏览器证据，交互及上架条件仍待复审。"
         }
       ],
       "action": "记录原站恢复迹象、待复审。保持作品 verification.availability=unavailable，保留原始资料、中英文详情和原分享短链，不自动恢复推荐、列表或合集。",
       "independent_review_request_id": "freemy-availability-20261201-four",
-      "independent_review_status": "pending_delivery"
+      "independent_review_status": "completed_workbench_loaded_interaction_pending"
     },
     {
       "work_id": "what-the-water-keeps",
@@ -201,11 +216,16 @@
           "checked_at": "2026-12-01T10:24:57+08:00",
           "method": "delayed_http_confirmation",
           "observation": "约24分钟后普通 GET 仍确认 HTTP 503，x-vercel-error: DEPLOYMENT_PAUSED，标题 503: SERVICE_UNAVAILABLE。不是单次超时或 WebGL 问题；独立浏览器报告尚未交付。"
+        },
+        {
+          "checked_at": "2026-12-01T10:06:02+08:00",
+          "method": "independent_chrome_recheck",
+          "observation": "Grok 独立 Chrome 明确显示 Vercel 公开部署暂停错误页，HTTP 503 / DEPLOYMENT_PAUSED，独立网络结果与三次本机普通 GET 一致。报告与实际错误页截图18:35交付，本机 SHA256和字节数匹配，已查看。保留 unavailable，不重复下架。"
         }
       ],
       "action": "暂时下架作品推荐、列表、合集，保留 published、中英文详情、原始资料及原分享短链和历史；后续复查恢复，不能自动恢复上架。",
       "independent_review_request_id": "freemy-availability-20261201-four",
-      "independent_review_status": "pending_delivery"
+      "independent_review_status": "completed_unavailable_confirmed"
     },
     {
       "work_id": "scenario-agent-fps",
