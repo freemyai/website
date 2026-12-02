@@ -1380,6 +1380,16 @@
     "permanent": true
   },
   {
+    "source": "/reefglass",
+    "destination": "/en/works/reefglass/",
+    "permanent": true
+  },
+  {
+    "source": "/reefglass/",
+    "destination": "/en/works/reefglass/",
+    "permanent": true
+  },
+  {
     "source": "/regolith",
     "destination": "/en/works/regolith/",
     "permanent": true
@@ -3277,6 +3287,16 @@
   {
     "source": "/zh/quantum-eraser/",
     "destination": "/works/quantum-eraser/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/reefglass",
+    "destination": "/works/reefglass/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/reefglass/",
+    "destination": "/works/reefglass/",
     "permanent": true
   },
   {
