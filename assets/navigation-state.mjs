@@ -2,13 +2,14 @@ export function sortFromSearch(search){
   return new URLSearchParams(search).get('sort')==='recent'?'recent':'featured';
 }
 
-export function filterUrl(href,{q='',openSource=false,learningNote=false,sort='featured'}={}){
+export function filterUrl(href,{q='',openSource=false,learningNote=false,mobileVerified=false,sort='featured',shown=24}={}){
   const url=new URL(href);
   if(q)url.searchParams.set('q',q);else url.searchParams.delete('q');
-  for(const [key,enabled] of [['open_source',openSource],['learning_note',learningNote]]){
+  for(const [key,enabled] of [['open_source',openSource],['learning_note',learningNote],['mobile',mobileVerified]]){
     if(enabled)url.searchParams.set(key,'1');else url.searchParams.delete(key);
   }
   if(sort==='recent')url.searchParams.set('sort','recent');else url.searchParams.delete('sort');
+  if(Number.isSafeInteger(shown)&&shown>24)url.searchParams.set('shown',String(Math.min(shown,10000)));else url.searchParams.delete('shown');
   return url;
 }
 

@@ -16,10 +16,11 @@ export function selectRelatedWorks(work, catalog, limit = 6) {
       if (ownCollections.some(collection => collection.works.includes(candidate.id))) score += 2;
       const sharedTags = [...new Set(candidate.tags || [])].filter(tag => ownTags.has(tag)).length;
       score += Math.min(sharedTags, 2);
-      return { work: candidate, score, order: candidate.editorial.featured_order ?? Infinity };
+      const verified=candidate.verification?.level==='interaction_tested'?1:0;
+      return { work: candidate, score, verified, order: candidate.editorial.featured_order ?? Infinity };
     });
 
-  candidates.sort((a, b) => b.score - a.score || a.order - b.order
+  candidates.sort((a, b) => b.score - a.score || b.verified-a.verified || a.order - b.order
     || (a.work.id < b.work.id ? -1 : a.work.id > b.work.id ? 1 : 0));
 
   const seen = new Set();

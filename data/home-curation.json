@@ -1,0 +1,16 @@
+{
+  "reviewed_at": "2026-12-02",
+  "editor_picks": ["the-claude-glass", "merrow-pocket-plan", "nakaya-snow-crystals", "align-wuhan-scroll"],
+  "recent_picks": ["weave-patterner", "sound-laboratory", "lantern-sums", "norsk-flashcards"],
+  "popular": {
+    "from": "2026-11-25",
+    "to": "2026-12-01",
+    "metric": "experience_open_visitors",
+    "picks": [
+      {"id": "the-folded-atlas", "visitors": 38},
+      {"id": "interactive-christmas-cards", "visitors": 6},
+      {"id": "wawa-school-of-magic", "visitors": 6},
+      {"id": "bottle-studio", "visitors": 3}
+    ]
+  }
+}

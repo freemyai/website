@@ -6,6 +6,7 @@ import { topicNames, urlFor } from './i18n.mjs';
 import { validateLearningRecord, publicLearningPayload, safeLearningUrl } from './learning-resources.mjs';
 import { loadPublishedLearningNote } from './learning-content.mjs';
 import { loadShareManifest, attachShareUrls } from './share-manifest.mjs';
+import { qualityGrade, validateCuration, applyMobileVerification } from './curation.mjs';
 
 export const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = name => JSON.parse(fs.readFileSync(path.join(root, 'data', name), 'utf8'));
@@ -14,6 +15,7 @@ export function loadCatalog({readData=read,readLearningText}={}) {
   const taxonomy=readData('taxonomy.json'), oldWorks=readData('works.json'), featured=readData('gallery.json'), references=readData('references.json');
   const translations=readData('legacy-locales.json'), types=readData('types.json'), collections=readData('collections.json');
   const homeFeaturedCollections=readData('home-featured-collections.json')??[];
+  const homeCuration=readData('home-curation.json');
   if(!Array.isArray(homeFeaturedCollections)||new Set(homeFeaturedCollections).size!==homeFeaturedCollections.length||homeFeaturedCollections.some(id=>!collections.some(collection=>collection.id===id)))throw new Error('Invalid featured homepage collections');
   for(const item of [...types,...collections,...taxonomy.categories]) if(!/^[a-z0-9-]+$/.test(item.id)) throw new Error(`Invalid route id: ${item.id}`);
   const imported=[...featured,...references], overrides=new Map(imported.map(w=>[w.id,w]));
@@ -88,7 +90,10 @@ export function loadCatalog({readData=read,readLearningText}={}) {
   for(const c of collections){
     if(!c.works.length||c.works.some(id=>!ids.has(id))||!c.zh?.title||!c.en?.title) throw new Error(`Invalid collection: ${c.id}`);
   }
-  const catalog={taxonomy,works,types,collections,homeFeaturedCollections,gallery:works.filter(eligibleForGallery).sort((a,b)=>(a.editorial.featured_order||999)-(b.editorial.featured_order||999))};
+  validateCuration(homeCuration,ids);
+  applyMobileVerification(works,readData('mobile-verification.json')??{schema_version:1,records:[]});
+  for(const w of works)w.curation_grade=qualityGrade(w,homeCuration.editor_picks);
+  const catalog={taxonomy,works,types,collections,homeFeaturedCollections,homeCuration,gallery:works.filter(eligibleForGallery).sort((a,b)=>(a.editorial.featured_order||999)-(b.editorial.featured_order||999))};
   // Injected catalog fixtures are validated independently; the live catalog always
   // carries the checked, persistent share registry.
   return readData===read?attachShareUrls(catalog,loadShareManifest(catalog,root)):catalog;

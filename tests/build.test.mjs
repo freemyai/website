@@ -20,8 +20,9 @@ test('build publishes real gallery media and preserves bilingual work routes', (
   assert.match(home,/_vercel\/speed-insights\/script\.js/);
   assert.ok(fs.existsSync(path.join(root,'dist/assets/analytics.mjs')),'client analytics adapter is copied to the build');
   assert.match(fs.readFileSync(path.join(root,'dist/en/privacy/index.html'),'utf8'),/Vercel Web Analytics/);
+  const fullGallery=fs.readFileSync(path.join(root,'dist/en/explore/index.html'),'utf8');
   for(const work of catalog.gallery){
-    assert.ok(home.includes(work.media.poster.src),`Missing home preview for ${work.id}`);
+    assert.ok(fullGallery.includes(work.media.poster.src),`Missing Explore preview for ${work.id}`);
     assert.ok(fs.existsSync(path.join(root,'dist',work.media.poster.src.slice(1))),`Missing output image for ${work.id}`);
   }
   assert.match(english,/<html lang="en">/);

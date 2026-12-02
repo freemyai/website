@@ -27,7 +27,7 @@ try{
     return route.fulfill({status:200,contentType,body});
   });
   const impressions=()=>page.evaluate(()=>window.__freemyTestEvents.filter(e=>e.name==='work_impression'));
-  await page.goto('https://freemy.ai/?q=no-such-creation-xyz',{waitUntil:'domcontentloaded'});
+  await page.goto('https://freemy.ai/en/explore/?q=no-such-creation-xyz',{waitUntil:'domcontentloaded'});
   await page.waitForTimeout(1300);
   assert.deepEqual(await impressions(),[],'search-hidden cards and offscreen cards are not recorded');
   await page.locator('#gallery-search').fill('');

@@ -2,7 +2,7 @@ import { createHash, timingSafeEqual } from 'node:crypto';
 
 const projectId='prj_MNdw24GcYvvsiH3eZycYdENagguO';
 const teamId='team_Lp6fF6f7p6clgypmGqHddxK0';
-const names=new Set(['preview_open','experience_open','work_view','work_impression','source_open','learning_open','share_menu_open','share_copy','share_native_return','share_x_open','share_qr_open','contact_click','contact_copy']);
+const names=new Set(['preview_open','experience_open','work_view','work_impression','source_open','learning_open','share_menu_open','share_copy','share_native_return','share_x_open','share_qr_open','contact_click','contact_copy','campaign_arrival','campaign_experience_open']);
 const pages=new Set(['home','explore','type','topic','collection','collectionIndex','work','about','contact','privacy','submit','notFound']);
 const entries=new Set(['card','related','dialog','detail']);
 
@@ -45,7 +45,7 @@ export function escapeCsv(value){
 }
 
 export async function getEventCounts({fetchImpl=fetch,token,name,since,until,filters,groupBy='work_id'}){
-  if(!['work_id','placement'].includes(groupBy))throw new Error('Invalid analytics grouping');
+  if(!['work_id','placement','campaign'].includes(groupBy))throw new Error('Invalid analytics grouping');
   const url=new URL('https://api.vercel.com/v1/query/web-analytics/events/aggregate');
   for(const [key,value] of Object.entries({projectId,teamId,since,until,by:`eventData/${groupBy}`,filter:makeFilter(name,filters),limit:'100'}))url.searchParams.set(key,value);
   const response=await fetchImpl(url,{headers:{Authorization:`Bearer ${token}`},signal:AbortSignal.timeout(12000)});

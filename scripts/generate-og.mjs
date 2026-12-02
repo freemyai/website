@@ -11,7 +11,7 @@ export function buildOgPlan(catalog) {
   const byId = new Map(available.map(work => [work.id, work]));
   const preview = work => ({ id: work.id, poster: work.media.poster.src });
   const choose = ids => [...new Set(ids)].map(id => byId.get(id)).filter(Boolean).slice(0, 4).map(preview);
-  const homeIds = ['rosette', 'hearthlight', 'hydraulics', 'ocean-currents'];
+  const homeIds = catalog.homeCuration?.editor_picks||['rosette', 'hearthlight', 'hydraulics', 'ocean-currents'];
   const galleryIds = (catalog.gallery || []).map(work => work.id);
   return {
     home: { file: 'home.jpg', works: choose([...homeIds, ...galleryIds, ...available.map(work => work.id)]) },

@@ -37,7 +37,7 @@ test('each history entry retains its own temporary position and existing state',
 
 test('homepage uses an explicit, validated selection of varied featured collections',()=>{
   const c=loadCatalog(),manifest=buildPageManifest(c),page=manifest.find(x=>x.key==='home:en');
-  assert.deepEqual(c.homeFeaturedCollections,['machines-in-motion','little-games','sound-lab']);
+  assert.deepEqual(c.homeFeaturedCollections,['ai-web-experiences','open-source-creative-ai','ai-learning-experiences','machines-in-motion','little-games','sound-lab']);
   const html=home('en',c,buildSeo(page,manifest,c));
   for(const id of c.homeFeaturedCollections)assert.match(html,new RegExp(`/en/collections/${id}/`));
 });

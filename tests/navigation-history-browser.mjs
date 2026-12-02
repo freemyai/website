@@ -5,11 +5,11 @@ const executablePath=process.env.FREEMY_BROWSER_PATH||'C:\\Program Files (x86)\\
 const browser=await chromium.launch({executablePath,headless:true});
 try{
   const page=await browser.newPage({viewport:{width:1440,height:900}}),base='http://127.0.0.1:4177';
-  await page.goto(`${base}/zh/`,{waitUntil:'domcontentloaded'});
+  await page.goto(`${base}/explore/?shown=72`,{waitUntil:'domcontentloaded'});
   await page.evaluate(()=>{history.replaceState({opaque:'preserved'},'',location.href);scrollTo(0,2100);});
   await page.waitForFunction(()=>Math.abs(scrollY-2100)<5);
   await page.goto(`${base}/works/hydraulics/`,{waitUntil:'domcontentloaded'});
-  await page.goto(`${base}/zh/`,{waitUntil:'domcontentloaded'});
+  await page.goto(`${base}/explore/?shown=72`,{waitUntil:'domcontentloaded'});
   await page.evaluate(()=>scrollTo(0,5400));await page.waitForFunction(()=>Math.abs(scrollY-5400)<5);
   await page.goBack({waitUntil:'domcontentloaded'});await page.goBack({waitUntil:'domcontentloaded'});
   await page.waitForFunction(()=>document.querySelector('#gallery-grid'));

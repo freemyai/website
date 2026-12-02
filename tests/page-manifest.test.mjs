@@ -50,7 +50,7 @@ test('last modification is retained only when an explicit content date exists', 
 });
 
 test('an incomplete candidate can remain unpublished without breaking the catalog', () => {
-  const names=['taxonomy.json','works.json','gallery.json','references.json','legacy-locales.json','types.json','collections.json'];
+  const names=['taxonomy.json','works.json','gallery.json','references.json','legacy-locales.json','types.json','collections.json','home-curation.json'];
   const data=Object.fromEntries(names.map(name=>[name,JSON.parse(fs.readFileSync(path.join(root,'data',name),'utf8'))]));
   const original=data['gallery.json'][0];
   data['gallery.json'].push({...original,id:'draft-locale-test',slug:'draft-locale-test',demo_url:'https://example.org/draft-locale-test',added_at:null,editorial:{status:'candidate'},locales:{zh:original.locales.zh},ai_provenance:{...original.ai_provenance,description:{zh:'待补充'}},media:{poster:{src:'/media/draft-960.webp',base:'draft',width:1280,height:800}}});

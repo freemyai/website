@@ -42,7 +42,7 @@ try{
     await page.screenshot({path:path.join(out,`detail-hydraulics-${lang}-${width}.png`)});await page.close();
   }
   const page=await browser.newPage({viewport:{width:1440,height:900}});
-  await page.goto('http://127.0.0.1:4177/zh/',{waitUntil:'networkidle'});
+  await page.goto('http://127.0.0.1:4177/explore/',{waitUntil:'networkidle'});
   let videoRequests=0;page.on('request',r=>{if(r.url().endsWith('/hydraulics-preview.mp4'))videoRequests++;});
   const first=page.locator('.creation-card [data-preview]').first(); await first.focus(); await first.click();
   assert.equal(await page.locator('#preview-dialog').evaluate(d=>d.open),true,'preview opens');
@@ -94,8 +94,8 @@ try{
   await page.goto('http://127.0.0.1:4177/');assert.equal(await page.locator('html').getAttribute('lang'),'en');
   await page.locator('[data-language-switch]').last().click();await page.waitForURL('http://127.0.0.1:4177/');
   await page.goto('http://127.0.0.1:4177/submit/',{waitUntil:'networkidle'});
-  assert.match(await page.locator('.prose-page a').getAttribute('href'),/^https:\/\/github\.com\/freemyai\/website\/issues\/new\?/);
-  const nojs=await browser.newPage({javaScriptEnabled:false});await nojs.goto('http://127.0.0.1:4177/');
+  assert.match(await page.locator('.prose-page a[href^="https://github.com/freemyai/website/issues/new?"]').getAttribute('href'),/^https:\/\/github\.com\/freemyai\/website\/issues\/new\?/);
+  const nojs=await browser.newPage({javaScriptEnabled:false});await nojs.goto('http://127.0.0.1:4177/en/explore/');
   assert.match(await nojs.locator('.creation-card [data-preview]').first().getAttribute('href'),/^\/en\/works\//);
   assert.equal(await nojs.locator('.creation-card .open-link').first().getAttribute('href'),'https://hydraulics.wasmer.app/');
   await nojs.goto('http://127.0.0.1:4177/types/games/');
@@ -106,7 +106,7 @@ try{
   await nojs.goto('http://127.0.0.1:4177/en/collections/machines-in-motion/');
   assert.ok(await nojs.locator('.creation-card h3 a[href^="/en/works/"]').count()>0,'collection details remain linked without JavaScript');
   await nojs.close();
-  const broken=await browser.newPage();await broken.route('**/media/hydraulics-*.webp',route=>route.abort());await broken.goto('http://127.0.0.1:4177/',{waitUntil:'networkidle'});
+  const broken=await browser.newPage();await broken.route('**/media/hydraulics-*.webp',route=>route.abort());await broken.goto('http://127.0.0.1:4177/en/explore/',{waitUntil:'networkidle'});
   assert.equal(await broken.locator('.creation-card').first().locator('.image-error').isVisible(),true,'missing media has a clear fallback');
   await broken.close();
   // Test actual click wiring under an isolated mock production origin; no event leaves this browser.
@@ -149,6 +149,11 @@ try{
   await measured.goto('https://freemy.ai/en/works/hydraulics/?freemy_analytics=off',{waitUntil:'domcontentloaded'});
   assert.deepEqual(await measured.evaluate(()=>window.__freemyTestEvents),[],'internal off mode sends no work events');
   assert.equal(await measured.evaluate(()=>window.__freemyBeforeSend({type:'pageview',url:location.href})),null);
+  await measured.goto('https://freemy.ai/?freemy_analytics=qa&utm_source=x&utm_medium=social&utm_campaign=weekly-picks',{waitUntil:'domcontentloaded'});
+  assert.deepEqual((await measured.evaluate(()=>window.__freemyTestEvents)).filter(e=>e.name==='campaign_arrival'),[{name:'campaign_arrival',data:{campaign:'campaign-x-weekly-picks',placement:'qa:en:home:campaign'}}]);
+  await measured.locator('.creation-card h3 a').first().click();
+  await measured.locator('.detail-open').evaluate(el=>{el.addEventListener('click',event=>event.preventDefault(),{once:true});el.click();});
+  assert.deepEqual((await measured.evaluate(()=>window.__freemyTestEvents)).filter(e=>e.name==='campaign_experience_open'),[{name:'campaign_experience_open',data:{campaign:'campaign-x-weekly-picks',placement:'qa:en:work:campaign'}}]);
   await measured.close();await page.close();
   console.log(`Browser checks passed; screenshots saved to ${out}`);
 }finally{await browser.close();}

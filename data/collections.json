@@ -484,5 +484,66 @@
       "live-solar-system"
     ],
     "cover": "blackhole-lab"
+  },
+  {
+    "id": "ai-browser-puzzles",
+    "zh": {
+      "title": "好玩的 AI 网页解谜游戏",
+      "summary": "不用下载，在地图、光影、花园和数字谜题中寻找答案。",
+      "intro": ["这组网页游戏重视观察、思考与探索，而非反应速度。先从数字灯笼或影子谜题开始，再进入需要慢慢观察的纸质地图和花园。"],
+      "selection_notes": ["想快速上手就选择 Lantern Sums；喜欢环境叙事，可以从 Merrow 或 Casa de Gemas 开始。移动端兼容性请以各详情页的实测记录为准。"],
+      "work_notes": {
+        "lantern-sums":"把漂浮灯笼的数字凑成目标，适合短时间练习。",
+        "gnomon":"移动太阳，用投影寻找可走的路线。",
+        "casa-de-gemas":"观察水彩庭院里的物品和变化。",
+        "merrow-pocket-plan":"利用折叠与翻面探索虚构城市的纸地图。",
+        "the-folded-atlas":"翻开立体纸艺故事书，观察章节间的空间变化。"
+      }
+    },
+    "en": {
+      "title": "AI browser puzzles worth exploring",
+      "summary": "Play thoughtful web puzzles with maps, shadows, gardens and numbers.",
+      "intro": ["These browser creations reward observation rather than reflexes. Start with number lanterns or a shadow puzzle, then slow down with an interactive paper map or a watercolor courtyard."],
+      "selection_notes": ["For a quick start, try Lantern Sums. For environmental storytelling, choose Merrow or Casa de Gemas. Check the device notes on each creation before playing on a phone."],
+      "work_notes": {
+        "lantern-sums":"Combine the numbers on floating lanterns to reach a target.",
+        "gnomon":"Move the sun and reason about paths through shadow.",
+        "casa-de-gemas":"Look for small changes and secrets in a watercolor courtyard.",
+        "merrow-pocket-plan":"Unfold, reverse and inspect a fictional city's paper map.",
+        "the-folded-atlas":"Turn the pages of a 3D papercraft storybook and discover each scene."
+      }
+    },
+    "seo": {"zh":{"title":"AI 网页解谜游戏精选 | Freemy","description":"在浏览器体验 AI 创作的数字、光影与地图谜题，查看精选作品玩法与原站入口。","updated_at":"2026-12-02"},"en":{"title":"Best AI Browser Puzzle Games to Try | Freemy","description":"Explore creative AI-made browser puzzles: number lanterns, shadow paths, paper maps and interactive stories. See screenshots and open the originals.","updated_at":"2026-12-02"}},
+    "works":["lantern-sums","gnomon","casa-de-gemas","merrow-pocket-plan","the-folded-atlas"],
+    "cover":"merrow-pocket-plan",
+    "related_collections":["ai-web-experiences","little-games","interactive-ai-art"]
+  },
+  {
+    "id":"ai-web-experiences",
+    "zh":{"title":"值得探索的 AI 网页体验","summary":"从立体纸艺到在线美术馆，感受浏览器如何变成创意空间。","intro":["不只是传统页面，创作者让网页成为一扇可以操作的窗。这里精选立体故事、虚拟画展和可生成的空间，适合想看看 AI 创意可以走多远的人。"],"selection_notes":["先用 The Folded Atlas 了解空间叙事，再试 Wawa 的生成场景。三维作品对设备有不同要求，原站和已知限制均在详情页说明。"],"work_notes":{"the-folded-atlas":"翻页观看纸艺场景与故事变化。","the-claude-glass":"浏览不同程序生成的画作，翻看作品背面的代码。","wawa-school-of-magic":"更换种子，生成不同组合的魔法学校。","align-wuhan-scroll":"沿着武汉长卷移动，回看绘制阶段。","coloured-pencil":"在手绘风格的港口小镇漫步。","merrow-pocket-plan":"通过可折叠的纸质地图探索虚构城市。"}},
+    "en":{"title":"Remarkable AI web experiences","summary":"Discover interactive worlds, papercraft stories and browser-based galleries.","intro":["A browser can be more than a page: it can be a window into a world that responds to you. These selected experiences use spatial storytelling, generative art and interactive environments to make exploration feel tangible."],"selection_notes":["Begin with The Folded Atlas for spatial storytelling, or use Wawa to generate a different setting. Three-dimensional experiences have different device requirements; each detail page records known limitations."],"work_notes":{"the-folded-atlas":"Turn the pages and see papercraft scenes change.","the-claude-glass":"Explore program-generated paintings and look behind the canvases.","wawa-school-of-magic":"Change the seed to generate a new arrangement of the school.","align-wuhan-scroll":"Pan a long illustrated scroll and replay its drawing stages.","coloured-pencil":"Wander through a pencil-drawn harbor town.","merrow-pocket-plan":"Use a foldable map as a window into a fictional city."}},
+    "seo":{"zh":{"title":"令人惊喜的 AI 网页互动体验 | Freemy","description":"浏览 AI 创意互动世界、纸艺故事、在线美术馆和程序生成场景，看真实预览并前往原站。","updated_at":"2026-12-02"},"en":{"title":"Amazing AI Web Experiences to Explore | Freemy","description":"Discover immersive AI-made web experiences, interactive storybooks, generative worlds and online art galleries, curated with real previews.","updated_at":"2026-12-02"}},
+    "works":["the-folded-atlas","the-claude-glass","wawa-school-of-magic","align-wuhan-scroll","coloured-pencil","merrow-pocket-plan"],"cover":"the-folded-atlas","related_collections":["interactive-ai-art","ai-browser-puzzles","playful-worlds"]
+  },
+  {
+    "id":"open-source-creative-ai",
+    "zh":{"title":"开源 AI 创意作品精选","summary":"先体验创意，再从公开许可的源码理解实现方式。","intro":["这些入选作品既有可操作的网页体验，也有已核验的开源资源。相比只看最终画面，阅读源码可以帮助理解创作思路、交互结构与实现取舍。"],"selection_notes":["源码的许可证、范围和来源见作品详情；并非所有美术素材都包含在相同许可中，使用前请核对原项目说明。"],"work_notes":{"weave-patterner":"织物花样编辑与三维布料预览。","the-claude-glass":"程序生成艺术与作品代码展示。","lantern-sums":"有明确目标的数字游戏交互。","gnomon":"通过光影和空间关系组织谜题。","paradise-os-ui":"以虚拟桌面呈现风格化界面。","norsk-flashcards":"词汇卡片和学习进度的设计。"}},
+    "en":{"title":"Open-source AI creative projects","summary":"Experience the creation first, then explore its verified open-source resources.","intro":["These projects pair a functioning browser experience with reviewed open-source resources. Looking at the source after trying the interface gives a different perspective on interaction design, creative structure and engineering choices."],"selection_notes":["The individual creation pages record the license and published scope. Check the original license before reusing code or media; assets may have separate terms."],"work_notes":{"weave-patterner":"Explore a pattern editor and live 3D cloth preview.","the-claude-glass":"Compare generated artwork with the programs behind it.","lantern-sums":"See how a clear numerical goal shapes a playful interface.","gnomon":"Explore how light and spatial relationships become a puzzle.","paradise-os-ui":"Discover a stylized fictional desktop interface.","norsk-flashcards":"Try a vocabulary interface with learning progress."}},
+    "seo":{"zh":{"title":"开源 AI 网页创意项目精选 | Freemy","description":"发现有明确开源许可的 AI 创意作品，体验互动设计、艺术和学习应用，查看已核验源码入口。","updated_at":"2026-12-02"},"en":{"title":"Open Source AI Creative Web Projects | Freemy","description":"Try curated AI-made web projects with reviewed open-source resources and license notes, from design tools to art and puzzles.","updated_at":"2026-12-02"}},
+    "works":["weave-patterner","the-claude-glass","lantern-sums","gnomon","paradise-os-ui","norsk-flashcards"],"cover":"weave-patterner","related_collections":["ai-web-experiences","interactive-ai-art","ai-learning-experiences"]
+  },
+  {
+    "id":"interactive-ai-art",
+    "zh":{"title":"互动 AI 艺术与创意设计","summary":"操作画面、声音、色彩和材料，成为创作的一部分。","intro":["这里的艺术不仅供观看，也邀请你动手参与。笔触、图案、光线和声音随着输入改变，让同一件作品呈现出不同的风格。"],"selection_notes":["喜欢视觉实验，可以从 Soft Attention 和白点霓虹小巷开始；想创造自己的图形，就试字体与织物编辑器。"],"work_notes":{"the-claude-glass":"从程序与图像两个角度欣赏艺术。","whitepoint-neon-alley":"比较同一雨夜场景中不同色彩表现。","substrate-generative-gallery":"切换独立生成艺术页面，观察图形变化。","soft-attention":"在画布上移动，观察粒子如何聚合。","weave-patterner":"通过颜色和织法设计图案。","bezier-type":"选择字形，观察曲线与节点。"}},
+    "en":{"title":"Interactive AI art and creative design","summary":"Play with color, light, typography and patterns instead of just watching.","intro":["The art here invites participation. Shapes, patterns, lighting and color respond to input, so even the same creation can look different each time you explore it."],"selection_notes":["Try Soft Attention or the neon alley for visual experiments. For a more hands-on design experience, examine letterforms or weave patterns."],"work_notes":{"the-claude-glass":"Enjoy artwork while exploring the underlying programs.","whitepoint-neon-alley":"Compare two color treatments of the same rainy scene.","substrate-generative-gallery":"Browse standalone generative artworks and their changing patterns.","soft-attention":"Move across the canvas to watch particles gather and disperse.","weave-patterner":"Build woven patterns with color and thread structure.","bezier-type":"Select a letter and examine its curves and nodes."}},
+    "seo":{"zh":{"title":"互动 AI 艺术与创意设计作品 | Freemy","description":"浏览可交互的 AI 艺术、生成图形、色彩实验和字体设计作品，发现可以亲自参与的网页艺术。","updated_at":"2026-12-02"},"en":{"title":"Interactive AI Art & Generative Design | Freemy","description":"Explore AI-made interactive art, generative patterns, color experiments and typography tools with screenshots and original browser experiences.","updated_at":"2026-12-02"}},
+    "works":["the-claude-glass","whitepoint-neon-alley","substrate-generative-gallery","soft-attention","weave-patterner","bezier-type"],"cover":"whitepoint-neon-alley","related_collections":["creative-studio","open-source-creative-ai","ai-web-experiences"]
+  },
+  {
+    "id":"ai-learning-experiences",
+    "zh":{"title":"AI 互动学习体验精选","summary":"用可以操作的模型探索数学、月相、声音和语言。","intro":["有些概念只有在可以改变参数并观察结果之后才真正变得直观。这里选择轻量化的教育体验，帮助访客从一个具体动作开始理解抽象概念。"],"selection_notes":["想快速练习就从数字灯笼或词汇卡开始；想深入理解数学与自然现象，则可以尝试月相、线性方程和雪晶可视化。"],"work_notes":{"moon-phases-explorer":"改变月球位置，观察月相变化。","linear-systems-visualizer":"观察线性方程的平面与交点。","calculus-3d-explorer":"通过切线、割线与积分等视觉练习理解微积分。","sound-laboratory":"比较弦与频率之间的关系。","norsk-flashcards":"按主题复习挪威语词汇。","lantern-sums":"用数字组合练习加法。","nakaya-snow-crystals":"观看条件变化下的雪晶形态。"}},
+    "en":{"title":"AI-powered interactive learning experiences","summary":"Learn through manipulable models of math, moon phases, sound and language.","intro":["Abstract ideas become clearer when you can change a parameter and see a result. These browser learning experiences begin with practical interactions instead of a long reading list."],"selection_notes":["Start with number lanterns or flashcards for a short session. For deeper visual exploration, choose moon phases, linear equations or simulated snow crystals."],"work_notes":{"moon-phases-explorer":"Change lunar position and observe the resulting phase.","linear-systems-visualizer":"See how equations appear as planes and intersections.","calculus-3d-explorer":"Explore slopes and integrals through visual exercises.","sound-laboratory":"Investigate how string tension relates to frequency and musical intervals.","norsk-flashcards":"Review Norwegian vocabulary by theme.","lantern-sums":"Practice addition by choosing combinations of numbers.","nakaya-snow-crystals":"See how simulated conditions change a snow crystal's shape."}},
+    "seo":{"zh":{"title":"AI 互动学习网页与教育作品 | Freemy","description":"体验 AI 创作的数学、月相、音乐、语言等互动学习作品，从可视化和小练习开始。","updated_at":"2026-12-02"},"en":{"title":"AI Interactive Learning Experiences | Freemy","description":"Explore AI-made educational browser experiences covering mathematics, moon phases, sound, language and visual learning, with real previews.","updated_at":"2026-12-02"}},
+    "works":["moon-phases-explorer","linear-systems-visualizer","calculus-3d-explorer","sound-laboratory","norsk-flashcards","lantern-sums","nakaya-snow-crystals"],"cover":"moon-phases-explorer","related_collections":["make-and-learn","ai-browser-puzzles","open-source-creative-ai"]
   }
 ]

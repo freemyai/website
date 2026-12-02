@@ -1,5 +1,5 @@
 import { filterWorks } from './catalog.mjs';
-import { createTracker, createImpressionMonitor } from './analytics.mjs';
+import { createTracker, createImpressionMonitor, campaignPlacement, recentCampaign } from './analytics.mjs';
 import { createShareController, sharePayloadForWork, xIntentUrl, copyValue } from './share.mjs';
 import { filterUrl, sortFromSearch, withListScroll, readListScroll } from './navigation-state.mjs';
 
@@ -7,6 +7,18 @@ const lang=document.body.dataset.lang||'en';
 const pageType=document.body.dataset.pageType||'unknown';
 const analyticsEnabled=document.body.dataset.analyticsEnabled==='true';
 const track=createTracker({enabled:analyticsEnabled,origin:location.origin,mode:window.__freemyAnalyticsMode,send:(...args)=>window.va?.(...args)});
+const campaign=campaignPlacement(location.search);
+const legacyHomeFilter=pageType==='home'&&['q','sort','open_source','learning_note','mobile','shown'].some(key=>new URLSearchParams(location.search).has(key));
+const campaignKey=`freemy-campaign-${window.__freemyAnalyticsMode==='qa'?'qa':'normal'}`;
+let campaignRecord=null;
+if(window.__freemyAnalyticsMode==='off')try{sessionStorage.removeItem('freemy-campaign-normal');sessionStorage.removeItem('freemy-campaign-qa');}catch{}
+if(analyticsEnabled&&window.__freemyAnalyticsMode!=='off'&&!legacyHomeFilter){
+  try{
+    if(campaign){campaignRecord={placement:campaign,at:Date.now()};sessionStorage.setItem(campaignKey,JSON.stringify(campaignRecord));}
+    else campaignRecord=JSON.parse(sessionStorage.getItem(campaignKey)||'null');
+  }catch{if(campaign)campaignRecord={placement:campaign,at:Date.now()};}
+  if(campaign)track('campaign_arrival',{locale:lang,page_type:pageType,placement:campaign});
+}
 const dialog=document.querySelector('#preview-dialog');
 const detail=document.querySelector('[data-detail-work]');
 const shareControls=[...document.querySelectorAll('[data-share-control]')];
@@ -96,28 +108,36 @@ document.addEventListener('click',event=>{
   const link=event.target.closest('[data-track-event]');
   if(!link)return;
   track(link.dataset.trackEvent,{work_id:link.dataset.trackWork,locale:lang,page_type:pageType,placement:link.dataset.trackPlacement});
+  const attribution=recentCampaign(campaignRecord);
+  if(link.dataset.trackEvent==='experience_open'&&attribution)track('campaign_experience_open',{work_id:link.dataset.trackWork,locale:lang,page_type:pageType,placement:attribution});
 });
 const grid=document.querySelector('#gallery-grid');
 const form=document.querySelector('#gallery-filter');
 const sort=document.querySelector('#gallery-sort');
 const sourceFilter=document.querySelector('#filter-open-source');
 const noteFilter=document.querySelector('#filter-learning-note');
+const mobileFilter=document.querySelector('#filter-mobile-verified');
 const empty=document.querySelector('#empty-results');
 const surprise=document.querySelector('[data-surprise]');
-const cards=grid?[...grid.querySelectorAll('.creation-card')].map(card=>({card,work:JSON.parse(card.dataset.work)})):[];
+const cards=[...(pageType==='home'&&!form?document.querySelectorAll('.creation-card'):grid?.querySelectorAll('.creation-card')||[])].map(card=>({card,work:JSON.parse(card.dataset.work)}));
+const more=document.querySelector('[data-load-more]'), moreButton=more?.querySelector('[data-more-button]');
+const initialLimit=Number(new URLSearchParams(location.search).get('shown'));
+let limit=more&&Number.isSafeInteger(initialLimit)&&initialLimit>=24?Math.min(initialLimit,10000):24;
 let visible=cards;
 let refreshImpressions=()=>{};
 
 function update(){
   const q=form?.elements.namedItem('q')?.value||'';
-  const matches=new Set(filterWorks(cards.map(item=>item.work),{q,open_source:!!sourceFilter?.checked,learning_note:!!noteFilter?.checked}).map(w=>w.id));
+  const matches=new Set(filterWorks(cards.map(item=>item.work),{q,open_source:!!sourceFilter?.checked,learning_note:!!noteFilter?.checked,mobileVerified:!!mobileFilter?.checked}).map(w=>w.id));
   visible=cards.filter(item=>matches.has(item.work.id));
   const ordered=[...cards].sort((a,b)=>sort?.value==='recent'?(b.work.added_at||'').localeCompare(a.work.added_at||'')||b.work.sequence-a.work.sequence:a.work.order-b.work.order);
-  for(const item of ordered){item.card.hidden=!matches.has(item.work.id);grid.append(item.card);}
+  let shown=0;
+  for(const item of ordered){item.card.hidden=!matches.has(item.work.id)||(more&&shown>=limit);if(!item.card.hidden)shown++;grid.append(item.card);}
   refreshImpressions();
   if(empty) empty.hidden=visible.length>0;
   if(surprise) surprise.setAttribute('aria-disabled',String(!visible.length));
-  if(form){const next=filterUrl(location.href,{q,openSource:!!sourceFilter?.checked,learningNote:!!noteFilter?.checked,sort:sort?.value});history.replaceState(history.state,'',next);}
+  if(more){more.hidden=!visible.length;moreButton.hidden=shown>=visible.length;more.querySelector('[data-result-count]').textContent=lang==='zh'?`显示 ${shown} / ${visible.length} 件作品`:`Showing ${shown} of ${visible.length} creations`;}
+  if(form){const next=filterUrl(location.href,{q,openSource:!!sourceFilter?.checked,learningNote:!!noteFilter?.checked,mobileVerified:!!mobileFilter?.checked,sort:sort?.value,shown:limit});history.replaceState(history.state,'',next);}
 }
 if(form&&grid){
   document.querySelector('.resource-filters')?.removeAttribute('hidden');
@@ -125,12 +145,16 @@ if(form&&grid){
   form.elements.namedItem('q').value=query.get('q')||'';
   if(sourceFilter)sourceFilter.checked=query.get('open_source')==='1';
   if(noteFilter)noteFilter.checked=query.get('learning_note')==='1';
+  if(mobileFilter)mobileFilter.checked=query.get('mobile')==='1';
   if(sort)sort.value=sortFromSearch(location.search);
-  form.addEventListener('input',update);
-  form.addEventListener('submit',event=>{event.preventDefault();update();});
-  sort?.addEventListener('change',update);
-  sourceFilter?.addEventListener('change',update);
-  noteFilter?.addEventListener('change',update);
+  const reset=()=>{limit=24;update();};
+  form.addEventListener('input',reset);
+  form.addEventListener('submit',event=>{event.preventDefault();reset();});
+  sort?.addEventListener('change',reset);
+  sourceFilter?.addEventListener('change',reset);
+  noteFilter?.addEventListener('change',reset);
+  mobileFilter?.addEventListener('change',reset);
+  moreButton?.addEventListener('click',()=>{limit+=24;update();});
   update();
   window.addEventListener('pagehide',()=>{try{const state=withListScroll(history.state,location.href,location.origin,scrollY);if(state)history.replaceState(state,'',location.href);}catch{}});
   window.addEventListener('pageshow',event=>{
@@ -140,8 +164,17 @@ if(form&&grid){
     if(y!==null)requestAnimationFrame(()=>requestAnimationFrame(()=>window.scrollTo({top:y,behavior:'instant'})));
   });
 }
+if(pageType==='home'&&!form){
+  const url=new URL(location.href);
+  if(['q','sort','open_source','learning_note','mobile','shown'].some(key=>url.searchParams.has(key))){
+    url.pathname=lang==='zh'?'/explore/':'/en/explore/';location.replace(url);
+  }
+}
 document.querySelectorAll('[data-language-switch]').forEach(link=>link.addEventListener('click',()=>{
-  link.search=location.search;
+  const query=new URLSearchParams(location.search);
+  // A language switch is internal navigation, not a new external campaign arrival.
+  for(const key of ['utm_source','utm_medium','utm_campaign','utm_id','utm_content','utm_term'])query.delete(key);
+  link.search=query.toString();
   link.hash=location.hash;
   try {localStorage.setItem('freemy-language',link.dataset.languageSwitch);} catch {}
 }));
@@ -227,6 +260,9 @@ document.addEventListener('click',event=>{
   dialog.querySelector('#preview-open').href=work.demo_url;
   dialog.querySelector('#preview-open').dataset.trackWork=work.id;
   dialog.querySelector('#preview-details').href=work.detail;
+  const detailLink=dialog.querySelector('#preview-details');
+  if(trigger.closest('.related-section')){detailLink.dataset.trackEvent='related_click';detailLink.dataset.trackWork=work.id;detailLink.dataset.trackPlacement='related';}
+  else{delete detailLink.dataset.trackEvent;delete detailLink.dataset.trackWork;delete detailLink.dataset.trackPlacement;}
   setSharePayload(dialog.querySelector('[data-share-control]'),sharePayloadForWork(work));
   updatePreviewLearning(work,text.title);
   dialog.showModal();refreshImpressions();dialog.querySelector('.dialog-close').focus();
