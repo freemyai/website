@@ -352,6 +352,16 @@
       "permanent": true
     },
     {
+      "source": "/codevember-fold",
+      "destination": "/en/works/codevember-fold/",
+      "permanent": true
+    },
+    {
+      "source": "/codevember-fold/",
+      "destination": "/en/works/codevember-fold/",
+      "permanent": true
+    },
+    {
       "source": "/codevember-mirage",
       "destination": "/en/works/codevember-mirage/",
       "permanent": true
@@ -2229,6 +2239,16 @@
     {
       "source": "/zh/codequest-survival/",
       "destination": "/works/codequest-survival/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/codevember-fold",
+      "destination": "/works/codevember-fold/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/codevember-fold/",
+      "destination": "/works/codevember-fold/",
       "permanent": true
     },
     {

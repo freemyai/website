@@ -1078,6 +1078,7 @@
     {"work_id":"aurora-synth","share_slug":"aurora-synth","previous_slugs":[],"state":"active"},
     {"work_id":"salsa-360","share_slug":"salsa-360","previous_slugs":[],"state":"active"},
     {"work_id":"salsa-history","share_slug":"salsa-history","previous_slugs":[],"state":"active"},
-    {"work_id":"bloqtrix","share_slug":"bloqtrix","previous_slugs":[],"state":"active"}
+    {"work_id":"bloqtrix","share_slug":"bloqtrix","previous_slugs":[],"state":"active"},
+    {"work_id":"codevember-fold","share_slug":"codevember-fold","previous_slugs":[],"state":"active"}
   ]
 }
