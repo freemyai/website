@@ -13393,5 +13393,31 @@
       "featured_order": 2.339
     },
     "added_at": "2026-11-26"
+  },
+  {
+    "id":"karesansui", "slug":"karesansui", "type":"art", "primary_category":"creative", "subcategory":"creative-generative",
+    "title_original":"Karesansui 枯山水", "demo_url":"https://joezgao.github.io/karesansui/karesansui.html", "creator":{"name":"Joe Gao","profile_url":"https://github.com/joezgao"},
+    "locales":{
+      "zh":{"title":"枯山水：一笔一笔耙出砂庭","summary":"石块、苔藓与流动的白砂组成一座可亲手改变的枯山水。点下一块新石，砂纹围绕石头重新生长。","action":"打开庭院，在空白砂地点击或触碰放下一块新石，观察它升起及砂纹逐笔变化。","why":"把简洁的互动与缓慢的视觉生成结合成一座安静的网页庭院。","limit":"桌面与390×844触屏模拟通过核心放置；非实体手机实测。声音保持关闭，拖动、移除及完整耙砂流程未测；图形表现依赖设备。"},
+      "en":{"title":"Karesansui: a raked Zen garden","summary":"Arrange stones in a quiet browser garden where patterned gravel slowly reforms around each mossy island.","action":"When the garden appears, click or tap empty gravel once and watch a stone rise as the rake pattern reforms.","why":"A small gesture becomes a slow, contemplative generative-art experience.","limit":"Core placement worked on desktop and 390×844 touch emulation, not a physical phone. Audio stayed off; dragging, removal and the full raking sequence were not assessed. Rendering depends on the device."}
+    },
+    "ai_provenance":{"status":"author_claimed","usage":"coding","tools":["Claude"],"evidence_url":"https://github.com/joezgao/karesansui/blob/a75e4132ca6ac88dc22e7f5a73d7cd1a625dfe17/README.md","description":{"zh":"固定提交的项目 README 明确将 Claude 列为创作协助工具，署名 Joe Gao。","en":"The creator's pinned README credits Claude assistance for Joe Gao."}},
+    "sources":[{"url":"https://github.com/joezgao/karesansui"},{"url":"https://github.com/joezgao/karesansui/blob/a75e4132ca6ac88dc22e7f5a73d7cd1a625dfe17/karesansui.html"}],
+    "verification":{"level":"interaction_tested","availability":"available","last_checked_at":"2026-12-02","note":"Grok 与 Codex 独立桌面测试均从三块石放入第四块并出现砂纹变化；触屏模拟也成功放置第四块（raking 4/16）。","note_en":"Grok and Codex independently added a fourth stone and observed changed rake patterns on desktop; touch emulation also showed a fourth stone and raking 4/16."},
+    "media":{"poster":{"src":"/media/karesansui-960.webp","base":"karesansui","width":1440,"height":900,"alt":{"zh":"白砂上的流线耙纹围绕四块苔藓石头展开，黑色页面保留原作者标识。","en":"Flowing white gravel patterns surround four mossy stones; original creator credit remains visible on the page."}},"provenance":{"source_url":"https://joezgao.github.io/karesansui/karesansui.html","captured_at":"2026-12-02","method":"desktop_browser_capture","note":"Independent local browser screenshot after placing a fourth stone; lightly resized only."}},
+    "access":{"login":"none","pricing":"free","language_codes":["en"]},"device_support":{"desktop":"tested_supported","mobile":"unknown"},"editorial":{"status":"published","featured_order":2.330},"added_at":"2026-12-02"
+  },
+  {
+    "id":"hexadek", "slug":"hexadek", "type":"games", "primary_category":"games", "subcategory":"games-puzzle",
+    "title_original":"Hexadek", "demo_url":"https://lzimmerman.github.io/hexadek/", "creator":{"name":"lzimmerman","profile_url":"https://github.com/lzimmerman"},
+    "locales":{
+      "zh":{"title":"Hexadek：六角彩砖堆叠","summary":"在六角棋盘放置彩色砖堆，用相邻同色砖组合出挑战目标。颜色同时附有不同符号。","action":"选择 Just play，开始第一关，在托盘选择一组砖并放入空棋格；观察 DECK 计数增加。","why":"一种节奏轻巧、规则逐渐展开的空间益智玩法。","limit":"独立桌面测试只完成首次放置，DECK 0/20→1/20、分数仍为0；未通关，未测其他模式、手机和离线安装。"},
+      "en":{"title":"Hexadek","summary":"Place colorful stacks on a hexagonal board and combine neighboring matching tiles in a spatial puzzle. Symbols differentiate the colors too.","action":"Choose Just play, start the first level, select a tray stack and place it into an empty hex. Watch the DECK counter increase.","why":"A gentle spatial puzzle with gradually introduced rules and a clean visual interface.","limit":"The independent desktop test confirmed the first placement only, DECK 0/20→1/20; score remained 0. Other modes, mobile, completion and offline installation were not tested."}
+    },
+    "ai_provenance":{"status":"author_claimed","usage":"coding","tools":["Claude"],"evidence_url":"https://github.com/lzimmerman/hexadek/blob/fb20beb0962e9864a1806fbfdf1c12f676277c21/README.md","description":{"zh":"作者 README 明确说明这是探索六角堆叠玩法的 Claude 项目。","en":"The creator's README explicitly identifies it as a Claude project exploring hex-stacking gameplay."}},
+    "sources":[{"url":"https://github.com/lzimmerman/hexadek"},{"url":"https://github.com/lzimmerman/hexadek/blob/fb20beb0962e9864a1806fbfdf1c12f676277c21/index.html"}],
+    "verification":{"level":"interaction_tested","availability":"available","last_checked_at":"2026-12-02","note":"Grok 与 Codex 独立在第一关点击红色砖堆并放入中心格，DECK 0/20→1/20，未通关。","note_en":"Grok and Codex independently placed the red stack in the center cell of level one; DECK changed from 0/20 to 1/20. Level completion not tested."},
+    "media":{"poster":{"src":"/media/hexadek-960.webp","base":"hexadek","width":1440,"height":900,"alt":{"zh":"六角棋盘中心格放有红心砖堆，底部是不同颜色和符号的托盘及 DECK 1/20。","en":"A red heart stack in the center of the hex board, with differently colored and marked stacks in the tray and DECK 1/20."}},"provenance":{"source_url":"https://lzimmerman.github.io/hexadek/","captured_at":"2026-12-02","method":"desktop_browser_capture","note":"Local browser screenshot after first verified placement; resized only."}},
+    "access":{"login":"none","pricing":"free","language_codes":["en"]},"device_support":{"desktop":"tested_supported","mobile":"unknown"},"editorial":{"status":"published","featured_order":2.331},"added_at":"2026-12-02"
   }
 ]

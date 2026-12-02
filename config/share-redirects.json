@@ -680,6 +680,16 @@
     "permanent": true
   },
   {
+    "source": "/hexadek",
+    "destination": "/en/works/hexadek/",
+    "permanent": true
+  },
+  {
+    "source": "/hexadek/",
+    "destination": "/en/works/hexadek/",
+    "permanent": true
+  },
+  {
     "source": "/hidden-layers",
     "destination": "/en/works/hidden-layers/",
     "permanent": true
@@ -817,6 +827,16 @@
   {
     "source": "/karagoz-shadow-theatre/",
     "destination": "/en/works/karagoz-shadow-theatre/",
+    "permanent": true
+  },
+  {
+    "source": "/karesansui",
+    "destination": "/en/works/karesansui/",
+    "permanent": true
+  },
+  {
+    "source": "/karesansui/",
+    "destination": "/en/works/karesansui/",
     "permanent": true
   },
   {
@@ -2460,6 +2480,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/hexadek",
+    "destination": "/works/hexadek/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/hexadek/",
+    "destination": "/works/hexadek/",
+    "permanent": true
+  },
+  {
     "source": "/zh/hidden-layers",
     "destination": "/works/hidden-layers/",
     "permanent": true
@@ -2597,6 +2627,16 @@
   {
     "source": "/zh/karagoz-shadow-theatre/",
     "destination": "/works/karagoz-shadow-theatre/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/karesansui",
+    "destination": "/works/karesansui/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/karesansui/",
+    "destination": "/works/karesansui/",
     "permanent": true
   },
   {

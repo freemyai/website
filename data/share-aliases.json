@@ -1068,6 +1068,8 @@
       "share_slug": "emberwake",
       "previous_slugs": [],
       "state": "active"
-    }
+    },
+    {"work_id":"karesansui","share_slug":"karesansui","previous_slugs":[],"state":"active"},
+    {"work_id":"hexadek","share_slug":"hexadek","previous_slugs":[],"state":"active"}
   ]
 }
