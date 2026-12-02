@@ -920,6 +920,16 @@
     "permanent": true
   },
   {
+    "source": "/koralpaper",
+    "destination": "/en/works/koralpaper/",
+    "permanent": true
+  },
+  {
+    "source": "/koralpaper/",
+    "destination": "/en/works/koralpaper/",
+    "permanent": true
+  },
+  {
     "source": "/labyrinthos",
     "destination": "/en/works/labyrinthos/",
     "permanent": true
@@ -2827,6 +2837,16 @@
   {
     "source": "/zh/koi-pond/",
     "destination": "/works/koi-pond/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/koralpaper",
+    "destination": "/works/koralpaper/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/koralpaper/",
+    "destination": "/works/koralpaper/",
     "permanent": true
   },
   {

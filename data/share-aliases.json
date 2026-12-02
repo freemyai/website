@@ -1081,6 +1081,7 @@
     {"work_id":"bloqtrix","share_slug":"bloqtrix","previous_slugs":[],"state":"active"},
     {"work_id":"codevember-fold","share_slug":"codevember-fold","previous_slugs":[],"state":"active"},
     {"work_id":"limpide","share_slug":"limpide","previous_slugs":[],"state":"active"},
-    {"work_id":"reefglass","share_slug":"reefglass","previous_slugs":[],"state":"active"}
+    {"work_id":"reefglass","share_slug":"reefglass","previous_slugs":[],"state":"active"},
+    {"work_id":"koralpaper","share_slug":"koralpaper","previous_slugs":[],"state":"active"}
   ]
 }
