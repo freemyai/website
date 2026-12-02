@@ -21,6 +21,14 @@ test('unconfirmed and restricted licenses remain explicit and never become open-
   }
 });
 
+test('a documented non-policy license is linked without claiming open-source eligibility or missing license evidence',()=>{
+  const cc={...source,license:{...source.license,status:'source_visible',expression:'CC-BY-4.0'}};
+  const html=renderLearningDetails({...work,learning:{...work.learning,sources:[cc]}},'en');
+  assert.match(html,/CC-BY-4\.0/);
+  assert.doesNotMatch(html,/license unconfirmed/i);
+  assert.doesNotMatch(html,/data-track-event="source_open"/);
+});
+
 test('unpublished, unavailable and unrelated resources leave no empty section',()=>{
   for(const change of [{publication:'candidate'},{availability:'unavailable'},{relation:'upstream'}]){
     assert.equal(renderLearningDetails({...work,learning:{...work.learning,sources:[{...source,...change}]}},'en'),'');

@@ -38,7 +38,11 @@ Grok 已核验的截图可从本机 outbox 放到 `assets/media/<slug>.jpg`；�
 
 Quantum Eraser、Ocean Currents、SVT 3D、BEE-X9 和 The Last Hexagon 的截图会自动补齐至 16:10，避免展示时裁掉两侧内容；Ocean Currents 的原始截图还会去掉边缘留白。更换截图时，应重新核对画面及记录的尺寸。
 
-投稿入口会打开本仓库的公开 GitHub issue，访客可以填写作品资料；网站本身不保存投稿数据。`vercel.json` 将 `dist` 配置为 Vercel 构建输出。
+## Community submissions / 社区投稿
+
+Made or discovered an interactive AI creation? [Submit a creation](https://freemy.ai/en/submit/) via GitHub, or [view public submissions](https://github.com/freemyai/website/issues). We review the queue every three days and credit creators when eligible works are featured. Include the original experience URL, creator, short description, AI involvement, and source or license information if available. Please do not post private information.
+
+欢迎自荐或推荐有趣的 AI 网页作品：[提交作品](https://freemy.ai/submit/) 或 [查看社区投稿](https://github.com/freemyai/website/issues)。每三天核查，真实体验和来源核验通过后署名收录。维护流程见 `docs/community-submissions.md`。投稿入口打开本仓库的公开 GitHub Issue；网站本身不保存投稿数据。`vercel.json` 将 `dist` 配置为 Vercel 构建输出。
 
 页面接入 Vercel Web Analytics 与 Speed Insights；访问和性能数据由 Vercel 收集，相关说明见网站隐私页。
 

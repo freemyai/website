@@ -1,5 +1,13 @@
 import { CONTACT_EMAIL, siteUrl } from './site-config.mjs';
 
+export const GITHUB_SUBMISSIONS_URL='https://github.com/freemyai/website/issues';
+export function githubSubmissionUrl(locale='en'){
+  if(!['zh','en'].includes(locale))throw new Error('Invalid submission locale');
+  const zh=locale==='zh',title=zh?'推荐作品 / Creation submission':'Creation submission';
+  const body=zh?'作品名称：\n体验网址：\n创作者：\n作品简介：\nAI 如何参与：\n相关来源（源码仓库 / 许可，如有）：':'Creation name:\nExperience URL:\nCreator:\nDescription:\nHow AI was involved:\nSources (repository / license, if available):';
+  return `${GITHUB_SUBMISSIONS_URL}/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+}
+
 export function buildMailto({kind='general',locale='en',work}={}){
   if(!['general','partnership','submission','correction'].includes(kind)||!['zh','en'].includes(locale))throw new Error('Invalid contact request');
   const zh=locale==='zh';

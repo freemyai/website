@@ -1460,6 +1460,26 @@
     "permanent": true
   },
   {
+    "source": "/salsa-360",
+    "destination": "/en/works/salsa-360/",
+    "permanent": true
+  },
+  {
+    "source": "/salsa-360/",
+    "destination": "/en/works/salsa-360/",
+    "permanent": true
+  },
+  {
+    "source": "/salsa-history",
+    "destination": "/en/works/salsa-history/",
+    "permanent": true
+  },
+  {
+    "source": "/salsa-history/",
+    "destination": "/en/works/salsa-history/",
+    "permanent": true
+  },
+  {
     "source": "/scenario-agent-fps",
     "destination": "/en/works/scenario-agent-fps/",
     "permanent": true
@@ -3307,6 +3327,26 @@
   {
     "source": "/zh/sakura-river-valley/",
     "destination": "/works/sakura-river-valley/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/salsa-360",
+    "destination": "/works/salsa-360/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/salsa-360/",
+    "destination": "/works/salsa-360/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/salsa-history",
+    "destination": "/works/salsa-history/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/salsa-history/",
+    "destination": "/works/salsa-history/",
     "permanent": true
   },
   {

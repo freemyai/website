@@ -10,6 +10,7 @@ const trackProvider = source => ['github','huggingface'].includes(source.provide
 
 function codeLabel(source,lang,open){
   const m=messages[lang];
+  if(!open && source.license?.status==='source_visible' && source.license.expression && safeLearningUrl(source.license.evidence_url))return lang==='zh'?'公开代码（附许可证，未标记开源）':'Public code (license documented, not marked open-source)';
   if(!open && ['source_visible','unknown'].includes(source.license?.status))return m.publicCode;
   if(!open && source.license?.status==='restricted')return m.restrictedCode;
   const scope=lang==='zh'?{full_project:'源码',frontend:'前端源码',module:'模块源码'}:{full_project:'source',frontend:'front-end source',module:'module source'};

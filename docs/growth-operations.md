@@ -20,4 +20,5 @@
 
 - 维护 5 个新增主题合集的真实内容、作者和源码记录、双语元信息与社交封面；在现有作品里扩展有质量的关联推荐。新增内容前运行 `npm test`、`npm run lint`、`npm run typecheck`、`npm run build`、`npm run seo:audit`、`npm run share:check`。
 - 每三天按 `docs/availability-operations.md` 巡查所有原站（不只首页精选），异常按证据记录，必要时下架但保留原始详情与分享历史；逐步补测尚未有交互/手机证据的作品。
+- 每三天按 `docs/community-submissions.md` 独立巡查 GitHub 社区投稿与 PR；核验、去重、收录后在原 Issue 留正式详情链接，避免重复回复或盲目合并。
 - Google Search Console 需要站点所有者授权；接通后提交 `https://freemy.ai/sitemap.xml`，每周观测实际索引量、覆盖问题、查询词、CTR 和页面点击。现有 SEO 静态/线上检查只能证明技术信号，不代表已收录、排名或流量。
