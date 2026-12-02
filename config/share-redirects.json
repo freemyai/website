@@ -1320,6 +1320,16 @@
     "permanent": true
   },
   {
+    "source": "/rhino-ev",
+    "destination": "/en/works/rhino-ev/",
+    "permanent": true
+  },
+  {
+    "source": "/rhino-ev/",
+    "destination": "/en/works/rhino-ev/",
+    "permanent": true
+  },
+  {
     "source": "/roadster-explorer",
     "destination": "/en/works/roadster-explorer/",
     "permanent": true
@@ -3117,6 +3127,16 @@
   {
     "source": "/zh/regolith/",
     "destination": "/works/regolith/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/rhino-ev",
+    "destination": "/works/rhino-ev/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/rhino-ev/",
+    "destination": "/works/rhino-ev/",
     "permanent": true
   },
   {
