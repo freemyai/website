@@ -1002,6 +1002,16 @@
       "permanent": true
     },
     {
+      "source": "/limpide",
+      "destination": "/en/works/limpide/",
+      "permanent": true
+    },
+    {
+      "source": "/limpide/",
+      "destination": "/en/works/limpide/",
+      "permanent": true
+    },
+    {
       "source": "/linear-systems-visualizer",
       "destination": "/en/works/linear-systems-visualizer/",
       "permanent": true
@@ -2889,6 +2899,16 @@
     {
       "source": "/zh/lili-last-door/",
       "destination": "/works/lili-last-door/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/limpide",
+      "destination": "/works/limpide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/limpide/",
+      "destination": "/works/limpide/",
       "permanent": true
     },
     {
