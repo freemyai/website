@@ -182,6 +182,16 @@
       "permanent": true
     },
     {
+      "source": "/bloqtrix",
+      "destination": "/en/works/bloqtrix/",
+      "permanent": true
+    },
+    {
+      "source": "/bloqtrix/",
+      "destination": "/en/works/bloqtrix/",
+      "permanent": true
+    },
+    {
       "source": "/bosphore-1819",
       "destination": "/en/works/bosphore-1819/",
       "permanent": true
@@ -2049,6 +2059,16 @@
     {
       "source": "/zh/blackhole-lab/",
       "destination": "/works/blackhole-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/bloqtrix",
+      "destination": "/works/bloqtrix/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/bloqtrix/",
+      "destination": "/works/bloqtrix/",
       "permanent": true
     },
     {
