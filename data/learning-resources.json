@@ -2912,13 +2912,15 @@
       "work_id": "moon-phases-explorer",
       "search": {
         "status": "searched",
-        "checked_at": "2026-11-21",
+        "checked_at": "2026-12-02",
         "notes": {
-          "zh": "作者文章链接此应用，但尚未确认具体代码目录和许可证。",
-          "en": "The creator article links this app; a specific code directory and license were not confirmed."
+          "zh": "已复核作者文章直接介绍并链接此应用；应用自身许可仍未确认。",
+          "en": "Reviewed the creator's article describing and linking this app; the app's own license remains unconfirmed."
         }
       },
-      "sources": [],
+      "sources": [
+        {"id":"moon-phases-explorer-author-guide","provider":"other","kind":"author_guide","url":"https://arunprakash-a.github.io/2026/06/15/Interactive-Science-Visualizations.html","repository_url":null,"relation":"exact_project","code_scope":"not_applicable","match_status":"verified","availability":"available","license":{"status":"not_applicable","expression":null,"evidence_url":null,"scope_note":{"zh":"链接作者公开的创作说明，不复制文章或授予应用源码许可。","en":"Links the creator's public creation notes; does not reproduce the article or establish the app's code license."}},"evidence":[{"type":"author_docs","url":"https://arunprakash-a.github.io/2026/06/15/Interactive-Science-Visualizations.html","summary":"The author describes the Moon Phases Explorer and links its live experience."},{"type":"demo_link","url":"https://arunprakash-a.github.io/apps/moon-phases/","summary":"Matching public interactive visualization."}],"checked_at":"2026-12-02","revision":null,"publication":"published","notes":{"zh":"仅链接作者文章，未确认应用许可证。","en":"Creator article link only; the app license was not established."}}
+      ],
       "learning_note": {
         "status": "absent",
         "kind": null,
@@ -2928,6 +2930,15 @@
         "evidence_urls": []
       },
       "technical_tags": []
+    },
+    {
+      "work_id":"aquarelle",
+      "search":{"status":"searched","checked_at":"2026-12-02","notes":{"zh":"公开源码与同一固定版本的在线 HTML 完全一致；作者提供对应提示词与制作记录。未查到明确仓库许可。","en":"Pinned public HTML matches the live HTML; the creator provides corresponding prompt and notes. Repository license is unconfirmed."}},
+      "sources":[
+        {"id":"aquarelle-github","provider":"github","kind":"source_code","url":"https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files/blob/86ad33f7928bd6289b84ef9049c39a6d5bbc4fe0/094-watercolor-landscapes.html","repository_url":"https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files","relation":"exact_project","code_scope":"frontend","match_status":"verified","availability":"available","license":{"status":"source_visible","expression":null,"evidence_url":null,"scope_note":{"zh":"对应 HTML 公开可读，未确认仓库许可证；不授予再利用许可。","en":"The matching HTML is publicly readable; no repository license was established. No reuse license is implied."}},"evidence":[{"type":"source_file","url":"https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files/blob/86ad33f7928bd6289b84ef9049c39a6d5bbc4fe0/094-watercolor-landscapes.html","summary":"Pinned HTML matched the live page in an independent December 2 fetch."},{"type":"demo_link","url":"https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/094-watercolor-landscapes.html","summary":"Matching live watercolor experience."}],"checked_at":"2026-12-02","revision":"86ad33f7928bd6289b84ef9049c39a6d5bbc4fe0","publication":"published","notes":{"zh":"仅公开源码链接，不标记开源，不提供代码复制。","en":"Public code link only; no open-source badge or code reproduction."}},
+        {"id":"aquarelle-author-guide","provider":"github","kind":"author_guide","url":"https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files/blob/86ad33f7928bd6289b84ef9049c39a6d5bbc4fe0/094-watercolor-landscapes.txt","repository_url":"https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files","relation":"exact_project","code_scope":"not_applicable","match_status":"verified","availability":"available","license":{"status":"not_applicable","expression":null,"evidence_url":null,"scope_note":{"zh":"链接作者对应提示词与说明，不表示已确认源码许可。","en":"Links the matching creator prompt and notes; no code license is implied."}},"evidence":[{"type":"author_docs","url":"https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files/blob/86ad33f7928bd6289b84ef9049c39a6d5bbc4fe0/094-watercolor-landscapes.txt","summary":"The creator's numbered notes identify Aquarelle and describe its watercolor palette interactions."}],"checked_at":"2026-12-02","revision":"86ad33f7928bd6289b84ef9049c39a6d5bbc4fe0","publication":"published","notes":{"zh":"只引用公开原文入口。","en":"Link to the public original notes only."}}
+      ],
+      "learning_note":{"status":"absent","kind":null,"zh_path":null,"en_path":null,"reviewed_at":null,"evidence_urls":[]},"technical_tags":[]
     },
     {
       "work_id": "codequest-survival",

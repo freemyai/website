@@ -691,10 +691,10 @@
       "mobile": "unknown"
     },
     "verification": {
-      "level": "page_rendered",
-      "last_checked_at": "2026-11-11",
-      "note": "已在桌面浏览器打开作品并捕获实际画面；完整交互及手机尚未核验。",
-      "note_en": "The original experience was rendered and captured in a desktop browser; the full interaction and mobile have not been verified."
+      "level": "interaction_tested",
+      "last_checked_at": "2026-12-02",
+      "note": "桌面浏览器已取得实际画面；独立触屏模拟关闭自动绘画、清空并拖动画笔生成 12 重对称图案，截图已由 Freemy 复核。未测实体手机。",
+      "note_en": "Desktop browser capture exists; a reviewed independent touch-emulation test cleared the canvas and drew a 12-fold pattern. Physical phones have not been tested."
     },
     "editorial": {
       "status": "published",
@@ -1421,10 +1421,10 @@
       "mobile": "unknown"
     },
     "verification": {
-      "level": "page_rendered",
-      "last_checked_at": "2026-11-11",
-      "note": "已在桌面浏览器打开作品并捕获实际画面；完整交互及手机尚未核验。",
-      "note_en": "The original experience was rendered and captured in a desktop browser; the full interaction and mobile have not been verified."
+      "level": "interaction_tested",
+      "last_checked_at": "2026-12-02",
+      "note": "桌面浏览器已取得实际画面；独立触屏模拟切换春绿配色并呈现新水彩画，前后截图已复核。未测完整控制项及实体手机。",
+      "note_en": "Desktop browser capture exists; a reviewed independent touch-emulation test changed the seasonal palette and painted a new landscape. Not all controls or physical phones were tested."
     },
     "editorial": {
       "status": "published",

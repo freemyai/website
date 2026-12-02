@@ -13,6 +13,7 @@
 - [x] Add five substantive bilingual themed collections with original notes and real cover assets; verify crawlability and structured metadata.
 - [x] Add bounded campaign arrival and recent original-site click attribution and documented weekly measurement/curation workflow; test invalid parameters and QA/off modes.
 - [x] Independently test five mobile candidates; record two supported touch-emulation experiences and three unknown. Run all 209 tests, lint, validate, build, SEO and share audit; complete independent code review and address important findings.
-- [ ] Collect and independently review Grok's remaining mobile evidence through existing daily operations. Verify production deployment and campaign event ingestion; connect Search Console once property access is available.
+- [x] Collect Grok's final eight-work touch-emulation report; match all 18 screenshot hashes and independently inspect the six additional before/after pairs. Record eight supported core interactions (not physical devices) in the registry; retain unresolved Nakaya check and add confirmed public learning links without claiming unverified licenses.
+- [ ] Verify final production deployment and campaign event ingestion; connect Search Console once property access is available.
 
 Review focus: unavailable pick disappears; missing mobile evidence is never marketed as supported; filters operate over the entire Explore gallery even when paginated; stale popularity data is labeled with its actual date range; a campaign URL cannot leak arbitrary query text.
