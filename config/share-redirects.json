@@ -90,6 +90,16 @@
     "permanent": true
   },
   {
+    "source": "/aurora-synth",
+    "destination": "/en/works/aurora-synth/",
+    "permanent": true
+  },
+  {
+    "source": "/aurora-synth/",
+    "destination": "/en/works/aurora-synth/",
+    "permanent": true
+  },
+  {
     "source": "/baron",
     "destination": "/en/works/baron/",
     "permanent": true
@@ -1927,6 +1937,16 @@
   {
     "source": "/zh/atlantis/",
     "destination": "/works/atlantis/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/aurora-synth",
+    "destination": "/works/aurora-synth/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/aurora-synth/",
+    "destination": "/works/aurora-synth/",
     "permanent": true
   },
   {
