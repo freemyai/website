@@ -250,6 +250,16 @@
     "permanent": true
   },
   {
+    "source": "/chorus-garden",
+    "destination": "/en/works/chorus-garden/",
+    "permanent": true
+  },
+  {
+    "source": "/chorus-garden/",
+    "destination": "/en/works/chorus-garden/",
+    "permanent": true
+  },
+  {
     "source": "/chroma",
     "destination": "/en/works/chroma/",
     "permanent": true
@@ -647,6 +657,16 @@
   {
     "source": "/harmonograph/",
     "destination": "/en/works/harmonograph/",
+    "permanent": true
+  },
+  {
+    "source": "/harmony-worlds",
+    "destination": "/en/works/harmony-worlds/",
+    "permanent": true
+  },
+  {
+    "source": "/harmony-worlds/",
+    "destination": "/en/works/harmony-worlds/",
     "permanent": true
   },
   {
@@ -2060,6 +2080,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/chorus-garden",
+    "destination": "/works/chorus-garden/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/chorus-garden/",
+    "destination": "/works/chorus-garden/",
+    "permanent": true
+  },
+  {
     "source": "/zh/chroma",
     "destination": "/works/chroma/",
     "permanent": true
@@ -2457,6 +2487,16 @@
   {
     "source": "/zh/harmonograph/",
     "destination": "/works/harmonograph/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/harmony-worlds",
+    "destination": "/works/harmony-worlds/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/harmony-worlds/",
+    "destination": "/works/harmony-worlds/",
     "permanent": true
   },
   {
