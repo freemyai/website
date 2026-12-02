@@ -1152,6 +1152,16 @@
       "permanent": true
     },
     {
+      "source": "/ohmwork",
+      "destination": "/en/works/ohmwork/",
+      "permanent": true
+    },
+    {
+      "source": "/ohmwork/",
+      "destination": "/en/works/ohmwork/",
+      "permanent": true
+    },
+    {
       "source": "/omage-1",
       "destination": "/en/works/omage-1/",
       "permanent": true
@@ -2979,6 +2989,16 @@
     {
       "source": "/zh/ocean-currents/",
       "destination": "/works/ocean-currents/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/ohmwork",
+      "destination": "/works/ohmwork/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/ohmwork/",
+      "destination": "/works/ohmwork/",
       "permanent": true
     },
     {

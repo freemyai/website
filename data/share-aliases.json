@@ -1073,6 +1073,7 @@
     {"work_id":"hexadek","share_slug":"hexadek","previous_slugs":[],"state":"active"},
     {"work_id":"rhino-ev","share_slug":"rhino-ev","previous_slugs":[],"state":"active"},
     {"work_id":"chorus-garden","share_slug":"chorus-garden","previous_slugs":[],"state":"active"},
-    {"work_id":"harmony-worlds","share_slug":"harmony-worlds","previous_slugs":[],"state":"active"}
+    {"work_id":"harmony-worlds","share_slug":"harmony-worlds","previous_slugs":[],"state":"active"},
+    {"work_id":"ohmwork","share_slug":"ohmwork","previous_slugs":[],"state":"active"}
   ]
 }
