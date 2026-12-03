@@ -6,8 +6,21 @@
   "functions": {
     "api/insights.mjs": {
       "includeFiles": "data/*.json"
+    },
+    "api/newsletter.mjs": {
+      "maxDuration": 60
+    },
+    "api/newsletter-digest.mjs": {
+      "includeFiles": "data/gallery.json",
+      "maxDuration": 120
     }
   },
+  "crons": [
+    {
+      "path": "/api/newsletter-digest/",
+      "schedule": "0 1 * * *"
+    }
+  ],
   "cleanUrls": true,
   "trailingSlash": true,
   "redirects": [

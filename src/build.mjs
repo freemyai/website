@@ -15,7 +15,7 @@ const c=loadCatalog(), manifest=buildPageManifest(c);
 fs.rmSync(out,{recursive:true,force:true});
 fs.mkdirSync(path.join(out,'assets'),{recursive:true});
 fs.mkdirSync(path.join(out,'media'),{recursive:true});
-for(const name of ['style.css','app.mjs','analytics.mjs','share.mjs','share-qr.mjs','navigation-state.mjs','favicon.svg']) fs.copyFileSync(path.join(root,'assets',name),path.join(out,'assets',name));
+for(const name of ['style.css','app.mjs','analytics.mjs','share.mjs','share-qr.mjs','navigation-state.mjs','newsletter.mjs','newsletter-confirm.mjs','favicon.svg']) fs.copyFileSync(path.join(root,'assets',name),path.join(out,'assets',name));
 fs.cpSync(path.join(root,'assets/vendor'),path.join(out,'assets/vendor'),{recursive:true});
 fs.cpSync(path.join(root,'assets/icons'),path.join(out,'assets/icons'),{recursive:true,filter:src=>!src.endsWith('README.md')});
 fs.copyFileSync(path.join(root,'src/catalog.mjs'),path.join(out,'assets/catalog.mjs'));
