@@ -360,6 +360,16 @@
     "permanent": true
   },
   {
+    "source": "/cold-smoke",
+    "destination": "/en/works/cold-smoke/",
+    "permanent": true
+  },
+  {
+    "source": "/cold-smoke/",
+    "destination": "/en/works/cold-smoke/",
+    "permanent": true
+  },
+  {
     "source": "/coloured-pencil",
     "destination": "/en/works/coloured-pencil/",
     "permanent": true
@@ -2317,6 +2327,16 @@
   {
     "source": "/zh/codevember-tension/",
     "destination": "/works/codevember-tension/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/cold-smoke",
+    "destination": "/works/cold-smoke/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/cold-smoke/",
+    "destination": "/works/cold-smoke/",
     "permanent": true
   },
   {

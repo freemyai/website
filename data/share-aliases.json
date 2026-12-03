@@ -116,6 +116,12 @@
       "state": "active"
     },
     {
+      "work_id": "cold-smoke",
+      "share_slug": "cold-smoke",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "codevember-tension",
       "share_slug": "codevember-tension",
       "previous_slugs": [],
