@@ -2,6 +2,8 @@
   "schema_version": 1,
   "base_commit": "81c20095eee287a39b2cbe1cc1ec61f1847367ef",
   "records": [
+    {"work_id":"earth-antenna","search":{"status":"searched","checked_at":"2026-12-03","notes":{"zh":"原站及作者作品目录均可访问，目录明确指向该天文可视化。原站未发现源码许可入口；精确域名、题名及公开仓库检索未确认对应的项目源码与明确许可。此次检索不代表确认闭源。","en":"The live astronomy visualization and the creator's project index are reachable, and the index links the exact experience. No source-license link was found on the live page; searches by the exact domain, title and public repository metadata did not establish matching project source and an explicit license. This does not establish that the work is closed source."}},"sources":[],"learning_note":{"status":"absent","kind":null,"zh_path":null,"en_path":null,"reviewed_at":null,"evidence_urls":[]},"technical_tags":[]},
+    {"work_id":"a-space-mining-game","search":{"status":"searched","checked_at":"2026-12-03","notes":{"zh":"原站及作者工作室主页均可访问。工作室主页指向作者的公开主页仓库，仓库注明 MIT，但 README 未标识此精确游戏或独立体验域名，未确认该许可覆盖此游戏源码。此次仅核公开来源与许可，不新增源码链接。","en":"The live game and the creator's studio homepage are reachable. The studio links the creator's public homepage repository, which declares MIT, but that repository's README does not identify this exact game or its separate experience domain. Its license has not been established to cover the game source. Only public provenance and license metadata were reviewed; no new source link."}},"sources":[],"learning_note":{"status":"absent","kind":null,"zh_path":null,"en_path":null,"reviewed_at":null,"evidence_urls":[]},"technical_tags":[]},
     {
       "work_id": "huamo",
       "search": {
