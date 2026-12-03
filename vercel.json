@@ -1362,6 +1362,16 @@
       "permanent": true
     },
     {
+      "source": "/pluck-lab",
+      "destination": "/en/works/pluck-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/pluck-lab/",
+      "destination": "/en/works/pluck-lab/",
+      "permanent": true
+    },
+    {
       "source": "/polybop",
       "destination": "/en/works/polybop/",
       "permanent": true
@@ -3279,6 +3289,16 @@
     {
       "source": "/zh/planet-forge/",
       "destination": "/works/planet-forge/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/pluck-lab",
+      "destination": "/works/pluck-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/pluck-lab/",
+      "destination": "/works/pluck-lab/",
       "permanent": true
     },
     {
