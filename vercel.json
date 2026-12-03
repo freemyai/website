@@ -1202,6 +1202,16 @@
       "permanent": true
     },
     {
+      "source": "/ocula",
+      "destination": "/en/works/ocula/",
+      "permanent": true
+    },
+    {
+      "source": "/ocula/",
+      "destination": "/en/works/ocula/",
+      "permanent": true
+    },
+    {
       "source": "/ohmwork",
       "destination": "/en/works/ohmwork/",
       "permanent": true
@@ -3129,6 +3139,16 @@
     {
       "source": "/zh/ocean-currents/",
       "destination": "/works/ocean-currents/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/ocula",
+      "destination": "/works/ocula/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/ocula/",
+      "destination": "/works/ocula/",
       "permanent": true
     },
     {
