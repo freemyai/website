@@ -1084,6 +1084,7 @@
     {"work_id":"reefglass","share_slug":"reefglass","previous_slugs":[],"state":"active"},
     {"work_id":"koralpaper","share_slug":"koralpaper","previous_slugs":[],"state":"active"},
     {"work_id":"pluck-lab","share_slug":"pluck-lab","previous_slugs":[],"state":"active"},
-    {"work_id":"ocula","share_slug":"ocula","previous_slugs":[],"state":"active"}
+    {"work_id":"ocula","share_slug":"ocula","previous_slugs":[],"state":"active"},
+    {"work_id":"fjord-flight","share_slug":"fjord-flight","previous_slugs":[],"state":"active"}
   ]
 }

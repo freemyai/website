@@ -560,6 +560,16 @@
     "permanent": true
   },
   {
+    "source": "/fjord-flight",
+    "destination": "/en/works/fjord-flight/",
+    "permanent": true
+  },
+  {
+    "source": "/fjord-flight/",
+    "destination": "/en/works/fjord-flight/",
+    "permanent": true
+  },
+  {
     "source": "/form-01",
     "destination": "/en/works/form-01/",
     "permanent": true
@@ -2497,6 +2507,16 @@
   {
     "source": "/zh/felt-world/",
     "destination": "/works/felt-world/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/fjord-flight",
+    "destination": "/works/fjord-flight/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/fjord-flight/",
+    "destination": "/works/fjord-flight/",
     "permanent": true
   },
   {
