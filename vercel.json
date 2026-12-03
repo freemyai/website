@@ -945,6 +945,16 @@
       "permanent": true
     },
     {
+      "source": "/kartiokello",
+      "destination": "/en/works/kartiokello/",
+      "permanent": true
+    },
+    {
+      "source": "/kartiokello/",
+      "destination": "/en/works/kartiokello/",
+      "permanent": true
+    },
+    {
       "source": "/knockbots",
       "destination": "/en/works/knockbots/",
       "permanent": true
@@ -2892,6 +2902,16 @@
     {
       "source": "/zh/kartboard/",
       "destination": "/works/kartboard/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/kartiokello",
+      "destination": "/works/kartiokello/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/kartiokello/",
+      "destination": "/works/kartiokello/",
       "permanent": true
     },
     {
