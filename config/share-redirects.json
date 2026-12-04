@@ -990,6 +990,16 @@
     "permanent": true
   },
   {
+    "source": "/lanterntown",
+    "destination": "/en/works/lanterntown/",
+    "permanent": true
+  },
+  {
+    "source": "/lanterntown/",
+    "destination": "/en/works/lanterntown/",
+    "permanent": true
+  },
+  {
     "source": "/last-hexagon",
     "destination": "/en/works/last-hexagon/",
     "permanent": true
@@ -2987,6 +2997,16 @@
   {
     "source": "/zh/lantern-sums/",
     "destination": "/works/lantern-sums/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/lanterntown",
+    "destination": "/works/lanterntown/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/lanterntown/",
+    "destination": "/works/lanterntown/",
     "permanent": true
   },
   {

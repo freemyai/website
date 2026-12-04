@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "lanterntown",
+      "share_slug": "lanterntown",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "codevember-labyrinth",
       "share_slug": "codevember-labyrinth",
       "previous_slugs": [],
