@@ -1445,6 +1445,16 @@
       "permanent": true
     },
     {
+      "source": "/physical-modeling-piano-f1",
+      "destination": "/en/works/physical-modeling-piano-f1/",
+      "permanent": true
+    },
+    {
+      "source": "/physical-modeling-piano-f1/",
+      "destination": "/en/works/physical-modeling-piano-f1/",
+      "permanent": true
+    },
+    {
       "source": "/physics-of-driving",
       "destination": "/en/works/physics-of-driving/",
       "permanent": true
@@ -3482,6 +3492,16 @@
     {
       "source": "/zh/pendulum-lab/",
       "destination": "/works/pendulum-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/physical-modeling-piano-f1",
+      "destination": "/works/physical-modeling-piano-f1/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/physical-modeling-piano-f1/",
+      "destination": "/works/physical-modeling-piano-f1/",
       "permanent": true
     },
     {
