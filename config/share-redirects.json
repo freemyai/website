@@ -600,6 +600,16 @@
     "permanent": true
   },
   {
+    "source": "/four-elements",
+    "destination": "/en/works/four-elements/",
+    "permanent": true
+  },
+  {
+    "source": "/four-elements/",
+    "destination": "/en/works/four-elements/",
+    "permanent": true
+  },
+  {
     "source": "/frank-kelp",
     "destination": "/en/works/frank-kelp/",
     "permanent": true
@@ -2627,6 +2637,16 @@
   {
     "source": "/zh/form-01/",
     "destination": "/works/form-01/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/four-elements",
+    "destination": "/works/four-elements/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/four-elements/",
+    "destination": "/works/four-elements/",
     "permanent": true
   },
   {

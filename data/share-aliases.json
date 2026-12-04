@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "four-elements",
+      "share_slug": "four-elements",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "klangfiguren",
       "share_slug": "klangfiguren",
       "previous_slugs": [],
