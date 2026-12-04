@@ -1395,6 +1395,16 @@
       "permanent": true
     },
     {
+      "source": "/physics-of-driving",
+      "destination": "/en/works/physics-of-driving/",
+      "permanent": true
+    },
+    {
+      "source": "/physics-of-driving/",
+      "destination": "/en/works/physics-of-driving/",
+      "permanent": true
+    },
+    {
       "source": "/pinball-ui",
       "destination": "/en/works/pinball-ui/",
       "permanent": true
@@ -3372,6 +3382,16 @@
     {
       "source": "/zh/pendulum-lab/",
       "destination": "/works/pendulum-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/physics-of-driving",
+      "destination": "/works/physics-of-driving/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/physics-of-driving/",
+      "destination": "/works/physics-of-driving/",
       "permanent": true
     },
     {
