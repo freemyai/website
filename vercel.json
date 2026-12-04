@@ -1885,6 +1885,16 @@
       "permanent": true
     },
     {
+      "source": "/tea-nook",
+      "destination": "/en/works/tea-nook/",
+      "permanent": true
+    },
+    {
+      "source": "/tea-nook/",
+      "destination": "/en/works/tea-nook/",
+      "permanent": true
+    },
+    {
       "source": "/terrain-rover",
       "destination": "/en/works/terrain-rover/",
       "permanent": true
@@ -3932,6 +3942,16 @@
     {
       "source": "/zh/svt-3d/",
       "destination": "/works/svt-3d/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/tea-nook",
+      "destination": "/works/tea-nook/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/tea-nook/",
+      "destination": "/works/tea-nook/",
       "permanent": true
     },
     {

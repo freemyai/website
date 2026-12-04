@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "tea-nook",
+      "share_slug": "tea-nook",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "physical-modeling-piano-f1",
       "share_slug": "physical-modeling-piano-f1",
       "previous_slugs": [],
