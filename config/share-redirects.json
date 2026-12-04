@@ -940,6 +940,16 @@
     "permanent": true
   },
   {
+    "source": "/klangfiguren",
+    "destination": "/en/works/klangfiguren/",
+    "permanent": true
+  },
+  {
+    "source": "/klangfiguren/",
+    "destination": "/en/works/klangfiguren/",
+    "permanent": true
+  },
+  {
     "source": "/knockbots",
     "destination": "/en/works/knockbots/",
     "permanent": true
@@ -2957,6 +2967,16 @@
   {
     "source": "/zh/kartiokello/",
     "destination": "/works/kartiokello/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/klangfiguren",
+    "destination": "/works/klangfiguren/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/klangfiguren/",
+    "destination": "/works/klangfiguren/",
     "permanent": true
   },
   {
