@@ -1090,6 +1090,16 @@
     "permanent": true
   },
   {
+    "source": "/maher-magic-puzzle",
+    "destination": "/en/works/maher-magic-puzzle/",
+    "permanent": true
+  },
+  {
+    "source": "/maher-magic-puzzle/",
+    "destination": "/en/works/maher-magic-puzzle/",
+    "permanent": true
+  },
+  {
     "source": "/math-animals",
     "destination": "/en/works/math-animals/",
     "permanent": true
@@ -3097,6 +3107,16 @@
   {
     "source": "/zh/magic-english-buddy/",
     "destination": "/works/magic-english-buddy/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/maher-magic-puzzle",
+    "destination": "/works/maher-magic-puzzle/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/maher-magic-puzzle/",
+    "destination": "/works/maher-magic-puzzle/",
     "permanent": true
   },
   {
