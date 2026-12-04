@@ -1165,6 +1165,16 @@
       "permanent": true
     },
     {
+      "source": "/moyun",
+      "destination": "/en/works/moyun/",
+      "permanent": true
+    },
+    {
+      "source": "/moyun/",
+      "destination": "/en/works/moyun/",
+      "permanent": true
+    },
+    {
       "source": "/mpump",
       "destination": "/en/works/mpump/",
       "permanent": true
@@ -3132,6 +3142,16 @@
     {
       "source": "/zh/moon-phases-explorer/",
       "destination": "/works/moon-phases-explorer/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/moyun",
+      "destination": "/works/moyun/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/moyun/",
+      "destination": "/works/moyun/",
       "permanent": true
     },
     {

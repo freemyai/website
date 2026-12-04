@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "moyun",
+      "share_slug": "moyun",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "a-space-mining-game",
       "share_slug": "a-space-mining-game",
       "previous_slugs": [],
