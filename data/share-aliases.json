@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "codevember-labyrinth",
+      "share_slug": "codevember-labyrinth",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "physics-of-driving",
       "share_slug": "physics-of-driving",
       "previous_slugs": [],
