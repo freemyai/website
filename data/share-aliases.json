@@ -2,6 +2,48 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "webgpu-virtual-mesh",
+      "share_slug": "webgpu-virtual-mesh",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "piano-chords-guide",
+      "share_slug": "piano-chords-guide",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "petalwake",
+      "share_slug": "petalwake",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "fish-tank-screen",
+      "share_slug": "fish-tank-screen",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "huarong-road",
+      "share_slug": "huarong-road",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "mochi-breakout",
+      "share_slug": "mochi-breakout",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "kanly",
+      "share_slug": "kanly",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "tea-nook",
       "share_slug": "tea-nook",
       "previous_slugs": [],

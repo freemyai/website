@@ -615,6 +615,16 @@
       "permanent": true
     },
     {
+      "source": "/fish-tank-screen",
+      "destination": "/en/works/fish-tank-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/fish-tank-screen/",
+      "destination": "/en/works/fish-tank-screen/",
+      "permanent": true
+    },
+    {
       "source": "/fjord-flight",
       "destination": "/en/works/fjord-flight/",
       "permanent": true
@@ -845,6 +855,16 @@
       "permanent": true
     },
     {
+      "source": "/huarong-road",
+      "destination": "/en/works/huarong-road/",
+      "permanent": true
+    },
+    {
+      "source": "/huarong-road/",
+      "destination": "/en/works/huarong-road/",
+      "permanent": true
+    },
+    {
       "source": "/human-md",
       "destination": "/en/works/human-md/",
       "permanent": true
@@ -932,6 +952,16 @@
     {
       "source": "/jamily/",
       "destination": "/en/works/jamily/",
+      "permanent": true
+    },
+    {
+      "source": "/kanly",
+      "destination": "/en/works/kanly/",
+      "permanent": true
+    },
+    {
+      "source": "/kanly/",
+      "destination": "/en/works/kanly/",
       "permanent": true
     },
     {
@@ -1182,6 +1212,16 @@
     {
       "source": "/merrow-pocket-plan/",
       "destination": "/en/works/merrow-pocket-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/mochi-breakout",
+      "destination": "/en/works/mochi-breakout/",
+      "permanent": true
+    },
+    {
+      "source": "/mochi-breakout/",
+      "destination": "/en/works/mochi-breakout/",
       "permanent": true
     },
     {
@@ -1445,6 +1485,16 @@
       "permanent": true
     },
     {
+      "source": "/petalwake",
+      "destination": "/en/works/petalwake/",
+      "permanent": true
+    },
+    {
+      "source": "/petalwake/",
+      "destination": "/en/works/petalwake/",
+      "permanent": true
+    },
+    {
       "source": "/physical-modeling-piano-f1",
       "destination": "/en/works/physical-modeling-piano-f1/",
       "permanent": true
@@ -1462,6 +1512,16 @@
     {
       "source": "/physics-of-driving/",
       "destination": "/en/works/physics-of-driving/",
+      "permanent": true
+    },
+    {
+      "source": "/piano-chords-guide",
+      "destination": "/en/works/piano-chords-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/piano-chords-guide/",
+      "destination": "/en/works/piano-chords-guide/",
       "permanent": true
     },
     {
@@ -2022,6 +2082,16 @@
     {
       "source": "/web-bayan/",
       "destination": "/en/works/web-bayan/",
+      "permanent": true
+    },
+    {
+      "source": "/webgpu-virtual-mesh",
+      "destination": "/en/works/webgpu-virtual-mesh/",
+      "permanent": true
+    },
+    {
+      "source": "/webgpu-virtual-mesh/",
+      "destination": "/en/works/webgpu-virtual-mesh/",
       "permanent": true
     },
     {
@@ -2675,6 +2745,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/fish-tank-screen",
+      "destination": "/works/fish-tank-screen/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/fish-tank-screen/",
+      "destination": "/works/fish-tank-screen/",
+      "permanent": true
+    },
+    {
       "source": "/zh/fjord-flight",
       "destination": "/works/fjord-flight/",
       "permanent": true
@@ -2905,6 +2985,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/huarong-road",
+      "destination": "/works/huarong-road/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/huarong-road/",
+      "destination": "/works/huarong-road/",
+      "permanent": true
+    },
+    {
       "source": "/zh/human-md",
       "destination": "/works/human-md/",
       "permanent": true
@@ -2992,6 +3082,16 @@
     {
       "source": "/zh/jamily/",
       "destination": "/works/jamily/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/kanly",
+      "destination": "/works/kanly/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/kanly/",
+      "destination": "/works/kanly/",
       "permanent": true
     },
     {
@@ -3242,6 +3342,16 @@
     {
       "source": "/zh/merrow-pocket-plan/",
       "destination": "/works/merrow-pocket-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/mochi-breakout",
+      "destination": "/works/mochi-breakout/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/mochi-breakout/",
+      "destination": "/works/mochi-breakout/",
       "permanent": true
     },
     {
@@ -3505,6 +3615,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/petalwake",
+      "destination": "/works/petalwake/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/petalwake/",
+      "destination": "/works/petalwake/",
+      "permanent": true
+    },
+    {
       "source": "/zh/physical-modeling-piano-f1",
       "destination": "/works/physical-modeling-piano-f1/",
       "permanent": true
@@ -3522,6 +3642,16 @@
     {
       "source": "/zh/physics-of-driving/",
       "destination": "/works/physics-of-driving/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/piano-chords-guide",
+      "destination": "/works/piano-chords-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/piano-chords-guide/",
+      "destination": "/works/piano-chords-guide/",
       "permanent": true
     },
     {
@@ -4082,6 +4212,16 @@
     {
       "source": "/zh/web-bayan/",
       "destination": "/works/web-bayan/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/webgpu-virtual-mesh",
+      "destination": "/works/webgpu-virtual-mesh/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/webgpu-virtual-mesh/",
+      "destination": "/works/webgpu-virtual-mesh/",
       "permanent": true
     },
     {
