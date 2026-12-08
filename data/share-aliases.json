@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "stepping-stones",
+      "share_slug": "stepping-stones",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "webgpu-virtual-mesh",
       "share_slug": "webgpu-virtual-mesh",
       "previous_slugs": [],

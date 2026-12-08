@@ -1890,6 +1890,16 @@
     "permanent": true
   },
   {
+    "source": "/stepping-stones",
+    "destination": "/en/works/stepping-stones/",
+    "permanent": true
+  },
+  {
+    "source": "/stepping-stones/",
+    "destination": "/en/works/stepping-stones/",
+    "permanent": true
+  },
+  {
     "source": "/substrate-generative-gallery",
     "destination": "/en/works/substrate-generative-gallery/",
     "permanent": true
@@ -4017,6 +4027,16 @@
   {
     "source": "/zh/stave/",
     "destination": "/works/stave/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/stepping-stones",
+    "destination": "/works/stepping-stones/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/stepping-stones/",
+    "destination": "/works/stepping-stones/",
     "permanent": true
   },
   {
