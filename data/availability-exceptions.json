@@ -7,8 +7,8 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-11-16T09:44:56.394Z",
-      "last_checked_at": "2026-12-01T10:08:53+08:00",
-      "reason": "本机自动浏览器先前出现加载或截图超时。12月1日独立 Chrome 再次正常渲染三维主菜单，但未验证完整体验或本机表现，不判定失效，保留待核验。",
+      "last_checked_at": "2026-12-10T02:01:57+00:00",
+      "reason": "原站返回 200，既有三维菜单证据保留，核心体验仍待核验。",
       "evidence": [
         {
           "checked_at": "2026-11-16T09:44:56.394Z",
@@ -59,6 +59,16 @@
           "checked_at": "2026-12-01T10:08:53+08:00",
           "method": "independent_chrome_recheck",
           "observation": "Grok 独立 Chrome 非本机，HTTP 200，启动后公开三维主菜单已正常渲染；页内截图超时，实际桌面菜单截图成功，未操作子菜单或开始对战。报告 freemy-availability-20261201-four 与两张截图于18:35实际交付并核对 SHA256、字节数和画面；仅菜单证据，保留待核验。"
+        },
+        {
+          "checked_at": "2026-12-07T10:07:39+08:00",
+          "method": "ordinary HTTP GET only",
+          "observation": "HTTP 200, original title KNOCKBOTS. No gameplay or combat feature explored. Earlier actual interaction not resolved; pending status unchanged."
+        },
+        {
+          "checked_at": "2026-12-10T02:01:57+00:00",
+          "method": "Ordinary public HTTP GET",
+          "observation": "HTTP 200 and original title. Gameplay not tested."
         }
       ],
       "action": "保留上架并继续复查",
@@ -71,8 +81,8 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-11-16T09:50:14.962Z",
-      "last_checked_at": "2026-12-01T10:10:23+08:00",
-      "reason": "11月28日及12月1日两个时点的独立 Chrome 均能加载页面，但 Ready 后场景仍未渲染或互动。独立浏览环境使用软件渲染，不能排除环境/硬件限制；本机浏览连接故障，待另一正常环境确认，不直接判为失效。",
+      "last_checked_at": "2026-12-10T02:02:10+00:00",
+      "reason": "原站返回 200，先前浏览器渲染问题未排除，继续待核验。",
       "evidence": [
         {
           "checked_at": "2026-11-16T09:50:14.962Z",
@@ -128,6 +138,21 @@
           "checked_at": "2026-12-01T10:10:23+08:00",
           "method": "independent_chrome_recheck",
           "observation": "Grok 独立 Chrome 156 普通软件渲染环境 HTTP 200，10:09:22–10:10:23 从 Planting the garden 至 Ready，仍仅显示暗色画布和导览/UI，无池塘场景；未进行水面交互。报告与两图18:35实际到达，SHA256、字节数匹配，已独立查看画面。无法区分软件 WebGL 环境限制与应用故障，继续待核。"
+        },
+        {
+          "checked_at": "2026-12-07T10:07:50+08:00",
+          "method": "ordinary HTTP GET",
+          "observation": "HTTP 200, actual title Koi Pond Garden."
+        },
+        {
+          "checked_at": "2026-12-07T10:12:26+08:00",
+          "method": "Independent local Edge desktop 1440×900",
+          "observation": "Entry displayed Compiling shaders, guide and one canvas after 12s. Page screenshot timed out at 35 seconds, no recorded page error; rendering and actual pond interaction remain unconfirmed, cannot distinguish environment/GPU issue. No screenshot claimed."
+        },
+        {
+          "checked_at": "2026-12-10T02:02:10+00:00",
+          "method": "Ordinary public HTTP GET",
+          "observation": "HTTP 200 and Koi Pond Garden title. Earlier rendering uncertainty is unresolved."
         }
       ],
       "action": "保留上架并继续复查",
@@ -140,8 +165,8 @@
       "previous_editorial_status": "published",
       "status": "recovered_pending_review",
       "first_detected_at": "2026-11-25T09:58:59+08:00",
-      "last_checked_at": "2026-12-01T10:24:57+08:00",
-      "reason": "此前重复 HTTP 402 / DEPLOYMENT_DISABLED 并经桌面浏览器确认暂停；12月1日三次普通 GET 已返回真实课程工作台（HTTP 200），原站部署恢复迹象明确。完整访客互动及上架条件仍待复审，不自动恢复作品推荐。",
+      "last_checked_at": "2026-12-10T02:04:59+00:00",
+      "reason": "12月10日两次返回原页，已保留访客工作台证据。推理交互待核，仍为恢复待复审。",
       "evidence": [
         {
           "checked_at": "2026-11-25T09:58:59+08:00",
@@ -187,6 +212,28 @@
           "checked_at": "2026-12-01T10:05:27+08:00",
           "method": "independent_chrome_recheck",
           "observation": "10:05:17–10:05:27 Grok 独立 Chrome HTTP 200，公开访客学习工作台正常渲染，无旧暂停错误；两张截图 SHA256完全相同，均为同一工作台状态，不代表两次互动。未点击例子、未登录或填邮箱。报告与两图18:35实际交付，哈希和字节数匹配；原站页面恢复得到浏览器证据，交互及上架条件仍待复审。"
+        },
+        {
+          "checked_at": "2026-12-07T10:08:03+08:00",
+          "method": "ordinary HTTP GET",
+          "observation": "HTTP 200, actual Inference Lab title, no deployment-disabled error."
+        },
+        {
+          "checked_at": "2026-12-07T10:11:18+08:00",
+          "method": "Independent local Edge Chromium Playwright desktop 1440×900",
+          "observation": "Actual Chinese guest learning dashboard displayed. Did not submit data, sign in, or test full inference interaction. Remains recovery pending review, do not restore.",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261207/inference-lab-desktop-entry.png",
+              "bytes": 126160,
+              "sha256": "2378e1bef10535406ba6ea9a5055c077344252c75d0d76697ce953b4ab6b8cd4"
+            }
+          ]
+        },
+        {
+          "checked_at": "2026-12-10T02:04:59+00:00",
+          "method": "Ordinary public HTTP GET with follow-up",
+          "observation": "Sweep and follow-up HTTP 200, original title, no disabled error. No inference input submitted."
         }
       ],
       "action": "记录原站恢复迹象、待复审。保持作品 verification.availability=unavailable，保留原始资料、中英文详情和原分享短链，不自动恢复推荐、列表或合集。",
@@ -197,10 +244,10 @@
       "work_id": "what-the-water-keeps",
       "original_url": "https://what-the-water-keeps.vercel.app/",
       "previous_editorial_status": "published",
-      "status": "unavailable",
+      "status": "recovered_pending_review",
       "first_detected_at": "2026-12-01T10:00:46+08:00",
-      "last_checked_at": "2026-12-01T10:24:57+08:00",
-      "reason": "三次间隔普通 GET 均 HTTP 503 / DEPLOYMENT_PAUSED，明确部署暂停错误页，原站当前无法提供体验。暂停具体原因未知。",
+      "last_checked_at": "2026-12-10T02:05:01+00:00",
+      "reason": "12月7日独立浏览器点击 Push off 后进入船景，12月10日两次 GET 均返回作品页。标记恢复待复审，原作品仍显示暂不可用。",
       "evidence": [
         {
           "checked_at": "2026-12-01T10:00:46+08:00",
@@ -221,6 +268,33 @@
           "checked_at": "2026-12-01T10:06:02+08:00",
           "method": "independent_chrome_recheck",
           "observation": "Grok 独立 Chrome 明确显示 Vercel 公开部署暂停错误页，HTTP 503 / DEPLOYMENT_PAUSED，独立网络结果与三次本机普通 GET 一致。报告与实际错误页截图18:35交付，本机 SHA256和字节数匹配，已查看。保留 unavailable，不重复下架。"
+        },
+        {
+          "checked_at": "2026-12-07T10:08:15+08:00",
+          "method": "ordinary HTTP GET",
+          "observation": "HTTP 200, real page title What the water keeps, no former DEPLOYMENT_PAUSED error."
+        },
+        {
+          "checked_at": "2026-12-07T10:11:09+08:00",
+          "method": "Independent local Edge Chromium Playwright desktop 1440×900",
+          "observation": "Initial real loading artwork and then actual Push off interaction transitioned into a rendered golden river/boat scene; paddling and view instructions visible, no observed page errors. Only first entry interaction checked; later scenes, mobile and other publication conditions not re-reviewed. Keep unavailable while recovery awaits review.",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261207/what-the-water-keeps-desktop-entry.png",
+              "bytes": 1295920,
+              "sha256": "d99c065e7de6d49b2fc5195323aa60ab17248ee0f66138e2956aab48db2e1afe"
+            },
+            {
+              "path": "outbox/codex-availability-20261207/what-the-water-keeps-desktop-after.png",
+              "bytes": 1588031,
+              "sha256": "82452e33d6ad6500beb61183a00d682d7e7757a5bd8e169d22e99d4c2aab45e6"
+            }
+          ]
+        },
+        {
+          "checked_at": "2026-12-10T02:05:01+00:00",
+          "method": "Ordinary public HTTP GET with follow-up",
+          "observation": "Full sweep and follow-up HTTP 200. Prior Push off interaction supports recovery review. No boat interaction repeated today."
         }
       ],
       "action": "暂时下架作品推荐、列表、合集，保留 published、中英文详情、原始资料及原分享短链和历史；后续复查恢复，不能自动恢复上架。",
@@ -233,8 +307,8 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-12-01T10:00:45+08:00",
-      "last_checked_at": "2026-12-01T10:24:57+08:00",
-      "reason": "普通访问触发 HTTP 429 与网站安全检查，无法区分检测环境限流与真正失效；不是明确的部署暂停。不能据此确认作品不可用。",
+      "last_checked_at": "2026-12-10T02:04:59+00:00",
+      "reason": "两次 GET 返回 429 和 Vercel Security Checkpoint，保留待核验。",
       "evidence": [
         {
           "checked_at": "2026-12-01T10:00:45+08:00",
@@ -245,9 +319,52 @@
           "checked_at": "2026-12-01T10:24:57+08:00",
           "method": "delayed_http_confirmation",
           "observation": "等待约24分钟后相同普通 GET 仍 HTTP 429，安全检查页；不绕过、不执行额外互动，也不认定为确定失效。"
+        },
+        {
+          "checked_at": "2026-12-07T10:08:15+08:00",
+          "method": "ordinary public HTTP GET only",
+          "observation": "HTTP 429, Vercel Security Checkpoint. Rate-limit/security protection rather than evidence of deployment loss. No circumventing challenge, alternate access, or risky gameplay test. Unconfirmed."
+        },
+        {
+          "checked_at": "2026-12-10T02:04:59+00:00",
+          "method": "Ordinary public HTTP GET with follow-up",
+          "observation": "Two HTTP 429 responses titled Vercel Security Checkpoint. No challenge bypass; outage not established."
         }
       ],
       "action": "记录待核验，保持原上架状态；后续只做普通可用性复查。"
+    },
+    {
+      "work_id": "sound-laboratory",
+      "original_url": "https://sourcelibrary.org/articles/sound-laboratory",
+      "previous_editorial_status": "published",
+      "status": "pending_verification",
+      "first_detected_at": "2026-12-07T10:08:38+08:00",
+      "last_checked_at": "2026-12-10T02:05:01+00:00",
+      "reason": "12月7日桌面遇到 Cloudflare 挑战，12月10日两次 GET 返回 403，保留待核验。",
+      "evidence": [
+        {
+          "checked_at": "2026-12-07T10:08:38+08:00",
+          "method": "ordinary HTTP GET",
+          "observation": "HTTP 403 with Just a moment... title."
+        },
+        {
+          "checked_at": "2026-12-07T10:12:33+08:00",
+          "method": "Independent local Edge desktop normal navigation",
+          "observation": "HTTP 403 and visible Cloudflare security verification; stopped without solving or bypassing challenge. Cannot confirm actual experience removed.",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261207/sound-laboratory-desktop-entry.png",
+              "bytes": 27387,
+              "sha256": "53f7b49d5b33fdd1dc1641ba4e0953dd1a6e9e3ed1a145369c667bf93cffcbfc"
+            }
+          ]
+        },
+        {
+          "checked_at": "2026-12-10T02:05:01+00:00",
+          "method": "Ordinary public HTTP GET with follow-up",
+          "observation": "Two HTTP 403 responses titled Just a moment..., consistent with prior desktop Cloudflare challenge. No challenge bypass, removal not established."
+        }
+      ]
     }
   ]
 }
