@@ -35,6 +35,7 @@ export function localizedPath(current, lang, search = '') {
   const suffixAt = input.search(/[?#]/);
   let base = (suffixAt < 0 ? input : input.slice(0, suffixAt)).replace(/^\/en(?=\/|$)/, '') || '/';
   const suffix = search || (suffixAt < 0 ? '' : input.slice(suffixAt));
+  if (/^\/(zh\/)?mixtape\/?$/.test(base)) return (lang==='zh'?'/zh/mixtape/':'/mixtape/')+suffix;
   if (/^\/zh\/?$/.test(base)) base = '/';
   if (!base.startsWith('/')) base = `/${base}`;
   if (base === '/') return `${lang === 'zh' ? '/zh/' : '/'}${suffix}`;

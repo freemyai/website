@@ -1,4 +1,4 @@
-const events=new Set(['newsletter_expand','newsletter_request','collection_copy','feed_open','preview_open','experience_open','related_click','collection_open','work_view','work_impression','source_open','learning_open','share_menu_open','share_copy','share_native_return','share_x_open','share_qr_open','contact_click','contact_copy','campaign_arrival','campaign_experience_open']);
+const events=new Set(['tape_action','newsletter_expand','newsletter_request','collection_copy','feed_open','preview_open','experience_open','related_click','collection_open','work_view','work_impression','source_open','learning_open','share_menu_open','share_copy','share_native_return','share_x_open','share_qr_open','contact_click','contact_copy','campaign_arrival','campaign_experience_open']);
 const safeToken=(value,fallback='unknown')=>typeof value==='string'&&/^[a-z0-9-]{1,80}$/i.test(value)?value:fallback;
 const learningPages=new Set(['home','explore','type','topic','collection','work']);
 const sourcePlacements=new Set(['github','huggingface','other'].flatMap(provider=>['card','dialog','detail','related'].map(place=>`source-${provider}-${place}`)));
@@ -6,7 +6,7 @@ const learningPlacements=new Set(['note','guide'].flatMap(kind=>['card','dialog'
 const shareEvents=new Set(['share_menu_open','share_copy','share_native_return','share_x_open','share_qr_open']);
 const sharePlaces=new Set(['card','dialog','detail','related']);
 const shareLanguagePlaces=new Set([...sharePlaces].flatMap(place=>['zh','en'].map(locale=>`${place}-${locale}`)));
-const sitePages=new Set([...learningPages,'collectionIndex','about','contact','privacy','submit','notFound']);
+const sitePages=new Set([...learningPages,'mixtape','collectionIndex','about','contact','privacy','submit','notFound']);
 const campaignSources={x:'social',reddit:'social',bluesky:'social',newsletter:'email',creator:'referral',github:'referral',rss:'feed',friend:'referral'};
 const campaignNames=['weekly-picks','work-spotlight','open-source','theme-guide'];
 const allowedCampaigns=new Set(Object.keys(campaignSources).flatMap(source=>campaignNames.map(name=>`campaign-${source}-${name}`)));
@@ -29,6 +29,11 @@ export function createTracker({enabled=false,origin='',mode='normal',send=()=>{}
     const locale=['zh','en'].includes(fields.locale)?fields.locale:'unknown';
     const page=safeToken(fields.page_type), placement=safeToken(fields.placement);
     const id=safeToken(fields.work_id,'');
+    if(name==='tape_action'){
+      if(id||locale==='unknown'||!sitePages.has(page))return false;
+      const allowed=page==='mixtape'?['nav','shuffle','make-daily','make-now','copy','poster','share','receive','return','track-1','track-2','track-3','reply','save','cover-yes','cover-no','tune']:page==='work'?['nav','pick']:page==='home'?['nav','banner']:['nav'];
+      if(!allowed.includes(placement))return false;
+    }
     if(['newsletter_expand','newsletter_request','collection_copy','feed_open'].includes(name)){
       if(id||locale==='unknown'||!sitePages.has(page))return false;
       if(name==='collection_copy'&&(page!=='collection'||placement!=='collection'))return false;

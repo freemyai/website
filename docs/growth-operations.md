@@ -29,3 +29,14 @@
 - 在既有固定活动类别下增加 github/referral、friend/referral、rss/feed。用 campaign_arrival 和 campaign_experience_open 按类别看标记链接的到达与 30 分钟内原站点击。可用自定义事件即可，无需开通按 UTM 查询的套餐。
 - collection_copy 只在复制成功时计数。newsletter_expand 为展开邮件区域，newsletter_request 仅表示订阅请求收到成功响应，不等于新增或确认订阅。feed_open 为站内点击 RSS 链接，不等于阅读器订阅。四类事件仅有固定 placement，全程排除 qa:，不得携带邮箱、表单内容或任意 URL。运营数据用 Vercel 事件汇总读取。
 - 分享给朋友的合集链接使用 friend/referral 和 theme-guide。所有分享都由访客自行选择发送。已发布的主题页在某件作品后续下架时，应同步调整介绍、展示图和 README。
+
+## Freemy 灵感磁带
+
+每周在生产环境按 `eventData/placement` 汇总 `tape_action`，排除 `qa:`。按语言查看事件次数和可用的访客估计。无需保存或比对任何人的礼物链接。
+
+- `nav`、`banner`、`pick` 分别代表导航、首页邀请和详情页选曲。对照制作页访问和 `make-now`、`make-daily` 判断入口和制作流程是否有用。
+- `copy`、`poster`、`share` 代表复制成功、生成海报和系统分享返回。分享是否带来访问，要另看 `receive`（礼物链接打开）和 `track-1` 至 `track-3`（拆开作品）。外站点击单独统计 `experience_open` 的 `zh:mixtape:mixtape` 和 `en:mixtape:mixtape`。
+- `return` 只统计每天模式在同一浏览器首次播放日之后重开链接，`reply` 统计点击回送。事件可重复，制作者自测也可能打开链接，不能直接推算新增用户或精确留存率。
+- `cover-yes` 和 `cover-no` 是分享操作后自愿反馈的票数。分开列出总样本和两类票数，不能据此推断销售收入。当前没有付费入口。
+
+作品在 `assets/tape-core.mjs` 的 `trackIds` 中按位置编码，只能追加，不可重排或复用。下架由构建时的可用性条件过滤，旧链接打开时自动替换缺失作品。插画调整后用 `node scripts/generate-mixtape-art.mjs` 更新封面。按现有浏览器测试方式在本机 4177 端口提供 dist 后运行 `node tests/mixtape-browser.mjs`。

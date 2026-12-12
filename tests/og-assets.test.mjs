@@ -95,8 +95,9 @@ test('existing share images are compact 1200 × 630 JPEGs with distinct work ima
   const works = existingWorkImages(catalog);
   const directory = path.join(root, 'assets/og');
   const names = fs.readdirSync(directory).filter(name => /\.jpe?g$/i.test(name));
-  for (const required of ['home.jpg', 'fallback.jpg']) assert.ok(names.includes(required), `missing ${required}`);
-  const recognized = new Set(['home.jpg', 'fallback.jpg',
+  const siteImages=['home.jpg', 'fallback.jpg', 'mixtape.jpg'];
+  for (const required of siteImages) assert.ok(names.includes(required), `missing ${required}`);
+  const recognized = new Set([...siteImages,
     ...catalog.collections.map(collection => `collection-${collection.id}.jpg`),
     ...works.map(work => `work-${work.slug}.jpg`)]);
   const workHashes = new Set();
