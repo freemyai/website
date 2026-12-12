@@ -160,6 +160,25 @@ export function auditSite({dir = 'dist', manifestPath = 'reports/seo/page-manife
     try { return [page.path, within(outDir, file) && fs.statSync(file).isFile()]; }
     catch { return [page.path, false]; }
   }));
+  const checkedFeeds=new Set();
+  function checkFeed(filePath){
+    if(checkedFeeds.has(filePath))return;
+    checkedFeeds.add(filePath);
+    try{
+      const xml=fs.readFileSync(path.join(outDir,filePath),'utf8');
+      if(XMLValidator.validate(xml)!==true)throw new Error('Invalid feed XML');
+      const channel=new XMLParser().parse(xml).rss?.channel;
+      const entries=asArray(channel?.item);
+      if(!entries.length)throw new Error('No RSS items');
+      const prefix=filePath==='/feed.xml'?'/en/works/':'/works/';
+      for(const item of entries){
+        const target=new URL(item.link);
+        if(target.origin!==canonicalOrigin||!target.pathname.startsWith(prefix)||!builtPages.get(target.pathname)){
+          error('feed-link-missing',filePath,'Invalid or missing localized work: '+item.link);
+        }
+      }
+    }catch(err){error('feed-invalid',filePath,'Cannot read RSS feed: '+err.message);}
+  }
   const recordUnique = (map, value, page, code) => {
     if (!value) return;
     const previous = map.get(value);
@@ -228,6 +247,10 @@ export function auditSite({dir = 'dist', manifestPath = 'reports/seo/page-manife
       try { target = new URL(href, baseUrl); }
       catch { continue; }
       if (!['http:','https:'].includes(target.protocol) || target.origin !== canonicalOrigin) continue;
+      if (target.pathname==='/feed.xml'||target.pathname==='/zh/feed.xml'){
+        checkFeed(target.pathname);
+        continue;
+      }
       if (!paths.has(target.pathname) || !builtPages.get(target.pathname)) error('internal-link-missing', page.path, `Internal link ${href || '(empty)'} resolves to a missing page: ${target.pathname}`);
       else linksByPage.get(page.path).add(target.pathname);
     }

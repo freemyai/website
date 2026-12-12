@@ -19,6 +19,30 @@ if(analyticsEnabled&&window.__freemyAnalyticsMode!=='off'&&!legacyHomeFilter){
   }catch{if(campaign)campaignRecord={placement:campaign,at:Date.now()};}
   if(campaign)track('campaign_arrival',{locale:lang,page_type:pageType,placement:campaign});
 }
+document.addEventListener('freemy:newsletter-request',()=>{
+  track('newsletter_request',{locale:lang,page_type:pageType,placement:'updates'});
+});
+document.querySelector('[data-follow]')?.addEventListener('toggle',event=>{
+  if(event.target.open)track('newsletter_expand',{locale:lang,page_type:pageType,placement:'updates'});
+});
+const forward=document.querySelector('.collection-forward');
+if(forward){
+  forward.hidden=false;
+  const button=forward.querySelector('button'),status=forward.querySelector('[role=status]'),manual=forward.querySelector('input');
+  button.addEventListener('click',async()=>{
+    const copyText=navigator.clipboard?.writeText?.bind(navigator.clipboard);
+    const {status:result}=await copyValue(button.dataset.collectionCopy,{copyText});
+    manual.hidden=result==='copied';
+    if(manual.hidden){
+      status.textContent=lang==='zh'?'合集链接已复制':'Collection link copied';
+      track('collection_copy',{locale:lang,page_type:pageType,placement:'collection'});
+    }else{
+      status.textContent=lang==='zh'?'请手动复制':'Copy the link below';
+      manual.value=button.dataset.collectionCopy;
+      manual.focus();manual.select();
+    }
+  });
+}
 const dialog=document.querySelector('#preview-dialog');
 const detail=document.querySelector('[data-detail-work]');
 const shareControls=[...document.querySelectorAll('[data-share-control]')];

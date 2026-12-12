@@ -94,7 +94,7 @@ export default async function handler(req,res){
   const campaignGroups=campaignMaps.map(map=>{
     const groups=new Map();
     if(map instanceof Map)for(const [key,row] of map){
-      const match=/^campaign-(x|reddit|bluesky|newsletter|creator)-(weekly-picks|work-spotlight|open-source|theme-guide)$/.exec(key);
+      const match=/^campaign-(x|reddit|bluesky|newsletter|creator|github|rss|friend)-(weekly-picks|work-spotlight|open-source|theme-guide)$/.exec(key);
       if(match){const label=`${match[1]} / ${match[2]}`;groups.set(label,(groups.get(label)||0)+row.count);}
     }
     return groups;

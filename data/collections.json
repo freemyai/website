@@ -1,5 +1,61 @@
 [
   {
+    "id": "one-line",
+    "zh": {
+      "title": "一条线，三种玩法",
+      "summary": "画一道波浪，把它变成旋律、杯壁上的水痕和两帧小动画。",
+      "intro": [
+        "找个朋友，各画一条相同的线，再比比哪个结果最出乎意料。三件作品都能免费在浏览器里打开，无需注册。"
+      ],
+      "selection_notes": [
+        "手机上先试前两件。想做翻页动画，推荐用电脑。"
+      ],
+      "work_notes": {
+        "draw-one-line": "先画一个陡坡，再试一条缓坡，比较音符在谱面上的落点。",
+        "ketsuro": "沿着同一条曲线慢慢擦过冰杯，看水珠在哪里聚起来。",
+        "hopbook": "把波浪画成笑脸的嘴。复制页面，改变嘴角，点 Play 让它动起来。"
+      }
+    },
+    "en": {
+      "title": "One line, three ways",
+      "summary": "Turn a wavy line into a melody, a trail on a cold glass and a two-frame cartoon.",
+      "intro": [
+        "Give a friend the same drawing prompt. Which version surprises you most? All three run in a browser for free, without an account."
+      ],
+      "selection_notes": [
+        "On a phone, start with the first two. For the flipbook, try a desktop browser."
+      ],
+      "work_notes": {
+        "draw-one-line": "Draw a steep climb, then a gentle slope. Compare where the notes land on the pitch grid.",
+        "ketsuro": "Trace the same curve slowly through the mist. Watch where the drops collect.",
+        "hopbook": "Make the wave a smile. Copy the page, change the corners of the mouth and press Play."
+      }
+    },
+    "seo": {
+      "zh": {
+        "title": "一条线，三种玩法：画音乐、擦水雾、做动画｜Freemy",
+        "description": "用一条简单的线体验三件可在浏览器里免费打开的互动作品。试试画出旋律、在玻璃杯上留下水痕，或做一本两帧翻页动画。",
+        "updated_at": "2026-12-12"
+      },
+      "en": {
+        "title": "One Line, Three Ways to Play in Your Browser | Freemy",
+        "description": "Draw a melody, trace a path through condensation and make a two-frame flipbook in three free, open-source browser experiments.",
+        "updated_at": "2026-12-12"
+      }
+    },
+    "works": [
+      "draw-one-line",
+      "ketsuro",
+      "hopbook"
+    ],
+    "cover": "ketsuro",
+    "related_collections": [
+      "sound-lab",
+      "open-source-creative-ai",
+      "interactive-ai-art"
+    ]
+  },
+  {
     "id": "creative-studio",
     "zh": {
       "title": "画画、弹琴、创造",

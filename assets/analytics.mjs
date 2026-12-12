@@ -1,4 +1,4 @@
-const events=new Set(['preview_open','experience_open','related_click','collection_open','work_view','work_impression','source_open','learning_open','share_menu_open','share_copy','share_native_return','share_x_open','share_qr_open','contact_click','contact_copy','campaign_arrival','campaign_experience_open']);
+const events=new Set(['newsletter_expand','newsletter_request','collection_copy','feed_open','preview_open','experience_open','related_click','collection_open','work_view','work_impression','source_open','learning_open','share_menu_open','share_copy','share_native_return','share_x_open','share_qr_open','contact_click','contact_copy','campaign_arrival','campaign_experience_open']);
 const safeToken=(value,fallback='unknown')=>typeof value==='string'&&/^[a-z0-9-]{1,80}$/i.test(value)?value:fallback;
 const learningPages=new Set(['home','explore','type','topic','collection','work']);
 const sourcePlacements=new Set(['github','huggingface','other'].flatMap(provider=>['card','dialog','detail','related'].map(place=>`source-${provider}-${place}`)));
@@ -7,7 +7,7 @@ const shareEvents=new Set(['share_menu_open','share_copy','share_native_return',
 const sharePlaces=new Set(['card','dialog','detail','related']);
 const shareLanguagePlaces=new Set([...sharePlaces].flatMap(place=>['zh','en'].map(locale=>`${place}-${locale}`)));
 const sitePages=new Set([...learningPages,'collectionIndex','about','contact','privacy','submit','notFound']);
-const campaignSources={x:'social',reddit:'social',bluesky:'social',newsletter:'email',creator:'referral'};
+const campaignSources={x:'social',reddit:'social',bluesky:'social',newsletter:'email',creator:'referral',github:'referral',rss:'feed',friend:'referral'};
 const campaignNames=['weekly-picks','work-spotlight','open-source','theme-guide'];
 const allowedCampaigns=new Set(Object.keys(campaignSources).flatMap(source=>campaignNames.map(name=>`campaign-${source}-${name}`)));
 
@@ -29,6 +29,12 @@ export function createTracker({enabled=false,origin='',mode='normal',send=()=>{}
     const locale=['zh','en'].includes(fields.locale)?fields.locale:'unknown';
     const page=safeToken(fields.page_type), placement=safeToken(fields.placement);
     const id=safeToken(fields.work_id,'');
+    if(['newsletter_expand','newsletter_request','collection_copy','feed_open'].includes(name)){
+      if(id||locale==='unknown'||!sitePages.has(page))return false;
+      if(name==='collection_copy'&&(page!=='collection'||placement!=='collection'))return false;
+      if(name==='feed_open'&&!['footer','updates'].includes(placement))return false;
+      if(name.startsWith('newsletter_')&&(!learningPages.has(page)||placement!=='updates'))return false;
+    }
     if((name==='work_view'||name==='work_impression')&&!id)return false;
     if(['campaign_arrival','campaign_experience_open'].includes(name)&&((name==='campaign_arrival'?!!id:!id)||!['en','zh'].includes(fields.locale)||!sitePages.has(page)||!allowedCampaigns.has(placement)))return false;
     if(name==='source_open'||name==='learning_open'){

@@ -1,3 +1,4 @@
+import { feedPath, renderFeed } from './feed.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { root, loadCatalog } from './validate.mjs';
@@ -58,6 +59,7 @@ const notFoundZh=manifest.find(page=>page.key==='notFound:zh');
 fs.writeFileSync(path.join(out,'404.html'),fallbackNotFound(buildSeo(notFoundZh,manifest,c)));
 fs.writeFileSync(path.join(out,'robots.txt'),renderRobots());
 fs.writeFileSync(path.join(out,'sitemap.xml'),renderSitemap(manifest,c));
+for(const lang of ['en','zh'])fs.writeFileSync(path.join(out,feedPath(lang)),renderFeed(lang,c));
 const report=path.join(root,'reports','seo');
 fs.mkdirSync(report,{recursive:true});
 fs.writeFileSync(path.join(report,'page-manifest.json'),JSON.stringify(manifest,null,2)+'\n');

@@ -1,5 +1,13 @@
 # Freemy
 
+[**Explore Freemy**](https://freemy.ai/?utm_source=github&utm_medium=referral&utm_campaign=weekly-picks) · [中文画廊](https://freemy.ai/zh/?utm_source=github&utm_medium=referral&utm_campaign=weekly-picks) · [Submit a creation / 投稿](https://github.com/freemyai/website/issues/new?title=Creation%20submission%3A%20&body=Creation%20name%3A%20%0AExperience%20URL%3A%20%0ACreator%3A%20%0AHow%20AI%20was%20involved%3A%20%0ASources%3A%20) · [RSS (EN)](https://freemy.ai/feed.xml) · [中文 RSS](https://freemy.ai/zh/feed.xml)
+
+[![Editor selections on Freemy](assets/og/home.jpg)](https://freemy.ai/?utm_source=github&utm_medium=referral&utm_campaign=weekly-picks)
+
+**Try one line, three ways.** Draw a melody, wipe the mist off a cold glass, then make a smiling sun blink in a flipbook. [Open the three browser experiments](https://freemy.ai/en/collections/one-line/?utm_source=github&utm_medium=referral&utm_campaign=theme-guide) · [一条线，三种玩法](https://freemy.ai/collections/one-line/?utm_source=github&utm_medium=referral&utm_campaign=theme-guide)
+
+[Browse open-source works](https://freemy.ai/en/explore/?open_source=1&utm_source=github&utm_medium=referral&utm_campaign=open-source) to find the original repositories, authors and license notes. Have a creation to share? Include a public demo and a first-hand account of how AI helped in your issue.
+
 Freemy 是一个双语 AI 创意作品画廊。访客可以先看真实作品画面，再直接前往创作者的原站体验。根路径显示英文，中文首页为 `/zh/`；英文内容路径仍以 `/en/` 开头，英文首页别名 `/en/` 在部署时重定向至根路径。
 
 ## 本地运行与验证

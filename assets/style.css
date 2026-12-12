@@ -68,3 +68,24 @@ body:has(dialog[open]){overflow:hidden}.dialog-media{aspect-ratio:16/10;overflow
   .latest-link time{padding:2px 6px;font-size:10px}
   .detail-next{margin-top:18px}
 }
+
+.follow-row{display:flex;gap:16px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line)}
+.detail-wrap .follow-row,.follow-row .newsletter-section{width:100%}
+.follow-row+.detail-body{margin-top:34px}
+.follow-updates{flex:1;min-width:0}
+.follow-updates summary,.follow-feed{cursor:pointer;font-size:14px;font-weight:750;color:#35532a;padding:10px 0}
+.follow-updates summary span{margin-left:8px;font-size:12px;font-weight:400;color:#566055}
+.follow-updates summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.follow-feed:hover,.follow-updates summary:hover{text-decoration:underline;text-underline-offset:3px}
+.follow-feedback,.collection-forward span{font-size:13px;color:#455d43}
+.collection-forward{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:16px}
+.collection-forward input{flex-basis:100%;min-width:0;max-width:510px;border:1px solid var(--line);padding:10px;border-radius:8px}
+@media(max-width:650px){
+  .follow-updates summary span{display:block;margin:5px 0 0;line-height:1.5}
+  .follow-row .newsletter-section{display:block}
+  .follow-row .newsletter-fields{margin-top:12px;flex-wrap:wrap}
+  .follow-row input[type=email]{flex:1 1 145px}
+}
+
+.follow-row .newsletter-section>div:first-child{display:none}
+.follow-row .newsletter-section{grid-template-columns:minmax(0,510px);padding:12px 0 2px;border-top:none}

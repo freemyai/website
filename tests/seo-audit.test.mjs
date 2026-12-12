@@ -446,3 +446,17 @@ test('a missing manifest produces a failing report', t => {
   fs.unlinkSync(path.join(root, 'reports/seo/page-manifest.json'));
   hasIssue(run(root), 'manifest-invalid');
 });
+
+test('RSS must exist and each item must resolve to a real work in its locale',t=>{
+  const root=fixture(t);
+  changePage(root,'/',html=>html.replace('</body>','<a href="/feed.xml">RSS</a></body>'));
+  hasIssue(run(root),'feed-invalid');
+  const feed=path.join(root,'dist','feed.xml');
+  const write=route=>fs.writeFileSync(feed,'<rss><channel><item><link>'+origin+route+'</link></item></channel></rss>');
+  write('/works/sample/');
+  hasIssue(run(root),'feed-link-missing');
+  write('/en/works/no-such-work/');
+  hasIssue(run(root),'feed-link-missing');
+  write('/en/works/sample/');
+  assert.equal(run(root).status,0);
+});

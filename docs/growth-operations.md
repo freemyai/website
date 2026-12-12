@@ -22,3 +22,10 @@
 - 每三天按 `docs/availability-operations.md` 巡查所有原站（不只首页精选），异常按证据记录，必要时下架但保留原始详情与分享历史；逐步补测尚未有交互/手机证据的作品。
 - 每三天按 `docs/community-submissions.md` 独立巡查 GitHub 社区投稿与 PR；核验、去重、收录后在原 Issue 留正式详情链接，避免重复回复或盲目合并。
 - Google Search Console 需要站点所有者授权；接通后提交 `https://freemy.ai/sitemap.xml`，每周观测实际索引量、覆盖问题、查询词、CTR 和页面点击。现有 SEO 静态/线上检查只能证明技术信号，不代表已收录、排名或流量。
+
+## 站外访问和回访
+
+- 英文 /feed.xml、中文 /zh/feed.xml 从当前画廊按收录日选取最近 20 件可用且实测核心交互的作品。每次构建刷新，GUID 固定。GitHub README 的首图引用同仓库首页分享图，编辑精选换图时一并更新。
+- 在既有固定活动类别下增加 github/referral、friend/referral、rss/feed。用 campaign_arrival 和 campaign_experience_open 按类别看标记链接的到达与 30 分钟内原站点击。可用自定义事件即可，无需开通按 UTM 查询的套餐。
+- collection_copy 只在复制成功时计数。newsletter_expand 为展开邮件区域，newsletter_request 仅表示订阅请求收到成功响应，不等于新增或确认订阅。feed_open 为站内点击 RSS 链接，不等于阅读器订阅。四类事件仅有固定 placement，全程排除 qa:，不得携带邮箱、表单内容或任意 URL。运营数据用 Vercel 事件汇总读取。
+- 分享给朋友的合集链接使用 friend/referral 和 theme-guide。所有分享都由访客自行选择发送。已发布的主题页在某件作品后续下架时，应同步调整介绍、展示图和 README。
