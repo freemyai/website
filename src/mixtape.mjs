@@ -79,7 +79,7 @@ export function mixtape(lang,c,seo){
       <div id="pick-grid"></div>
     </dialog>
     <div class="mix-end">
-      <a id="last-tape" hidden></a>
+      <a id="last-tape" hidden></a><a href="${urlFor(lang,'/originals/')}">${t('更多原创玩法','Freemy Originals')} ↗</a>
       <details><summary>${t('磁带怎么玩？','How does a tape work?')}</summary>
         <p>${t('点作品可以替换，也可以换一组。复制链接或保存带二维码的海报，自行发给朋友。第一次按播放键就能拆开第一件，每天模式按收礼人本地日期解锁。日期由浏览器控制，不适合存放秘密。','Tap a track to replace it. Send a link or a QR poster yourself. The first press starts the tape. Daily gifts open on local calendar days in this browser. Timing is for fun, not secrecy.')}</p>
         <p>${t('作品在创作者原站打开。下架作品会自动替换。清除浏览器数据或更换设备会重置进度。','Experiences open on the creators’ sites. Retired tracks get substitutes. Switching browsers or clearing site data resets progress.')}</p>

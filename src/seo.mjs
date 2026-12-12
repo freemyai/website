@@ -1,3 +1,4 @@
+import { editions } from './originals.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -12,6 +13,10 @@ const withBrand = (title, locale) => /freemy/i.test(title) ? title : `${title}${
 
 function contentFor(page, catalog) {
   const locale=page.locale, m=messages[locale], zh=locale==='zh';
+  if(Object.hasOwn(editions,page.kind)){
+    const [name,description]=editions[page.kind][locale];
+    return {title:withBrand(name,locale),description};
+  }
   if(page.kind==='mixtape')return {title:zh?'灵感磁带 · 把三件作品送给朋友 | Freemy':'Freemy Mixtape — A gift of three tiny adventures',description:zh?'挑选三件浏览器互动作品，选一款插画封面，写句话送给朋友。每天解锁一件，或一次拆开。免费，无需注册。':'Pick three interactive creations and an illustrated cassette cover. Send a personal note and a surprise for each of three days, free without an account.'};
   if(page.kind==='home') return {title:zh?'Freemy｜AI 创意作品、互动实验与网页游戏':'Freemy — AI Games, Interactive Experiments & Creative Apps',description:m.intro};
   if(page.kind==='explore') return {title:withBrand(m.explore,locale),description:zh?'浏览精选互动作品、实验、游戏和创意应用，查看真实预览并打开原作。':'Browse interactive creations, experiments, games and creative apps, with real previews and links to the originals.'};
@@ -41,9 +46,10 @@ function contentFor(page, catalog) {
 
 function shareImage(page, catalog) {
   const work=page.kind==='work'?catalog.works.find(x=>x.id===page.entityId):null;
-  const candidate=page.kind==='mixtape'?'/og/mixtape.jpg':page.kind==='home'?'/og/home.jpg':page.kind==='collection'?`/og/collection-${page.entityId}.jpg`:work?.media?.poster?`/og/work-${work.slug}.jpg`:'/og/fallback.jpg';
+  const artwork=Object.hasOwn(editions,page.kind)?editions[page.kind][page.locale][0]:null;
+  const candidate=artwork?'/og/'+page.kind+'.jpg':page.kind==='mixtape'?'/og/mixtape.jpg':page.kind==='home'?'/og/home.jpg':page.kind==='collection'?`/og/collection-${page.entityId}.jpg`:work?.media?.poster?`/og/work-${work.slug}.jpg`:'/og/fallback.jpg';
   const brandAlt=page.locale==='zh'?'Freemy 品牌图':'Freemy brand image';
-  const alt=page.kind==='mixtape'?(page.locale==='zh'?'落日插画灵感磁带':'A sunset cassette from Freemy Mixtape'):work?.media?.poster?`${work.locales[page.locale].title} — ${page.locale==='zh'?'作品预览':'creation preview'}`:page.kind==='collection'?(catalog.collections.find(x=>x.id===page.entityId)?.[page.locale]?.title||brandAlt):brandAlt;
+  const alt=artwork?artwork:page.kind==='mixtape'?(page.locale==='zh'?'落日插画灵感磁带':'A sunset cassette from Freemy Mixtape'):work?.media?.poster?`${work.locales[page.locale].title} — ${page.locale==='zh'?'作品预览':'creation preview'}`:page.kind==='collection'?(catalog.collections.find(x=>x.id===page.entityId)?.[page.locale]?.title||brandAlt):brandAlt;
   if(hasAsset(candidate)) return {url:siteUrl(candidate),alt,width:1200,height:630,type:'image/jpeg'};
   if(work?.media?.poster) {
     const poster=work.media.poster;

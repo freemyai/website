@@ -225,9 +225,12 @@ function route(){
   preview=false;fragment=location.hash;gift=readTape(fragment);
   if(gift){receive(false);return}
   const seed=fragment.startsWith('#pick-')?fragment.slice(6):'';
+  const mix=fragment.startsWith('#mix-')?fragment.slice(5).split('.'):[];
+  const hasMix=mix.length===3&&new Set(mix).size===3&&mix.every(id=>byId.has(id));
+  if(hasMix)ids=mix;
   if(byId.has(seed))ids=[seed,...pool.filter(w=>w.id!==seed).slice(0,2).map(w=>w.id)];
   view('edit',false);renderDraft();
-  if(fragment&&!byId.has(seed))status(t('链接已损坏，请向朋友索取完整链接。也可以重新做一盘。','That gift link looks incomplete. Ask for the full link or make a new tape here.'));
+  if(fragment&&!hasMix&&!byId.has(seed))status(t('链接已损坏，请向朋友索取完整链接。也可以重新做一盘。','That gift link looks incomplete. Ask for the full link or make a new tape here.'));
 }
 function refreshDay(){
   if(!gift||preview||$('listen').hidden||!gift.daily)return;

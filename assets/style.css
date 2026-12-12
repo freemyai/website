@@ -114,3 +114,14 @@ body:has(dialog[open]){overflow:hidden}.dialog-media{aspect-ratio:16/10;overflow
  .header-inner .brand{font-size:19px}
  .header-inner .main-nav,.header-inner .language-switch{font-size:10px}
 }
+
+.original-shortcuts{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px 26px;padding:0 0 17px;font-size:14px;font-weight:660}
+.original-shortcuts a{padding:5px 0;color:#4c4854}
+.original-shortcuts a:first-child{color:#884123;font-weight:800}
+.original-shortcuts a:hover{text-decoration:underline}
+@media(max-width:650px){
+ .original-shortcuts{gap:1px 15px;font-size:12px;padding:0 0 8px}
+ .original-shortcuts a:first-child{display:none}
+ .original-shortcuts a{padding:9px 0}
+}
+@media(max-width:380px){.original-shortcuts{gap:1px 10px;font-size:11px}}

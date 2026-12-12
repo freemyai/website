@@ -1,4 +1,5 @@
 import { feedPath, renderFeed } from './feed.mjs';
+import { renderOriginal } from './originals.mjs';
 import { mixtape } from './mixtape.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -17,7 +18,7 @@ const c=loadCatalog(), manifest=buildPageManifest(c);
 fs.rmSync(out,{recursive:true,force:true});
 fs.mkdirSync(path.join(out,'assets'),{recursive:true});
 fs.mkdirSync(path.join(out,'media'),{recursive:true});
-for(const name of ['style.css','mixtape.css','mixtape.mjs','tape-core.mjs','tape-tune.mjs','tape-art.mjs','tape-poster.mjs','mixtape.webp','app.mjs','analytics.mjs','share.mjs','share-qr.mjs','navigation-state.mjs','newsletter.mjs','newsletter-confirm.mjs','favicon.svg']) fs.copyFileSync(path.join(root,'assets',name),path.join(out,'assets',name));
+for(const name of ['style.css','originals.css','originals.mjs','originals-core.mjs','originals-art.mjs','originals-card.mjs','originals-duel.mjs','mixtape.css','mixtape.mjs','tape-core.mjs','tape-tune.mjs','tape-art.mjs','tape-poster.mjs','mixtape.webp','app.mjs','analytics.mjs','share.mjs','share-qr.mjs','navigation-state.mjs','newsletter.mjs','newsletter-confirm.mjs','favicon.svg']) fs.copyFileSync(path.join(root,'assets',name),path.join(out,'assets',name));
 fs.cpSync(path.join(root,'assets/vendor'),path.join(out,'assets/vendor'),{recursive:true});
 fs.cpSync(path.join(root,'assets/icons'),path.join(out,'assets/icons'),{recursive:true,filter:src=>!src.endsWith('README.md')});
 fs.copyFileSync(path.join(root,'src/catalog.mjs'),path.join(out,'assets/catalog.mjs'));
@@ -35,6 +36,7 @@ for(const work of c.works.filter(w=>w.editorial?.status==='published'&&w.media?.
 function render(page){
   const lang=page.locale, seo=buildSeo(page,manifest,c);
   switch(page.kind){
+    case 'originals': case 'daily': case 'capsule': case 'duel': case 'cards': return renderOriginal(lang,c,seo);
     case 'mixtape': return mixtape(lang,c,seo);
     case 'home': return home(lang,c,seo);
     case 'explore': return explore(lang,c,null,seo,page);

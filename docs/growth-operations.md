@@ -40,3 +40,18 @@
 - `cover-yes` 和 `cover-no` 是分享操作后自愿反馈的票数。分开列出总样本和两类票数，不能据此推断销售收入。当前没有付费入口。
 
 作品在 `assets/tape-core.mjs` 的 `trackIds` 中按位置编码，只能追加，不可重排或复用。下架由构建时的可用性条件过滤，旧链接打开时自动替换缺失作品。插画调整后用 `node scripts/generate-mixtape-art.mjs` 更新封面。按现有浏览器测试方式在本机 4177 端口提供 dist 后运行 `node tests/mixtape-browser.mjs`。
+
+## Freemy Originals
+
+首周单列英文 `/originals/`、中文 `/zh/originals/` 及日历、挑战、盲盒、邮局入口，查看各自的访问和来源。按 `eventData/placement` 汇总 `original_action`，剔除带 `qa:` 前缀的数据。记录真实样本量，未查到的数据标明缺失。不同页面和不同事件的访客估计不能直接求和。
+
+| 页面 | 观察的操作 | 解释 |
+| --- | --- | --- |
+| daily | reveal、past、revisit、return、gift | 翻开今天、补看、再次点击已盖章日期、以前在本机手动翻过且今天首翻、选中作品做卡。自动恢复画面不计翻开 |
+| duel | begin、complete、receive、compare、rematch | 开始、完成、打开挑战或结果、查看双方比分、选择新题。链接可改分，适合朋友间娱乐 |
+| capsule | draw、redraw、receive、mix | 初次抽取、换一组、打开他人分享的组合、带入磁带 |
+| cards | make、receive、unseal、reply、poster、print-yes、print-no | 封卡、打开链接、拆封、回赠入口、导出、两种实体印刷意向。票数只说明回答者的偏好 |
+
+各入口的 copy 和 share 分别统计复制成功和系统分享返回。单独查看礼物链接打开和 `experience_open` 中形如 `zh:cards:cards` 的原站点击。不要将复制、回赠入口或链接打开当成已送达、已完成回赠或新访客。禁止采集留言、卡片或邀请链接、分数、日期和访客标识。
+
+日历和盲盒共用磁带的有效作品。核对每日选择和每种时间、心情组合，下架优先，必要时补充同类已核验作品。贺卡的印刷日期不影响开封。各类插画修改后运行 `node scripts/generate-originals-art.mjs`，在本机服务上运行 `node tests/originals-browser.mjs` 检查两端交互。

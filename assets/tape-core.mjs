@@ -1,6 +1,6 @@
 // ID based, locale-independent, URL fragment only. Never interpret input as a destination.
 // Append only. Never reuse a code, even when a work leaves the active pool.
-export const trackIds=Object.freeze(["draw-one-line","ketsuro","the-folded-atlas","stepping-stones","moon-phases-explorer","tea-nook","mochi-breakout","huarong-road","maher-magic-puzzle","contrib-suite","piano-chords-guide","klangfiguren","lanterntown","the-claude-glass","merrow-pocket-plan","karesansui","weave-patterner","math-animals","interactive-christmas-cards","kanly","four-elements"]);
+export const trackIds=Object.freeze(["draw-one-line","ketsuro","the-folded-atlas","stepping-stones","moon-phases-explorer","tea-nook","mochi-breakout","huarong-road","maher-magic-puzzle","contrib-suite","piano-chords-guide","klangfiguren","lanterntown","the-claude-glass","merrow-pocket-plan","karesansui","weave-patterner","math-animals","interactive-christmas-cards","kanly","four-elements","moyun","reefglass","codevember-labyrinth","physical-modeling-piano-f1","align-wuhan-scroll","ocula","pluck-lab","lantern-sums","bloqtrix","salsa-history","harmony-worlds","physics-of-driving","kartiokello","salsa-360","norsk-flashcards"]);
 const alphabet='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-_';
 const validText=(s,n)=>typeof s==='string'&&s.length<=n&&!/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]/u.test(s);
 export const cleanText=(s,n)=>s.trim().replace(/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]/gu,' ').slice(0,n);

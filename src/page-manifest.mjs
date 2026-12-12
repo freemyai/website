@@ -30,7 +30,7 @@ export function buildPageManifest(catalog) {
   };
   for (const locale of ['zh','en']) {
     add('home',locale,'/');
-    add('mixtape',locale,'/mixtape/');
+    for(const kind of ['mixtape','originals','daily','duel','capsule','cards'])add(kind,locale,'/'+kind+'/');
     add('explore',locale,'/explore/',{indexable:catalog.gallery.length > 0});
     add('collectionIndex',locale,'/collections/',{indexable:catalog.collections.some(c=>c.works.some(id=>catalog.works.some(w=>w.id===id&&available(w))))});
     add('about',locale,'/about/');

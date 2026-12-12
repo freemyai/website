@@ -3,7 +3,7 @@ import { siteUrl } from './site-config.mjs';
 const reserved = new Set([
   'en','zh','works','explore','collections','types','categories','about','contact',
   'privacy','submit','api','admin','insights','assets','media','og','_vercel',
-  '.well-known','404','robots.txt','sitemap.xml','feed','rss','mixtape','search','w','s'
+  '.well-known','404','robots.txt','sitemap.xml','feed','rss','mixtape','originals','daily','capsule','duel','cards','search','w','s'
 ]);
 const validSlug = value => typeof value==='string' && value.length<=80 && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value);
 const allowedKeys = new Set(['work_id','share_slug','previous_slugs','state']);
