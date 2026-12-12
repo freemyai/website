@@ -7,8 +7,8 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-11-16T09:44:56.394Z",
-      "last_checked_at": "2026-12-10T02:01:57+00:00",
-      "reason": "原站返回 200，既有三维菜单证据保留，核心体验仍待核验。",
+      "last_checked_at": "2026-12-12T18:09:16+00:00",
+      "reason": "原站两次返回 200，保留既有菜单证据，未进一步核验玩法。",
       "evidence": [
         {
           "checked_at": "2026-11-16T09:44:56.394Z",
@@ -69,6 +69,11 @@
           "checked_at": "2026-12-10T02:01:57+00:00",
           "method": "Ordinary public HTTP GET",
           "observation": "HTTP 200 and original title. Gameplay not tested."
+        },
+        {
+          "checked_at": "2026-12-12T18:09:16+00:00",
+          "method": "Ordinary HTTP GET with follow-up",
+          "observation": "Two ordinary GETs returned HTTP 200 with the KNOCKBOTS title. No gameplay tested."
         }
       ],
       "action": "保留上架并继续复查",
@@ -81,8 +86,8 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-11-16T09:50:14.962Z",
-      "last_checked_at": "2026-12-10T02:02:10+00:00",
-      "reason": "原站返回 200，先前浏览器渲染问题未排除，继续待核验。",
+      "last_checked_at": "2026-12-12T18:17:35.614Z",
+      "reason": "原页两次返回 200，桌面两种尺寸均在读取画面时超时，未排除软件渲染限制，保持待核验。",
       "evidence": [
         {
           "checked_at": "2026-11-16T09:50:14.962Z",
@@ -153,6 +158,11 @@
           "checked_at": "2026-12-10T02:02:10+00:00",
           "method": "Ordinary public HTTP GET",
           "observation": "HTTP 200 and Koi Pond Garden title. Earlier rendering uncertainty is unresolved."
+        },
+        {
+          "checked_at": "2026-12-12T18:17:35.614Z",
+          "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156",
+          "observation": "Two GETs returned Koi Pond Garden. Chromium returned HTTP 200 at both 1440×900 and 900×600, but reading the rendered page timed out twice. Software rendering remains a possible limitation."
         }
       ],
       "action": "保留上架并继续复查",
@@ -165,8 +175,8 @@
       "previous_editorial_status": "published",
       "status": "recovered_pending_review",
       "first_detected_at": "2026-11-25T09:58:59+08:00",
-      "last_checked_at": "2026-12-10T02:04:59+00:00",
-      "reason": "12月10日两次返回原页，已保留访客工作台证据。推理交互待核，仍为恢复待复审。",
+      "last_checked_at": "2026-12-12T18:09:48.719Z",
+      "reason": "12 月 13 日两次返回 200，桌面已显示访客学习工作台，未提交推理请求，恢复仍待复审。",
       "evidence": [
         {
           "checked_at": "2026-11-25T09:58:59+08:00",
@@ -234,6 +244,18 @@
           "checked_at": "2026-12-10T02:04:59+00:00",
           "method": "Ordinary public HTTP GET with follow-up",
           "observation": "Sweep and follow-up HTTP 200, original title, no disabled error. No inference input submitted."
+        },
+        {
+          "checked_at": "2026-12-12T18:09:48.719Z",
+          "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156",
+          "observation": "Two GETs returned the original title. The desktop guest learning workbench rendered at 1440×900. No inference request submitted. Keep hidden pending review.",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261213/inference-lab-initial.png",
+              "bytes": 130392,
+              "sha256": "bc184b3ae080dba21b95139710701f024342ea324bfdbdfc5f95586c65a54d22"
+            }
+          ]
         }
       ],
       "action": "记录原站恢复迹象、待复审。保持作品 verification.availability=unavailable，保留原始资料、中英文详情和原分享短链，不自动恢复推荐、列表或合集。",
@@ -246,8 +268,8 @@
       "previous_editorial_status": "published",
       "status": "recovered_pending_review",
       "first_detected_at": "2026-12-01T10:00:46+08:00",
-      "last_checked_at": "2026-12-10T02:05:01+00:00",
-      "reason": "12月7日独立浏览器点击 Push off 后进入船景，12月10日两次 GET 均返回作品页。标记恢复待复审，原作品仍显示暂不可用。",
+      "last_checked_at": "2026-12-12T18:19:34.474Z",
+      "reason": "12 月 13 日两次返回 200，桌面读取画面超时。保留 12 月 7 日进入船景的证据，仍下架待复审。",
       "evidence": [
         {
           "checked_at": "2026-12-01T10:00:46+08:00",
@@ -295,6 +317,11 @@
           "checked_at": "2026-12-10T02:05:01+00:00",
           "method": "Ordinary public HTTP GET with follow-up",
           "observation": "Full sweep and follow-up HTTP 200. Prior Push off interaction supports recovery review. No boat interaction repeated today."
+        },
+        {
+          "checked_at": "2026-12-12T18:19:34.474Z",
+          "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156",
+          "observation": "Both GETs returned the original title. Desktop HTTP 200, but reading the page at 1440×900 and 900×600 timed out. The earlier successful boat scene remains on record. Keep hidden pending review."
         }
       ],
       "action": "暂时下架作品推荐、列表、合集，保留 published、中英文详情、原始资料及原分享短链和历史；后续复查恢复，不能自动恢复上架。",
@@ -307,8 +334,8 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-12-01T10:00:45+08:00",
-      "last_checked_at": "2026-12-10T02:04:59+00:00",
-      "reason": "两次 GET 返回 429 和 Vercel Security Checkpoint，保留待核验。",
+      "last_checked_at": "2026-12-12T18:09:32+00:00",
+      "reason": "两次 GET 均为 429 和 Vercel Security Checkpoint，保留待核验。",
       "evidence": [
         {
           "checked_at": "2026-12-01T10:00:45+08:00",
@@ -329,6 +356,11 @@
           "checked_at": "2026-12-10T02:04:59+00:00",
           "method": "Ordinary public HTTP GET with follow-up",
           "observation": "Two HTTP 429 responses titled Vercel Security Checkpoint. No challenge bypass; outage not established."
+        },
+        {
+          "checked_at": "2026-12-12T18:09:32+00:00",
+          "method": "Ordinary HTTP GET with follow-up",
+          "observation": "Both GETs returned HTTP 429 with Vercel Security Checkpoint. No challenge interaction. Availability uncertain."
         }
       ],
       "action": "记录待核验，保持原上架状态；后续只做普通可用性复查。"
@@ -339,8 +371,8 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-12-07T10:08:38+08:00",
-      "last_checked_at": "2026-12-10T02:05:01+00:00",
-      "reason": "12月7日桌面遇到 Cloudflare 挑战，12月10日两次 GET 返回 403，保留待核验。",
+      "last_checked_at": "2026-12-12T18:09:47.576Z",
+      "reason": "两次 GET 和桌面访问均遇到 403 验证页，无法确认下线，保留待核验。",
       "evidence": [
         {
           "checked_at": "2026-12-07T10:08:38+08:00",
@@ -363,8 +395,14 @@
           "checked_at": "2026-12-10T02:05:01+00:00",
           "method": "Ordinary public HTTP GET with follow-up",
           "observation": "Two HTTP 403 responses titled Just a moment..., consistent with prior desktop Cloudflare challenge. No challenge bypass, removal not established."
+        },
+        {
+          "checked_at": "2026-12-12T18:09:47.576Z",
+          "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156",
+          "observation": "Both GETs and normal desktop navigation returned HTTP 403 with the title Just a moment... No challenge interaction."
         }
-      ]
+      ],
+      "action": "保留上架，待正常网络环境复核。"
     }
   ]
 }
