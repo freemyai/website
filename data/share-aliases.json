@@ -2,6 +2,24 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "bloom-hop",
+      "share_slug": "bloom-hop",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "logo-modernism",
+      "share_slug": "logo-modernism",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "qingming-papercraft",
+      "share_slug": "qingming-papercraft",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "draw-one-line",
       "share_slug": "draw-one-line",
       "previous_slugs": [],

@@ -195,6 +195,16 @@
       "permanent": true
     },
     {
+      "source": "/bloom-hop",
+      "destination": "/en/works/bloom-hop/",
+      "permanent": true
+    },
+    {
+      "source": "/bloom-hop/",
+      "destination": "/en/works/bloom-hop/",
+      "permanent": true
+    },
+    {
       "source": "/bloqtrix",
       "destination": "/en/works/bloqtrix/",
       "permanent": true
@@ -1185,6 +1195,16 @@
       "permanent": true
     },
     {
+      "source": "/logo-modernism",
+      "destination": "/en/works/logo-modernism/",
+      "permanent": true
+    },
+    {
+      "source": "/logo-modernism/",
+      "destination": "/en/works/logo-modernism/",
+      "permanent": true
+    },
+    {
       "source": "/luminote",
       "destination": "/en/works/luminote/",
       "permanent": true
@@ -1632,6 +1652,16 @@
     {
       "source": "/pulse/",
       "destination": "/en/works/pulse/",
+      "permanent": true
+    },
+    {
+      "source": "/qingming-papercraft",
+      "destination": "/en/works/qingming-papercraft/",
+      "permanent": true
+    },
+    {
+      "source": "/qingming-papercraft/",
+      "destination": "/en/works/qingming-papercraft/",
       "permanent": true
     },
     {
@@ -2362,6 +2392,16 @@
     {
       "source": "/zh/blackhole-lab/",
       "destination": "/works/blackhole-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/bloom-hop",
+      "destination": "/works/bloom-hop/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/bloom-hop/",
+      "destination": "/works/bloom-hop/",
       "permanent": true
     },
     {
@@ -3355,6 +3395,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/logo-modernism",
+      "destination": "/works/logo-modernism/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/logo-modernism/",
+      "destination": "/works/logo-modernism/",
+      "permanent": true
+    },
+    {
       "source": "/zh/luminote",
       "destination": "/works/luminote/",
       "permanent": true
@@ -3802,6 +3852,16 @@
     {
       "source": "/zh/pulse/",
       "destination": "/works/pulse/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/qingming-papercraft",
+      "destination": "/works/qingming-papercraft/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/qingming-papercraft/",
+      "destination": "/works/qingming-papercraft/",
       "permanent": true
     },
     {
