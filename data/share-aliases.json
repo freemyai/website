@@ -2,6 +2,24 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "shan-hai-scroll-3d",
+      "share_slug": "shan-hai-scroll-3d",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "india-follow-the-sun",
+      "share_slug": "india-follow-the-sun",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "crab-dash",
+      "share_slug": "crab-dash",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "bloom-hop",
       "share_slug": "bloom-hop",
       "previous_slugs": [],

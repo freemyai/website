@@ -455,6 +455,16 @@
       "permanent": true
     },
     {
+      "source": "/crab-dash",
+      "destination": "/en/works/crab-dash/",
+      "permanent": true
+    },
+    {
+      "source": "/crab-dash/",
+      "destination": "/en/works/crab-dash/",
+      "permanent": true
+    },
+    {
       "source": "/devre-simulatoru",
       "destination": "/en/works/devre-simulatoru/",
       "permanent": true
@@ -942,6 +952,16 @@
     {
       "source": "/iconmcp/",
       "destination": "/en/works/iconmcp/",
+      "permanent": true
+    },
+    {
+      "source": "/india-follow-the-sun",
+      "destination": "/en/works/india-follow-the-sun/",
+      "permanent": true
+    },
+    {
+      "source": "/india-follow-the-sun/",
+      "destination": "/en/works/india-follow-the-sun/",
       "permanent": true
     },
     {
@@ -1835,6 +1855,16 @@
       "permanent": true
     },
     {
+      "source": "/shan-hai-scroll-3d",
+      "destination": "/en/works/shan-hai-scroll-3d/",
+      "permanent": true
+    },
+    {
+      "source": "/shan-hai-scroll-3d/",
+      "destination": "/en/works/shan-hai-scroll-3d/",
+      "permanent": true
+    },
+    {
       "source": "/sky-lab",
       "destination": "/en/works/sky-lab/",
       "permanent": true
@@ -2655,6 +2685,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/crab-dash",
+      "destination": "/works/crab-dash/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/crab-dash/",
+      "destination": "/works/crab-dash/",
+      "permanent": true
+    },
+    {
       "source": "/zh/devre-simulatoru",
       "destination": "/works/devre-simulatoru/",
       "permanent": true
@@ -3142,6 +3182,16 @@
     {
       "source": "/zh/iconmcp/",
       "destination": "/works/iconmcp/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/india-follow-the-sun",
+      "destination": "/works/india-follow-the-sun/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/india-follow-the-sun/",
+      "destination": "/works/india-follow-the-sun/",
       "permanent": true
     },
     {
@@ -4032,6 +4082,16 @@
     {
       "source": "/zh/senbazuru/",
       "destination": "/works/senbazuru/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/shan-hai-scroll-3d",
+      "destination": "/works/shan-hai-scroll-3d/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/shan-hai-scroll-3d/",
+      "destination": "/works/shan-hai-scroll-3d/",
       "permanent": true
     },
     {
