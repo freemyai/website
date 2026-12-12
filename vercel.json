@@ -465,6 +465,16 @@
       "permanent": true
     },
     {
+      "source": "/draw-one-line",
+      "destination": "/en/works/draw-one-line/",
+      "permanent": true
+    },
+    {
+      "source": "/draw-one-line/",
+      "destination": "/en/works/draw-one-line/",
+      "permanent": true
+    },
+    {
       "source": "/drift-neon-survival",
       "destination": "/en/works/drift-neon-survival/",
       "permanent": true
@@ -845,6 +855,16 @@
       "permanent": true
     },
     {
+      "source": "/hopbook",
+      "destination": "/en/works/hopbook/",
+      "permanent": true
+    },
+    {
+      "source": "/hopbook/",
+      "destination": "/en/works/hopbook/",
+      "permanent": true
+    },
+    {
       "source": "/huamo",
       "destination": "/en/works/huamo/",
       "permanent": true
@@ -1012,6 +1032,16 @@
     {
       "source": "/kartiokello/",
       "destination": "/en/works/kartiokello/",
+      "permanent": true
+    },
+    {
+      "source": "/ketsuro",
+      "destination": "/en/works/ketsuro/",
+      "permanent": true
+    },
+    {
+      "source": "/ketsuro/",
+      "destination": "/en/works/ketsuro/",
       "permanent": true
     },
     {
@@ -2605,6 +2635,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/draw-one-line",
+      "destination": "/works/draw-one-line/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/draw-one-line/",
+      "destination": "/works/draw-one-line/",
+      "permanent": true
+    },
+    {
       "source": "/zh/drift-neon-survival",
       "destination": "/works/drift-neon-survival/",
       "permanent": true
@@ -2985,6 +3025,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/hopbook",
+      "destination": "/works/hopbook/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/hopbook/",
+      "destination": "/works/hopbook/",
+      "permanent": true
+    },
+    {
       "source": "/zh/huamo",
       "destination": "/works/huamo/",
       "permanent": true
@@ -3152,6 +3202,16 @@
     {
       "source": "/zh/kartiokello/",
       "destination": "/works/kartiokello/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/ketsuro",
+      "destination": "/works/ketsuro/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/ketsuro/",
+      "destination": "/works/ketsuro/",
       "permanent": true
     },
     {

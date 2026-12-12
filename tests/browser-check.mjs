@@ -139,6 +139,13 @@ try{
   events=await measured.evaluate(()=>window.__freemyTestEvents);
   assert.deepEqual(events.map(event=>event.name),['work_view','related_click']);
   assert.deepEqual(events[0].data,{work_id:'hydraulics',placement:'en:work:detail'});
+  const nextId=await measured.locator('.detail-next-item').first().evaluate(el=>{
+    el.addEventListener('click',event=>event.preventDefault(),{once:true});
+    el.click();
+    return el.dataset.trackWork;
+  });
+  events=await measured.evaluate(()=>window.__freemyTestEvents);
+  assert.deepEqual(events.at(-1),{name:'related_click',data:{work_id:nextId,placement:'en:work:related-top'}});
   await measured.goto('https://freemy.ai/works/hydraulics/?freemy_analytics=qa',{waitUntil:'domcontentloaded'});
   events=await measured.evaluate(()=>window.__freemyTestEvents);
   assert.deepEqual(events[0].data,{work_id:'hydraulics',placement:'qa:zh:work:detail'});

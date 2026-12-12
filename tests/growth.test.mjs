@@ -130,3 +130,34 @@ test('mobile touch emulation records are explicitly distinguished from physical-
   const config=structuredClone(c.homeCuration);config.popular.to='2026-12-99';
   assert.throws(()=>validateCuration(config,new Set(c.works.map(w=>w.id))),/Invalid popularity/);
 });
+
+test('bilingual shortcuts expose the gallery size and newest addition before the grid',()=>{
+  const catalog=loadCatalog();
+  const latest=catalog.gallery.map(w=>w.added_at).filter(Boolean).sort().at(-1);
+  for(const lang of ['zh','en']){
+    const head=render('home',lang,catalog).split('id="gallery-grid"')[0];
+    assert.ok(head.includes(String(catalog.gallery.length)));
+    assert.ok(head.includes('class="latest-link" href="'+(lang==='zh'?'/':'/en/')+'explore/?sort=recent"'));
+    assert.ok(head.includes('<time datetime="'+latest+'">'));
+  }
+});
+
+test('early recommendations link directly to tested works and preserve the full related gallery',()=>{
+  const c=loadCatalog(),id='hydraulics';
+  for(const lang of ['en','zh']){
+    const html=render('work',lang,c,id);
+    const nav=html.match(/<nav class="detail-next"[^>]*>([\s\S]+?)<\/nav>/)?.[1];
+    assert.ok(nav&&html.indexOf(nav)<html.indexOf('class="detail-body"'));
+    const links=[...nav.matchAll(/href="([^"]+)" data-track-event="related_click" data-track-work="([^"]+)" data-track-placement="related-top"/g)];
+    assert.equal(links.length,3);
+    assert.equal(new Set(links.map(m=>m[2])).size,3);
+    for(const [,href,target] of links){
+      const work=c.works.find(w=>w.id===target);
+      assert.notEqual(target,id);
+      assert.equal(work.verification.level,'interaction_tested');
+      assert.notEqual(work.verification.availability,'unavailable');
+      assert.equal(href,(lang==='en'?'/en':'')+'/works/'+work.slug+'/');
+    }
+    assert.ok(html.includes('id="keep-exploring"'));
+  }
+});

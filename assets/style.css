@@ -38,3 +38,33 @@ body:has(dialog[open]){overflow:hidden}.dialog-media{aspect-ratio:16/10;overflow
 /* Keep optional updates quiet and below the artwork. */
 .newsletter-section{display:grid;grid-template-columns:1fr minmax(280px,440px);gap:22px;align-items:center;border-top:1px solid var(--line);padding-top:22px;padding-bottom:25px}.newsletter-section[hidden]{display:none!important}.newsletter-section h2{font-size:clamp(20px,3vw,27px);margin:4px 0 6px}.newsletter-section p{margin:5px 0;color:var(--muted);font-size:13px;line-height:1.55}.newsletter-fields{display:flex;gap:8px;align-items:center}.newsletter-fields input[type=email]{min-width:0;width:100%;min-height:43px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:white;font:inherit;color:var(--ink)}.newsletter-fields button{white-space:nowrap;cursor:pointer;min-height:43px}.newsletter-fields button:disabled{opacity:.6;cursor:wait}.newsletter-fineprint a{text-decoration:underline;text-underline-offset:3px}.newsletter-trap{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}.newsletter-status:empty{display:none}.newsletter-page{max-width:600px;margin:clamp(30px,9vw,100px) auto;padding:28px;border:1px solid var(--line);background:#fff;border-radius:14px}.newsletter-page p{line-height:1.65}.newsletter-page form{margin:20px 0}.newsletter-page button:disabled{opacity:.55;cursor:not-allowed}.newsletter-standalone{padding:0 16px}
 @media(max-width:650px){.newsletter-section{grid-template-columns:1fr;gap:10px;padding-top:17px;padding-bottom:18px}.newsletter-fields{align-items:stretch}.newsletter-fields button{padding-inline:11px}.newsletter-section h2{font-size:22px}}
+
+/* Keep the first artwork visible beside the discovery shortcuts. */
+.home-intro{align-items:center;gap:18px;flex-wrap:wrap;padding-bottom:18px}
+.home-intro h1{margin-bottom:0}
+.home-intro .eyebrow{margin-bottom:6px}
+.home-hero-actions{align-items:center;margin-top:0}
+.latest-link{display:inline-flex;gap:7px;align-items:center;min-height:42px;padding:0 10px;font-size:12px;font-weight:750;color:#35532a}
+.latest-link time{padding:4px 7px;border-radius:5px;background:#e3efcd;font-weight:600}
+.latest-link:hover,.detail-next a:hover{text-decoration:underline;text-underline-offset:3px}
+.home-intro+.home-picks .section-heading{margin-bottom:14px}
+.detail-next{margin-top:30px;display:grid;grid-template-columns:auto repeat(3,minmax(0,1fr));align-items:center;gap:22px;padding:16px 0;border-block:1px solid var(--line)}
+.detail-next+.detail-body{margin-top:36px}
+.detail-next-more{color:#456538;font-size:13px;font-weight:700}
+.detail-next-item{display:flex;align-items:center;gap:12px;min-width:0;font-size:14px;line-height:1.35;font-weight:700;overflow-wrap:anywhere}
+.detail-next-item img{border-radius:7px;object-fit:cover;flex:none;background:var(--soft)}
+@media(max-width:900px){
+  .detail-next{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .detail-next-more{grid-column:1/-1}
+  .detail-next-item{flex-direction:column;align-self:start;align-items:stretch;gap:7px;font-size:12px}
+  .detail-next-item img{width:100%;height:auto;aspect-ratio:8/5}
+}
+@media(max-width:650px){
+  .home-intro{gap:12px;padding:16px 0 8px}
+  .home-intro h1{font-size:clamp(25px,8vw,34px)}
+  .home-hero-actions{gap:6px}
+  .home-hero-actions .button,.home-hero-actions .surprise,.latest-link{padding:0 10px;min-height:40px;font-size:12px}
+  .latest-link{gap:4px;flex-direction:column;justify-content:center;line-height:1.15;padding:0 5px}
+  .latest-link time{padding:2px 6px;font-size:10px}
+  .detail-next{margin-top:18px}
+}

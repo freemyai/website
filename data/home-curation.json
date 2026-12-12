@@ -1,16 +1,16 @@
 {
-  "reviewed_at": "2026-12-08",
-  "editor_picks": ["the-claude-glass", "merrow-pocket-plan", "nakaya-snow-crystals", "align-wuhan-scroll"],
-  "recent_picks": ["mochi-breakout", "kanly", "webgpu-virtual-mesh", "tea-nook"],
+  "reviewed_at": "2026-12-12",
+  "editor_picks": ["ketsuro", "stepping-stones", "draw-one-line", "the-claude-glass"],
+  "recent_picks": ["hopbook", "mochi-breakout", "kanly", "tea-nook"],
   "popular": {
-    "from": "2026-11-25",
-    "to": "2026-12-01",
+    "from": "2026-12-05",
+    "to": "2026-12-11",
     "metric": "experience_open_visitors",
     "picks": [
-      {"id": "the-folded-atlas", "visitors": 38},
-      {"id": "interactive-christmas-cards", "visitors": 6},
-      {"id": "wawa-school-of-magic", "visitors": 6},
-      {"id": "bottle-studio", "visitors": 3}
+      {"id": "the-folded-atlas", "visitors": 24},
+      {"id": "roverkit", "visitors": 8},
+      {"id": "interactive-christmas-cards", "visitors": 4},
+      {"id": "ocean-currents", "visitors": 3}
     ]
   }
 }

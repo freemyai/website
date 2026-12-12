@@ -40,7 +40,15 @@ try{
     await page.locator('#gallery-search').fill('');
     await page.locator('#filter-mobile-verified').check();
     const verified=c.gallery.filter(w=>w.device_support?.mobile==='tested_supported');
-    assert.equal(await page.locator('.creation-card:visible').count(),verified.length);
+    const visible=page.locator('.creation-card:visible');
+    assert.equal(await visible.count(),Math.min(24,verified.length));
+    for(let shown=24;shown<verified.length;shown+=24){
+      await page.locator('[data-more-button]').click();
+      assert.equal(await visible.count(),Math.min(shown+24,verified.length));
+    }
+    assert.ok(await page.locator('[data-more-button]').isHidden());
+    const ids=await visible.evaluateAll(cards=>cards.map(card=>JSON.parse(card.dataset.work).id));
+    assert.deepEqual(ids.sort(),verified.map(work=>work.id).sort());
     assert.equal(new URL(page.url()).searchParams.get('mobile'),'1');
     if(output)await page.screenshot({path:path.join(output,`growth-mobile-filter-${lang}-${width}.png`)});
     await page.close();
