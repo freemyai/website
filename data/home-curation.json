@@ -1,16 +1,16 @@
 {
-  "reviewed_at": "2026-12-12",
-  "editor_picks": ["ketsuro", "stepping-stones", "draw-one-line", "the-claude-glass"],
-  "recent_picks": ["hopbook", "mochi-breakout", "kanly", "tea-nook"],
+  "reviewed_at": "2026-12-14",
+  "editor_picks": ["shan-hai-scroll-3d", "ketsuro", "bloom-hop", "draw-one-line"],
+  "recent_picks": ["india-follow-the-sun", "crab-dash", "logo-modernism", "qingming-papercraft"],
   "popular": {
-    "from": "2026-12-05",
-    "to": "2026-12-11",
+    "from": "2026-12-07",
+    "to": "2026-12-13",
     "metric": "experience_open_visitors",
     "picks": [
-      {"id": "the-folded-atlas", "visitors": 24},
-      {"id": "roverkit", "visitors": 8},
-      {"id": "interactive-christmas-cards", "visitors": 4},
-      {"id": "ocean-currents", "visitors": 3}
+      {"id": "the-folded-atlas", "visitors": 14},
+      {"id": "interactive-christmas-cards", "visitors": 5},
+      {"id": "ocean-currents", "visitors": 4},
+      {"id": "the-claude-glass", "visitors": 3}
     ]
   }
 }
