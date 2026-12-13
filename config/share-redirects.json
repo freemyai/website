@@ -90,6 +90,16 @@
     "permanent": true
   },
   {
+    "source": "/attractor-plotter-gazer",
+    "destination": "/en/works/attractor-plotter-gazer/",
+    "permanent": true
+  },
+  {
+    "source": "/attractor-plotter-gazer/",
+    "destination": "/en/works/attractor-plotter-gazer/",
+    "permanent": true
+  },
+  {
     "source": "/aurora-synth",
     "destination": "/en/works/aurora-synth/",
     "permanent": true
@@ -267,6 +277,16 @@
   {
     "source": "/chak-chak-mage/",
     "destination": "/en/works/chak-chak-mage/",
+    "permanent": true
+  },
+  {
+    "source": "/chimeway",
+    "destination": "/en/works/chimeway/",
+    "permanent": true
+  },
+  {
+    "source": "/chimeway/",
+    "destination": "/en/works/chimeway/",
     "permanent": true
   },
   {
@@ -2220,6 +2240,16 @@
     "permanent": true
   },
   {
+    "source": "/youyuan",
+    "destination": "/en/works/youyuan/",
+    "permanent": true
+  },
+  {
+    "source": "/youyuan/",
+    "destination": "/en/works/youyuan/",
+    "permanent": true
+  },
+  {
     "source": "/zen-sand-ui",
     "destination": "/en/works/zen-sand-ui/",
     "permanent": true
@@ -2317,6 +2347,16 @@
   {
     "source": "/zh/atlantis/",
     "destination": "/works/atlantis/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/attractor-plotter-gazer",
+    "destination": "/works/attractor-plotter-gazer/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/attractor-plotter-gazer/",
+    "destination": "/works/attractor-plotter-gazer/",
     "permanent": true
   },
   {
@@ -2497,6 +2537,16 @@
   {
     "source": "/zh/chak-chak-mage/",
     "destination": "/works/chak-chak-mage/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/chimeway",
+    "destination": "/works/chimeway/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/chimeway/",
+    "destination": "/works/chimeway/",
     "permanent": true
   },
   {
@@ -4447,6 +4497,16 @@
   {
     "source": "/zh/wrong-physics/",
     "destination": "/works/wrong-physics/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/youyuan",
+    "destination": "/works/youyuan/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/youyuan/",
+    "destination": "/works/youyuan/",
     "permanent": true
   },
   {

@@ -2,6 +2,24 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "youyuan",
+      "share_slug": "youyuan",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "attractor-plotter-gazer",
+      "share_slug": "attractor-plotter-gazer",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "chimeway",
+      "share_slug": "chimeway",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "shan-hai-scroll-3d",
       "share_slug": "shan-hai-scroll-3d",
       "previous_slugs": [],
