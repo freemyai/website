@@ -2,6 +2,24 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "goldfish-tank",
+      "share_slug": "goldfish-tank",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "aircanvas",
+      "share_slug": "aircanvas",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "lampward",
+      "share_slug": "lampward",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "youyuan",
       "share_slug": "youyuan",
       "previous_slugs": [],

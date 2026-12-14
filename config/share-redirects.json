@@ -40,6 +40,16 @@
     "permanent": true
   },
   {
+    "source": "/aircanvas",
+    "destination": "/en/works/aircanvas/",
+    "permanent": true
+  },
+  {
+    "source": "/aircanvas/",
+    "destination": "/en/works/aircanvas/",
+    "permanent": true
+  },
+  {
     "source": "/airfoil",
     "destination": "/en/works/airfoil/",
     "permanent": true
@@ -770,6 +780,16 @@
     "permanent": true
   },
   {
+    "source": "/goldfish-tank",
+    "destination": "/en/works/goldfish-tank/",
+    "permanent": true
+  },
+  {
+    "source": "/goldfish-tank/",
+    "destination": "/en/works/goldfish-tank/",
+    "permanent": true
+  },
+  {
     "source": "/haldane-4",
     "destination": "/en/works/haldane-4/",
     "permanent": true
@@ -1107,6 +1127,16 @@
   {
     "source": "/labyrinthos/",
     "destination": "/en/works/labyrinthos/",
+    "permanent": true
+  },
+  {
+    "source": "/lampward",
+    "destination": "/en/works/lampward/",
+    "permanent": true
+  },
+  {
+    "source": "/lampward/",
+    "destination": "/en/works/lampward/",
     "permanent": true
   },
   {
@@ -2300,6 +2330,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/aircanvas",
+    "destination": "/works/aircanvas/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/aircanvas/",
+    "destination": "/works/aircanvas/",
+    "permanent": true
+  },
+  {
     "source": "/zh/airfoil",
     "destination": "/works/airfoil/",
     "permanent": true
@@ -3030,6 +3070,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/goldfish-tank",
+    "destination": "/works/goldfish-tank/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/goldfish-tank/",
+    "destination": "/works/goldfish-tank/",
+    "permanent": true
+  },
+  {
     "source": "/zh/haldane-4",
     "destination": "/works/haldane-4/",
     "permanent": true
@@ -3367,6 +3417,16 @@
   {
     "source": "/zh/labyrinthos/",
     "destination": "/works/labyrinthos/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/lampward",
+    "destination": "/works/lampward/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/lampward/",
+    "destination": "/works/lampward/",
     "permanent": true
   },
   {
