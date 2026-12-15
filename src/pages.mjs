@@ -83,8 +83,15 @@ export function detail(lang,c,w,seo,page){
   const tools=(w.ai_provenance?.tools||[]).join(', '), aiDescription=w.ai_provenance?.description?.[lang]||m.aiClaim;
   const aiText=ai?`${aiDescription}${tools?(lang==='zh'?` 使用工具：${tools}。`:` Tools: ${tools}.`):''}`:m.aiUnknown;
   const languages=(w.access?.language_codes||[]).map(code=>langName(code,lang)).join(' / ')||m.unknownValue;
-  const original=safeExternalUrl(w.demo_url), evidence=safeExternalUrl(w.ai_provenance?.evidence_url);
-  const sourceLinks=(w.sources||[]).filter(x=>safeExternalUrl(x.url)).map(x=>`<a href="${e(safeExternalUrl(x.url))}" target="_blank" rel="noopener noreferrer">${lang==='zh'?'作品来源':'Original source'} ↗</a>`).join('');
+  const unavailableRepos=(w.learning?.sources||[])
+    .filter(source=>source.availability==='unavailable' && source.repository_url)
+    .map(source=>source.repository_url.replace(/\/$/,''));
+  const sourceUrl=value=>{
+    const url=safeExternalUrl(value);
+    return url && !unavailableRepos.some(repo=>url===repo || url.startsWith(repo+'/')) ? url : null;
+  };
+  const original=safeExternalUrl(w.demo_url), evidence=sourceUrl(w.ai_provenance?.evidence_url);
+  const sourceLinks=(w.sources||[]).map(x=>sourceUrl(x.url)).filter(Boolean).map(url=>`<a href="${e(url)}" target="_blank" rel="noopener noreferrer">${lang==='zh'?'作品来源':'Original source'} ↗</a>`).join('');
   const related=selectRelatedWorks(w,c), memberships=collectionsForWork(w.id,c.collections), type=c.types.find(t=>t.id===w.type), topic=c.taxonomy.categories.find(t=>t.id===w.primary_category);
   const topicName=topicNames[topic?.id]?.[lang==='zh'?0:1]||topic?.id;
   const primary=w.verification?.availability==='unavailable'?`<p class="small-note">${lang==='zh'?'原站暂时不可用。':'The original experience is temporarily unavailable.'}</p>`:`<a class="button button-dark detail-open" data-track-event="experience_open" data-track-work="${e(w.id)}" data-track-placement="detail" href="${e(original)}" target="_blank" rel="noopener noreferrer">${e(m.open)} ↗</a><small>${e(m.onOriginal)}</small>`;

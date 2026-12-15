@@ -17,6 +17,23 @@ test('unavailable works keep their detail page without an active original-site b
   assert.match(html,/href="\/en\/categories\/physics\/"/);
 });
 
+test('retained details omit dead repository links but keep unrelated sources', () => {
+  const c=loadCatalog(), work=c.works.find(w=>w.id==='hydraulics');
+  const repo='https://github.com/example/missing', readme=repo+'/blob/main/README.md';
+  work.verification={...work.verification,availability:'unavailable'};
+  work.sources=[{url:repo},{url:readme},{url:repo+'-other'}];
+  work.ai_provenance={...work.ai_provenance,evidence_url:readme};
+  work.learning={...work.learning,sources:[{availability:'unavailable',repository_url:repo}]};
+  const manifest=buildPageManifest(c);
+  for(const lang of ['en','zh']){
+    const page=manifest.find(p=>p.key==='work:hydraulics:'+lang);
+    const html=detail(lang,c,work,buildSeo(page,manifest,c),page);
+    assert.ok(!html.includes('href="'+repo+'"'));
+    assert.ok(!html.includes('href="'+readme+'"'));
+    assert.ok(html.includes('href="'+repo+'-other"'));
+  }
+});
+
 test('detail images use a layout-appropriate sizes hint and lazy related images', () => {
   const c=loadCatalog(), work=c.works.find(w=>w.id==='hydraulics');
   const detailImage=image(work,'en',{context:'detail',priority:'lcp'});

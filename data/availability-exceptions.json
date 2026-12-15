@@ -7,7 +7,7 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-11-16T09:44:56.394Z",
-      "last_checked_at": "2026-12-12T18:09:16+00:00",
+      "last_checked_at": "2026-12-15T18:02:39+00:00",
       "reason": "原站两次返回 200，保留既有菜单证据，未进一步核验玩法。",
       "evidence": [
         {
@@ -74,6 +74,11 @@
           "checked_at": "2026-12-12T18:09:16+00:00",
           "method": "Ordinary HTTP GET with follow-up",
           "observation": "Two ordinary GETs returned HTTP 200 with the KNOCKBOTS title. No gameplay tested."
+        },
+        {
+          "checked_at": "2026-12-15T18:02:39+00:00",
+          "method": "Ordinary HTTP GET with follow-up",
+          "observation": "Two ordinary GETs returned HTTP 200 with the KNOCKBOTS title. No gameplay tested."
         }
       ],
       "action": "保留上架并继续复查",
@@ -86,7 +91,7 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-11-16T09:50:14.962Z",
-      "last_checked_at": "2026-12-12T18:17:35.614Z",
+      "last_checked_at": "2026-12-15T18:15:54.721Z",
       "reason": "原页两次返回 200，桌面两种尺寸均在读取画面时超时，未排除软件渲染限制，保持待核验。",
       "evidence": [
         {
@@ -163,6 +168,11 @@
           "checked_at": "2026-12-12T18:17:35.614Z",
           "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156",
           "observation": "Two GETs returned Koi Pond Garden. Chromium returned HTTP 200 at both 1440×900 and 900×600, but reading the rendered page timed out twice. Software rendering remains a possible limitation."
+        },
+        {
+          "checked_at": "2026-12-15T18:15:54.721Z",
+          "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156",
+          "observation": "Two GETs returned Koi Pond Garden. Chromium returned HTTP 200 at both 960×600 and 800×500, but reading the scene text at 960×600 and taking a screenshot at 800×500 timed out. Software rendering remains a possible limitation."
         }
       ],
       "action": "保留上架并继续复查",
@@ -175,8 +185,8 @@
       "previous_editorial_status": "published",
       "status": "recovered_pending_review",
       "first_detected_at": "2026-11-25T09:58:59+08:00",
-      "last_checked_at": "2026-12-12T18:09:48.719Z",
-      "reason": "12 月 13 日两次返回 200，桌面已显示访客学习工作台，未提交推理请求，恢复仍待复审。",
+      "last_checked_at": "2026-12-15T18:02:51.000Z",
+      "reason": "12 月 16 日两次返回 200，桌面已显示访客学习工作台，未提交推理请求，恢复仍待复审。",
       "evidence": [
         {
           "checked_at": "2026-11-25T09:58:59+08:00",
@@ -256,6 +266,18 @@
               "sha256": "bc184b3ae080dba21b95139710701f024342ea324bfdbdfc5f95586c65a54d22"
             }
           ]
+        },
+        {
+          "checked_at": "2026-12-15T18:02:51.000Z",
+          "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156",
+          "observation": "Two GETs returned the original title. The desktop guest learning workbench rendered at 1440×900. No inference request submitted. Keep hidden pending review.",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261216/inference-lab-initial.png",
+              "bytes": 130392,
+              "sha256": "bc184b3ae080dba21b95139710701f024342ea324bfdbdfc5f95586c65a54d22"
+            }
+          ]
         }
       ],
       "action": "记录原站恢复迹象、待复审。保持作品 verification.availability=unavailable，保留原始资料、中英文详情和原分享短链，不自动恢复推荐、列表或合集。",
@@ -268,8 +290,8 @@
       "previous_editorial_status": "published",
       "status": "recovered_pending_review",
       "first_detected_at": "2026-12-01T10:00:46+08:00",
-      "last_checked_at": "2026-12-12T18:19:34.474Z",
-      "reason": "12 月 13 日两次返回 200，桌面读取画面超时。保留 12 月 7 日进入船景的证据，仍下架待复审。",
+      "last_checked_at": "2026-12-15T18:12:33.088Z",
+      "reason": "12 月 16 日两次返回 200，桌面读取画面超时。保留 12 月 7 日进入船景的证据，仍下架待复审。",
       "evidence": [
         {
           "checked_at": "2026-12-01T10:00:46+08:00",
@@ -322,6 +344,11 @@
           "checked_at": "2026-12-12T18:19:34.474Z",
           "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156",
           "observation": "Both GETs returned the original title. Desktop HTTP 200, but reading the page at 1440×900 and 900×600 timed out. The earlier successful boat scene remains on record. Keep hidden pending review."
+        },
+        {
+          "checked_at": "2026-12-15T18:12:33.088Z",
+          "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156",
+          "observation": "Both GETs returned the original title. Desktop HTTP 200, but a text read at 960×600 and a screenshot at 800×500 both timed out. The earlier successful boat scene remains on record. Keep hidden pending review."
         }
       ],
       "action": "暂时下架作品推荐、列表、合集，保留 published、中英文详情、原始资料及原分享短链和历史；后续复查恢复，不能自动恢复上架。",
@@ -334,7 +361,7 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-12-01T10:00:45+08:00",
-      "last_checked_at": "2026-12-12T18:09:32+00:00",
+      "last_checked_at": "2026-12-15T18:02:54+00:00",
       "reason": "两次 GET 均为 429 和 Vercel Security Checkpoint，保留待核验。",
       "evidence": [
         {
@@ -361,6 +388,11 @@
           "checked_at": "2026-12-12T18:09:32+00:00",
           "method": "Ordinary HTTP GET with follow-up",
           "observation": "Both GETs returned HTTP 429 with Vercel Security Checkpoint. No challenge interaction. Availability uncertain."
+        },
+        {
+          "checked_at": "2026-12-15T18:02:54+00:00",
+          "method": "Ordinary HTTP GET with follow-up",
+          "observation": "Both GETs returned HTTP 429 with Vercel Security Checkpoint. No challenge interaction. Availability uncertain."
         }
       ],
       "action": "记录待核验，保持原上架状态；后续只做普通可用性复查。"
@@ -371,7 +403,7 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-12-07T10:08:38+08:00",
-      "last_checked_at": "2026-12-12T18:09:47.576Z",
+      "last_checked_at": "2026-12-15T18:02:58.000Z",
       "reason": "两次 GET 和桌面访问均遇到 403 验证页，无法确认下线，保留待核验。",
       "evidence": [
         {
@@ -400,9 +432,63 @@
           "checked_at": "2026-12-12T18:09:47.576Z",
           "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156",
           "observation": "Both GETs and normal desktop navigation returned HTTP 403 with the title Just a moment... No challenge interaction."
+        },
+        {
+          "checked_at": "2026-12-15T18:02:58.000Z",
+          "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156",
+          "observation": "Both GETs and normal desktop navigation returned HTTP 403 with the title Just a moment... No challenge interaction."
         }
       ],
       "action": "保留上架，待正常网络环境复核。"
+    },
+    {
+      "work_id": "chimeway",
+      "original_url": "https://qxinhan.github.io/chimeway/",
+      "previous_editorial_status": "published",
+      "status": "unavailable",
+      "first_detected_at": "2026-12-15T17:59:42+00:00",
+      "last_checked_at": "2026-12-15T18:16:31+00:00",
+      "reason": "HTTP 404。多次公开访问和桌面浏览器均确认原站作品页面不存在，未核实可替代的作者入口。",
+      "evidence": [
+        {
+          "checked_at": "2026-12-15T17:59:42+00:00",
+          "method": "full_inventory_http_get",
+          "observation": "HTTP 404，作者站点显示 Page Not Found，原地址未跳转。"
+        },
+        {
+          "checked_at": "2026-12-15T18:01:45.754Z",
+          "method": "Chromium 156.0.8078.4 desktop 1440×900",
+          "observation": "HTTP 404，页面明确说明请求的页面不存在，未进入节奏游戏。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261216/chimeway-not-found.png",
+              "bytes": 58901,
+              "sha256": "9d151af796709da17e185b48c8cf2b02daaacd490dd52f2926b18a909c991967"
+            }
+          ]
+        },
+        {
+          "checked_at": "2026-12-15T18:02:32+00:00",
+          "method": "follow_up_http_get",
+          "observation": "HTTP 404，作者站点显示 Page Not Found，原地址未跳转。"
+        },
+        {
+          "checked_at": "2026-12-15T18:03:56+00:00",
+          "method": "public_http_get",
+          "observation": "原站仍为 404，页面主标题为 Page Not Found。"
+        },
+        {
+          "checked_at": "2026-12-15T18:03:57+00:00",
+          "method": "GitHub public repository, pinned tree and README",
+          "observation": "公开仓库 QXinHan/chimeway、固定版本 67fe51f2f7d4c9792380b6ddacbf8524505e7fad 和 README 均返回 404。GitHub 仓库接口也返回 404，不推断删除或转私有。"
+        },
+        {
+          "checked_at": "2026-12-15T18:16:31+00:00",
+          "method": "public_http_get",
+          "observation": "原站与公开仓库复查仍为 404。原站错误页与上次复查的 SHA256 一致。"
+        }
+      ],
+      "action": "暂停展示和推荐，保留原作品、双语详情和全部分享短链。后续如恢复则先标记 recovered_pending_review，待复审。"
     }
   ]
 }
