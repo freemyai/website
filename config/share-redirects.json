@@ -680,6 +680,16 @@
     "permanent": true
   },
   {
+    "source": "/four-turns-to-the-coast",
+    "destination": "/en/works/four-turns-to-the-coast/",
+    "permanent": true
+  },
+  {
+    "source": "/four-turns-to-the-coast/",
+    "destination": "/en/works/four-turns-to-the-coast/",
+    "permanent": true
+  },
+  {
     "source": "/frank-kelp",
     "destination": "/en/works/frank-kelp/",
     "permanent": true
@@ -2967,6 +2977,16 @@
   {
     "source": "/zh/four-elements/",
     "destination": "/works/four-elements/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/four-turns-to-the-coast",
+    "destination": "/works/four-turns-to-the-coast/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/four-turns-to-the-coast/",
+    "destination": "/works/four-turns-to-the-coast/",
     "permanent": true
   },
   {

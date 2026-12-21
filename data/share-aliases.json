@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "four-turns-to-the-coast",
+      "share_slug": "four-turns-to-the-coast",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "goldfish-tank",
       "share_slug": "goldfish-tank",
       "previous_slugs": [],
