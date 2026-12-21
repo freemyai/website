@@ -3810,7 +3810,7 @@
           "relation": "exact_project",
           "code_scope": "frontend",
           "match_status": "verified",
-          "availability": "available",
+          "availability": "unavailable",
           "license": {
             "status": "open_source_verified",
             "expression": "MIT",
@@ -3837,7 +3837,7 @@
               "summary": "The live game index.html and pinned source HTML were byte-identical at review."
             }
           ],
-          "checked_at": "2026-11-22",
+          "checked_at": "2026-12-22",
           "revision": "3bb3445c8ae885fe1c4582dfdd058058d72d9408",
           "publication": "published",
           "notes": {

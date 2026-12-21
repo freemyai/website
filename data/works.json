@@ -4,7 +4,7 @@
     "summary_zh":"跟着液压装置的工作过程，观察力如何通过液体传递。", "primary_category":"physics", "subcategory":"physics-fluids", "formats":["simulation","explainer"], "tags":["液压","力的传递","互动演示"], "art":"hydraulic",
     "first_action_zh":"进入原站后，先找到泵柄和活塞的演示，从输入力与输出力的变化开始看。", "expected_result_zh":"观察液体压力如何传递，以及不同活塞面积与力之间的关系。", "reason_zh":"把抽象的压力传递放进可以观察的装置里，很适合从一个直观问题开始。",
     "demo_url":"https://hydraulics.wasmer.app/", "creator":{"name":null,"profile_url":null}, "sources":[{"label":"作品原站","url":"https://hydraulics.wasmer.app/"}], "access":{"login":"none","pricing":"unknown","language_codes":["en"]}, "device_support":{"desktop":"tested_supported","mobile":"unknown"},
-    "verification":{"level":"interaction_tested","last_checked_at":"2026-11-11","note":"桌面浏览器将输入力由 100 N 调至 200 N，输出由 500 N 变为 1,000 N；手机未测试。"}, "quality":{"limitations_zh":"示意模型用于理解原理，不能替代实际液压系统的设计计算。"}, "editorial":{"status":"published","reviewed_by":"Codex（浏览器交互检查）"}, "added_at":"2026-11-11"
+    "verification":{"level":"interaction_tested","last_checked_at":"2026-11-11","note":"桌面浏览器将输入力由 100 N 调至 200 N，输出由 500 N 变为 1,000 N。"}, "quality":{"limitations_zh":"示意模型用于理解原理，不能替代实际液压系统的设计计算。"}, "editorial":{"status":"published","reviewed_by":"Codex（浏览器交互检查）"}, "added_at":"2026-11-11"
   },
   {
     "id":"electric-motor", "slug":"electric-motor", "title_original":"How an Electric Motor Works", "title_zh":"电机为什么会转起来？",

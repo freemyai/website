@@ -86,9 +86,12 @@ export function detail(lang,c,w,seo,page){
   const unavailableRepos=(w.learning?.sources||[])
     .filter(source=>source.availability==='unavailable' && source.repository_url)
     .map(source=>source.repository_url.replace(/\/$/,''));
+  const unavailableSources=new Set((w.sources||[])
+    .filter(source=>source.availability==='unavailable')
+    .map(source=>safeExternalUrl(source.url)));
   const sourceUrl=value=>{
     const url=safeExternalUrl(value);
-    return url && !unavailableRepos.some(repo=>url===repo || url.startsWith(repo+'/')) ? url : null;
+    return url && !unavailableSources.has(url) && !unavailableRepos.some(repo=>url===repo || url.startsWith(repo+'/')) ? url : null;
   };
   const original=safeExternalUrl(w.demo_url), evidence=sourceUrl(w.ai_provenance?.evidence_url);
   const sourceLinks=(w.sources||[]).map(x=>sourceUrl(x.url)).filter(Boolean).map(url=>`<a href="${e(url)}" target="_blank" rel="noopener noreferrer">${lang==='zh'?'作品来源':'Original source'} ↗</a>`).join('');

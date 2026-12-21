@@ -7,7 +7,7 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-11-16T09:44:56.394Z",
-      "last_checked_at": "2026-12-15T18:02:39+00:00",
+      "last_checked_at": "2026-12-21T18:07:55.000Z",
       "reason": "原站两次返回 200，保留既有菜单证据，未进一步核验玩法。",
       "evidence": [
         {
@@ -79,6 +79,16 @@
           "checked_at": "2026-12-15T18:02:39+00:00",
           "method": "Ordinary HTTP GET with follow-up",
           "observation": "Two ordinary GETs returned HTTP 200 with the KNOCKBOTS title. No gameplay tested."
+        },
+        {
+          "checked_at": "2026-12-18T18:12:24.000Z",
+          "method": "Ordinary HTTP GET with follow-up",
+          "observation": "两次 GET 均为 200，标题 Knockbots。未测试对战。"
+        },
+        {
+          "checked_at": "2026-12-21T18:07:55.000Z",
+          "method": "Ordinary HTTP GET and follow-up",
+          "observation": "两次普通 GET 均为 200，标题为 Knockbots。保留既有菜单证据，未操作对战功能。"
         }
       ],
       "action": "保留上架并继续复查",
@@ -91,8 +101,8 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-11-16T09:50:14.962Z",
-      "last_checked_at": "2026-12-15T18:15:54.721Z",
-      "reason": "原页两次返回 200，桌面两种尺寸均在读取画面时超时，未排除软件渲染限制，保持待核验。",
+      "last_checked_at": "2026-12-21T18:08:38.895Z",
+      "reason": "12 月 22 日复查，两次 GET 和桌面浏览器均为 200，浏览器等候后读取正文超时。仍无法排除本机渲染限制，继续待核验。",
       "evidence": [
         {
           "checked_at": "2026-11-16T09:50:14.962Z",
@@ -173,6 +183,16 @@
           "checked_at": "2026-12-15T18:15:54.721Z",
           "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156",
           "observation": "Two GETs returned Koi Pond Garden. Chromium returned HTTP 200 at both 960×600 and 800×500, but reading the scene text at 960×600 and taking a screenshot at 800×500 timed out. Software rendering remains a possible limitation."
+        },
+        {
+          "checked_at": "2026-12-18T18:42:12.592Z",
+          "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156.0.8078.4",
+          "observation": "两次 GET 均为 200。首次浏览器连接失败，重试返回 200，标题 Koi Pond Garden，但 800×500 截图超时，仍无法排除本机渲染问题。"
+        },
+        {
+          "checked_at": "2026-12-21T18:08:38.895Z",
+          "method": "Ordinary HTTP GET and follow-up with desktop Chromium 156.0.8078.4",
+          "observation": "两次 GET 和桌面浏览器均为 200，浏览器等候后读取正文超时。仍无法排除本机渲染限制，继续待核验。"
         }
       ],
       "action": "保留上架并继续复查",
@@ -185,8 +205,8 @@
       "previous_editorial_status": "published",
       "status": "recovered_pending_review",
       "first_detected_at": "2026-11-25T09:58:59+08:00",
-      "last_checked_at": "2026-12-15T18:02:51.000Z",
-      "reason": "12 月 16 日两次返回 200，桌面已显示访客学习工作台，未提交推理请求，恢复仍待复审。",
+      "last_checked_at": "2026-12-21T18:07:59.000Z",
+      "reason": "12 月 22 日复查，两次 GET 均为 200，桌面浏览器可见访客学习工作台，未提交推理请求。维持下架待复审。",
       "evidence": [
         {
           "checked_at": "2026-11-25T09:58:59+08:00",
@@ -278,6 +298,30 @@
               "sha256": "bc184b3ae080dba21b95139710701f024342ea324bfdbdfc5f95586c65a54d22"
             }
           ]
+        },
+        {
+          "checked_at": "2026-12-18T18:12:40.000Z",
+          "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156.0.8078.4",
+          "observation": "两次 GET 为 200。桌面浏览器显示访客学习工作台，未提交推理请求，仍下架待复审。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261219/inference-lab-initial.png",
+              "bytes": 130392,
+              "sha256": "bc184b3ae080dba21b95139710701f024342ea324bfdbdfc5f95586c65a54d22"
+            }
+          ]
+        },
+        {
+          "checked_at": "2026-12-21T18:07:59.000Z",
+          "method": "Ordinary HTTP GET and follow-up with desktop Chromium 156.0.8078.4",
+          "observation": "两次 GET 均为 200，桌面浏览器可见访客学习工作台，未提交推理请求。维持下架待复审。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261222/inference-lab-initial.png",
+              "bytes": 130392,
+              "sha256": "bc184b3ae080dba21b95139710701f024342ea324bfdbdfc5f95586c65a54d22"
+            }
+          ]
         }
       ],
       "action": "记录原站恢复迹象、待复审。保持作品 verification.availability=unavailable，保留原始资料、中英文详情和原分享短链，不自动恢复推荐、列表或合集。",
@@ -290,8 +334,8 @@
       "previous_editorial_status": "published",
       "status": "recovered_pending_review",
       "first_detected_at": "2026-12-01T10:00:46+08:00",
-      "last_checked_at": "2026-12-15T18:12:33.088Z",
-      "reason": "12 月 16 日两次返回 200，桌面读取画面超时。保留 12 月 7 日进入船景的证据，仍下架待复审。",
+      "last_checked_at": "2026-12-21T18:08:03.000Z",
+      "reason": "12 月 22 日复查，两次 GET 均为 200，桌面浏览器显示金色河面的 Loading 页面，点击 Push off 超时。保留之前进入船景的证据，维持下架待复审。",
       "evidence": [
         {
           "checked_at": "2026-12-01T10:00:46+08:00",
@@ -349,6 +393,30 @@
           "checked_at": "2026-12-15T18:12:33.088Z",
           "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156",
           "observation": "Both GETs returned the original title. Desktop HTTP 200, but a text read at 960×600 and a screenshot at 800×500 both timed out. The earlier successful boat scene remains on record. Keep hidden pending review."
+        },
+        {
+          "checked_at": "2026-12-18T18:43:37.152Z",
+          "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156.0.8078.4",
+          "observation": "两次 GET 为 200，另一次请求超时。桌面 860×540 和 800×500 均显示金色河面的 Loading 页面，点击 Push off 超时。保留先前进入船景的记录，仍下架待复审。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261219/what-the-water-keeps-review.png",
+              "bytes": 529769,
+              "sha256": "ac936da73c3013f775ab86c08067f645ad54958151554996896725cd8f445906"
+            }
+          ]
+        },
+        {
+          "checked_at": "2026-12-21T18:08:03.000Z",
+          "method": "Ordinary HTTP GET and follow-up with desktop Chromium 156.0.8078.4",
+          "observation": "两次 GET 均为 200，桌面浏览器显示金色河面的 Loading 页面，点击 Push off 超时。保留之前进入船景的证据，维持下架待复审。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261222/what-the-water-keeps-initial.png",
+              "bytes": 593032,
+              "sha256": "226712a1f9628bc5f8eabd7d8a4236e4e6fd841b9c208a35d8671240f4501cdc"
+            }
+          ]
         }
       ],
       "action": "暂时下架作品推荐、列表、合集，保留 published、中英文详情、原始资料及原分享短链和历史；后续复查恢复，不能自动恢复上架。",
@@ -361,7 +429,7 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-12-01T10:00:45+08:00",
-      "last_checked_at": "2026-12-15T18:02:54+00:00",
+      "last_checked_at": "2026-12-21T18:08:01.000Z",
       "reason": "两次 GET 均为 429 和 Vercel Security Checkpoint，保留待核验。",
       "evidence": [
         {
@@ -393,6 +461,16 @@
           "checked_at": "2026-12-15T18:02:54+00:00",
           "method": "Ordinary HTTP GET with follow-up",
           "observation": "Both GETs returned HTTP 429 with Vercel Security Checkpoint. No challenge interaction. Availability uncertain."
+        },
+        {
+          "checked_at": "2026-12-18T18:20:25.000Z",
+          "method": "Ordinary HTTP GET with follow-up",
+          "observation": "两次收到 429 和 Vercel Security Checkpoint，另一次请求超时。未与验证页交互，保留待核验。"
+        },
+        {
+          "checked_at": "2026-12-21T18:08:01.000Z",
+          "method": "Ordinary HTTP GET and follow-up",
+          "observation": "两次普通 GET 均为 429，显示 Vercel Security Checkpoint。未操作验证页面或游戏，保留待核验。"
         }
       ],
       "action": "记录待核验，保持原上架状态；后续只做普通可用性复查。"
@@ -403,7 +481,7 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-12-07T10:08:38+08:00",
-      "last_checked_at": "2026-12-15T18:02:58.000Z",
+      "last_checked_at": "2026-12-21T18:08:05.000Z",
       "reason": "两次 GET 和桌面访问均遇到 403 验证页，无法确认下线，保留待核验。",
       "evidence": [
         {
@@ -437,6 +515,16 @@
           "checked_at": "2026-12-15T18:02:58.000Z",
           "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156",
           "observation": "Both GETs and normal desktop navigation returned HTTP 403 with the title Just a moment... No challenge interaction."
+        },
+        {
+          "checked_at": "2026-12-18T18:20:28.000Z",
+          "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156.0.8078.4",
+          "observation": "两次收到 403，另一次请求超时。桌面浏览器也显示 403 和 Just a moment...，未操作验证页。"
+        },
+        {
+          "checked_at": "2026-12-21T18:08:05.000Z",
+          "method": "Ordinary HTTP GET and follow-up with desktop Chromium 156.0.8078.4",
+          "observation": "两次 GET 和桌面浏览器均收到 403，标题为 Just a moment...。未操作验证页面，保留待核验。"
         }
       ],
       "action": "保留上架，待正常网络环境复核。"
@@ -447,7 +535,7 @@
       "previous_editorial_status": "published",
       "status": "unavailable",
       "first_detected_at": "2026-12-15T17:59:42+00:00",
-      "last_checked_at": "2026-12-15T18:16:31+00:00",
+      "last_checked_at": "2026-12-21T18:07:55.000Z",
       "reason": "HTTP 404。多次公开访问和桌面浏览器均确认原站作品页面不存在，未核实可替代的作者入口。",
       "evidence": [
         {
@@ -486,9 +574,106 @@
           "checked_at": "2026-12-15T18:16:31+00:00",
           "method": "public_http_get",
           "observation": "原站与公开仓库复查仍为 404。原站错误页与上次复查的 SHA256 一致。"
+        },
+        {
+          "checked_at": "2026-12-18T18:23:41.911Z",
+          "method": "Ordinary HTTP GET with follow-up and desktop Chromium 156.0.8078.4",
+          "observation": "原站依然返回 404。首轮请求超时，后续两次普通 GET 和桌面浏览器复查均确认 Page Not Found。维持下架。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261219/chimeway-missing.png",
+              "bytes": 59447,
+              "sha256": "142acadb0e7124230b1b795ad3d3f689065ea65430192431169da3829a772181"
+            }
+          ]
+        },
+        {
+          "checked_at": "2026-12-21T18:07:55.000Z",
+          "method": "Ordinary HTTP GET and follow-up with desktop Chromium 156.0.8078.4",
+          "observation": "两次 GET 与桌面浏览器均为 404，原址显示 Page Not Found。维持下架。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261222/chimeway-missing.png",
+              "bytes": 59447,
+              "sha256": "142acadb0e7124230b1b795ad3d3f689065ea65430192431169da3829a772181"
+            }
+          ]
         }
       ],
       "action": "暂停展示和推荐，保留原作品、双语详情和全部分享短链。后续如恢复则先标记 recovered_pending_review，待复审。"
+    },
+    {
+      "work_id": "karagoz-shadow-theatre",
+      "original_url": "https://furkiozknn.github.io/karagoz/",
+      "previous_editorial_status": "published",
+      "status": "unavailable",
+      "first_detected_at": "2026-12-18T18:08:23+00:00",
+      "last_checked_at": "2026-12-21T18:09:05.848Z",
+      "reason": "HTTP 404。GitHub Pages 的体验入口持续不存在，作者的 itch.io 备用页也返回 404。",
+      "evidence": [
+        {
+          "checked_at": "2026-12-18T18:08:23+00:00",
+          "method": "full_inventory_http_get",
+          "observation": "原站直接返回 404，标题为 Site not found · GitHub Pages。"
+        },
+        {
+          "checked_at": "2026-12-18T18:10:56.883Z",
+          "method": "Chromium 156.0.8078.4 desktop 1440×900",
+          "observation": "HTTP 404，页面明确显示该地址没有 GitHub Pages 站点。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261219/karagoz-shadow-theatre-missing.png",
+              "bytes": 19304,
+              "sha256": "c00d7b2963729620f4f205b797637bbfd2d7c5e850269dbb7fe5f80d98fbd23e"
+            }
+          ]
+        },
+        {
+          "checked_at": "2026-12-18T18:20:25+00:00",
+          "method": "follow_up_http_get",
+          "observation": "中间一次请求超时，之后原站仍为 404 和 Site not found。"
+        },
+        {
+          "checked_at": "2026-12-18T18:38:00+00:00",
+          "method": "Public project, repository, pinned MIT license and itch.io checks",
+          "observation": "GitHub Pages、公开仓库 Furkiozknn/karagoz、原固定版本的 LICENSE 及作者的 itch.io 作品页均为 404。仓库 README 接口也返回 404。"
+        },
+        {
+          "checked_at": "2026-12-18T18:38:43.224Z",
+          "method": "Chromium 156.0.8078.4 desktop 1440×900",
+          "observation": "作者的 itch.io 备用页两次桌面访问均返回 404，页面显示找不到作品。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261219/itch-check-missing.png",
+              "bytes": 77535,
+              "sha256": "c5e8a2d04897ce79c19f20ad86f1344d04197f19e2723816b94344c7a7c6ff72"
+            }
+          ]
+        },
+        {
+          "checked_at": "2026-12-18T18:42:25+00:00",
+          "method": "Final public URL and author profile checks",
+          "observation": "作者 GitHub 和 itch.io 主页可访问，未找到对应新入口。原站、公开仓库与 itch.io 作品页仍为 404。"
+        },
+        {
+          "checked_at": "2026-12-21T18:09:05.848Z",
+          "method": "Ordinary HTTP GET and follow-up with desktop Chromium 156.0.8078.4 and public repository and author pages",
+          "observation": "原站两次 GET 和桌面浏览器均为 404，明确显示该地址没有 GitHub Pages 站点。作者的 itch.io 作品页也在普通 GET 与桌面浏览器返回 404。公开仓库为 404，仍可访问的两处作者主页均未见替代入口。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261222/karagoz-shadow-theatre-missing.png",
+              "bytes": 19304,
+              "sha256": "c00d7b2963729620f4f205b797637bbfd2d7c5e850269dbb7fe5f80d98fbd23e"
+            },
+            {
+              "path": "outbox/codex-availability-20261222/itch-missing.png",
+              "bytes": 61228,
+              "sha256": "4a0857695e14f500c497e11aa89c57a5b8e90bf78ef1386a2b783e00d79a26bb"
+            }
+          ]
+        }
+      ],
+      "action": "暂停展示与推荐，隐藏失效的原站、备用页及仓库链接。保留双语详情、短链和历史资料。恢复时先记录 recovered_pending_review，复审后再决定是否上架。"
     }
   ]
 }

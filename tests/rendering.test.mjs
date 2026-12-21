@@ -17,11 +17,12 @@ test('unavailable works keep their detail page without an active original-site b
   assert.match(html,/href="\/en\/categories\/physics\/"/);
 });
 
-test('retained details omit dead repository links but keep unrelated sources', () => {
+test('retained details omit unavailable repositories and individual sources but keep unrelated links', () => {
   const c=loadCatalog(), work=c.works.find(w=>w.id==='hydraulics');
   const repo='https://github.com/example/missing', readme=repo+'/blob/main/README.md';
   work.verification={...work.verification,availability:'unavailable'};
-  work.sources=[{url:repo},{url:readme},{url:repo+'-other'}];
+  const mirror='https://example.org/demo';
+  work.sources=[{url:repo},{url:readme},{url:repo+'-other'},{url:mirror,availability:'unavailable'},{url:mirror+'-other'}];
   work.ai_provenance={...work.ai_provenance,evidence_url:readme};
   work.learning={...work.learning,sources:[{availability:'unavailable',repository_url:repo}]};
   const manifest=buildPageManifest(c);
@@ -31,6 +32,8 @@ test('retained details omit dead repository links but keep unrelated sources', (
     assert.ok(!html.includes('href="'+repo+'"'));
     assert.ok(!html.includes('href="'+readme+'"'));
     assert.ok(html.includes('href="'+repo+'-other"'));
+    assert.ok(!html.includes('href="'+mirror+'"'));
+    assert.ok(html.includes('href="'+mirror+'-other"'));
   }
 });
 
