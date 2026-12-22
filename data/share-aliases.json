@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "ink-echo-studio",
+      "share_slug": "ink-echo-studio",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "ana-4d",
+      "share_slug": "ana-4d",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "yarn-planet",
+      "share_slug": "yarn-planet",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "opendraft",
+      "share_slug": "opendraft",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "four-turns-to-the-coast",
       "share_slug": "four-turns-to-the-coast",
       "previous_slugs": [],

@@ -105,6 +105,16 @@
       "permanent": true
     },
     {
+      "source": "/ana-4d",
+      "destination": "/en/works/ana-4d/",
+      "permanent": true
+    },
+    {
+      "source": "/ana-4d/",
+      "destination": "/en/works/ana-4d/",
+      "permanent": true
+    },
+    {
       "source": "/aquarelle",
       "destination": "/en/works/aquarelle/",
       "permanent": true
@@ -1035,6 +1045,16 @@
       "permanent": true
     },
     {
+      "source": "/ink-echo-studio",
+      "destination": "/en/works/ink-echo-studio/",
+      "permanent": true
+    },
+    {
+      "source": "/ink-echo-studio/",
+      "destination": "/en/works/ink-echo-studio/",
+      "permanent": true
+    },
+    {
       "source": "/interactive-christmas-cards",
       "destination": "/en/works/interactive-christmas-cards/",
       "permanent": true
@@ -1522,6 +1542,16 @@
     {
       "source": "/ooze2orbit/",
       "destination": "/en/works/ooze2orbit/",
+      "permanent": true
+    },
+    {
+      "source": "/opendraft",
+      "destination": "/en/works/opendraft/",
+      "permanent": true
+    },
+    {
+      "source": "/opendraft/",
+      "destination": "/en/works/opendraft/",
       "permanent": true
     },
     {
@@ -2315,6 +2345,16 @@
       "permanent": true
     },
     {
+      "source": "/yarn-planet",
+      "destination": "/en/works/yarn-planet/",
+      "permanent": true
+    },
+    {
+      "source": "/yarn-planet/",
+      "destination": "/en/works/yarn-planet/",
+      "permanent": true
+    },
+    {
       "source": "/youyuan",
       "destination": "/en/works/youyuan/",
       "permanent": true
@@ -2402,6 +2442,16 @@
     {
       "source": "/zh/align-wuhan-scroll/",
       "destination": "/works/align-wuhan-scroll/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/ana-4d",
+      "destination": "/works/ana-4d/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/ana-4d/",
+      "destination": "/works/ana-4d/",
       "permanent": true
     },
     {
@@ -3335,6 +3385,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/ink-echo-studio",
+      "destination": "/works/ink-echo-studio/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/ink-echo-studio/",
+      "destination": "/works/ink-echo-studio/",
+      "permanent": true
+    },
+    {
       "source": "/zh/interactive-christmas-cards",
       "destination": "/works/interactive-christmas-cards/",
       "permanent": true
@@ -3822,6 +3882,16 @@
     {
       "source": "/zh/ooze2orbit/",
       "destination": "/works/ooze2orbit/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/opendraft",
+      "destination": "/works/opendraft/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/opendraft/",
+      "destination": "/works/opendraft/",
       "permanent": true
     },
     {
@@ -4612,6 +4682,16 @@
     {
       "source": "/zh/wrong-physics/",
       "destination": "/works/wrong-physics/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/yarn-planet",
+      "destination": "/works/yarn-planet/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/yarn-planet/",
+      "destination": "/works/yarn-planet/",
       "permanent": true
     },
     {
