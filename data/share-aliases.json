@@ -2,6 +2,18 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "tin-canon",
+      "share_slug": "tin-canon",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "soundings",
+      "share_slug": "soundings",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "twin-tales",
       "share_slug": "twin-tales",
       "previous_slugs": [],

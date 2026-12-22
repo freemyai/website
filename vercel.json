@@ -2035,6 +2035,16 @@
       "permanent": true
     },
     {
+      "source": "/soundings",
+      "destination": "/en/works/soundings/",
+      "permanent": true
+    },
+    {
+      "source": "/soundings/",
+      "destination": "/en/works/soundings/",
+      "permanent": true
+    },
+    {
       "source": "/spacex-vehicles",
       "destination": "/en/works/spacex-vehicles/",
       "permanent": true
@@ -2202,6 +2212,16 @@
     {
       "source": "/tide-atlas/",
       "destination": "/en/works/tide-atlas/",
+      "permanent": true
+    },
+    {
+      "source": "/tin-canon",
+      "destination": "/en/works/tin-canon/",
+      "permanent": true
+    },
+    {
+      "source": "/tin-canon/",
+      "destination": "/en/works/tin-canon/",
       "permanent": true
     },
     {
@@ -4395,6 +4415,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/soundings",
+      "destination": "/works/soundings/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/soundings/",
+      "destination": "/works/soundings/",
+      "permanent": true
+    },
+    {
       "source": "/zh/spacex-vehicles",
       "destination": "/works/spacex-vehicles/",
       "permanent": true
@@ -4562,6 +4592,16 @@
     {
       "source": "/zh/tide-atlas/",
       "destination": "/works/tide-atlas/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/tin-canon",
+      "destination": "/works/tin-canon/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/tin-canon/",
+      "destination": "/works/tin-canon/",
       "permanent": true
     },
     {
