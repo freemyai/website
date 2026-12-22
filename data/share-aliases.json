@@ -2,6 +2,18 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "twin-tales",
+      "share_slug": "twin-tales",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "feline-navidad",
+      "share_slug": "feline-navidad",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "ink-echo-studio",
       "share_slug": "ink-echo-studio",
       "previous_slugs": [],

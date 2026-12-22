@@ -675,6 +675,16 @@
       "permanent": true
     },
     {
+      "source": "/feline-navidad",
+      "destination": "/en/works/feline-navidad/",
+      "permanent": true
+    },
+    {
+      "source": "/feline-navidad/",
+      "destination": "/en/works/feline-navidad/",
+      "permanent": true
+    },
+    {
       "source": "/felt-world",
       "destination": "/en/works/felt-world/",
       "permanent": true
@@ -2215,6 +2225,16 @@
       "permanent": true
     },
     {
+      "source": "/twin-tales",
+      "destination": "/en/works/twin-tales/",
+      "permanent": true
+    },
+    {
+      "source": "/twin-tales/",
+      "destination": "/en/works/twin-tales/",
+      "permanent": true
+    },
+    {
       "source": "/type-sound",
       "destination": "/en/works/type-sound/",
       "permanent": true
@@ -3012,6 +3032,16 @@
     {
       "source": "/zh/fate-and-the-individual/",
       "destination": "/works/fate-and-the-individual/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/feline-navidad",
+      "destination": "/works/feline-navidad/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/feline-navidad/",
+      "destination": "/works/feline-navidad/",
       "permanent": true
     },
     {
@@ -4552,6 +4582,16 @@
     {
       "source": "/zh/triple-pendulum/",
       "destination": "/works/triple-pendulum/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/twin-tales",
+      "destination": "/works/twin-tales/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/twin-tales/",
+      "destination": "/works/twin-tales/",
       "permanent": true
     },
     {
