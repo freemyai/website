@@ -2,6 +2,18 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "sketchtone",
+      "share_slug": "sketchtone",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "puddlewick-isle",
+      "share_slug": "puddlewick-isle",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "tin-canon",
       "share_slug": "tin-canon",
       "previous_slugs": [],

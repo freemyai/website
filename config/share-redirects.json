@@ -1730,6 +1730,16 @@
     "permanent": true
   },
   {
+    "source": "/puddlewick-isle",
+    "destination": "/en/works/puddlewick-isle/",
+    "permanent": true
+  },
+  {
+    "source": "/puddlewick-isle/",
+    "destination": "/en/works/puddlewick-isle/",
+    "permanent": true
+  },
+  {
     "source": "/pulse",
     "destination": "/en/works/pulse/",
     "permanent": true
@@ -1927,6 +1937,16 @@
   {
     "source": "/shan-hai-scroll-3d/",
     "destination": "/en/works/shan-hai-scroll-3d/",
+    "permanent": true
+  },
+  {
+    "source": "/sketchtone",
+    "destination": "/en/works/sketchtone/",
+    "permanent": true
+  },
+  {
+    "source": "/sketchtone/",
+    "destination": "/en/works/sketchtone/",
     "permanent": true
   },
   {
@@ -4110,6 +4130,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/puddlewick-isle",
+    "destination": "/works/puddlewick-isle/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/puddlewick-isle/",
+    "destination": "/works/puddlewick-isle/",
+    "permanent": true
+  },
+  {
     "source": "/zh/pulse",
     "destination": "/works/pulse/",
     "permanent": true
@@ -4307,6 +4337,16 @@
   {
     "source": "/zh/shan-hai-scroll-3d/",
     "destination": "/works/shan-hai-scroll-3d/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/sketchtone",
+    "destination": "/works/sketchtone/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/sketchtone/",
+    "destination": "/works/sketchtone/",
     "permanent": true
   },
   {
