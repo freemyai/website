@@ -440,6 +440,16 @@
     "permanent": true
   },
   {
+    "source": "/compare-cruise-ships",
+    "destination": "/en/works/compare-cruise-ships/",
+    "permanent": true
+  },
+  {
+    "source": "/compare-cruise-ships/",
+    "destination": "/en/works/compare-cruise-ships/",
+    "permanent": true
+  },
+  {
     "source": "/contrib-suite",
     "destination": "/en/works/contrib-suite/",
     "permanent": true
@@ -660,6 +670,16 @@
     "permanent": true
   },
   {
+    "source": "/find-books-in-order",
+    "destination": "/en/works/find-books-in-order/",
+    "permanent": true
+  },
+  {
+    "source": "/find-books-in-order/",
+    "destination": "/en/works/find-books-in-order/",
+    "permanent": true
+  },
+  {
     "source": "/fish-tank-screen",
     "destination": "/en/works/fish-tank-screen/",
     "permanent": true
@@ -727,6 +747,16 @@
   {
     "source": "/free-will-gardens/",
     "destination": "/en/works/free-will-gardens/",
+    "permanent": true
+  },
+  {
+    "source": "/fuel-my-launch",
+    "destination": "/en/works/fuel-my-launch/",
+    "permanent": true
+  },
+  {
+    "source": "/fuel-my-launch/",
+    "destination": "/en/works/fuel-my-launch/",
     "permanent": true
   },
   {
@@ -817,6 +847,16 @@
   {
     "source": "/goldfish-tank/",
     "destination": "/en/works/goldfish-tank/",
+    "permanent": true
+  },
+  {
+    "source": "/guia-tv-hoy",
+    "destination": "/en/works/guia-tv-hoy/",
+    "permanent": true
+  },
+  {
+    "source": "/guia-tv-hoy/",
+    "destination": "/en/works/guia-tv-hoy/",
     "permanent": true
   },
   {
@@ -1210,6 +1250,16 @@
     "permanent": true
   },
   {
+    "source": "/launchribbon",
+    "destination": "/en/works/launchribbon/",
+    "permanent": true
+  },
+  {
+    "source": "/launchribbon/",
+    "destination": "/en/works/launchribbon/",
+    "permanent": true
+  },
+  {
     "source": "/learn-arduino",
     "destination": "/en/works/learn-arduino/",
     "permanent": true
@@ -1217,6 +1267,16 @@
   {
     "source": "/learn-arduino/",
     "destination": "/en/works/learn-arduino/",
+    "permanent": true
+  },
+  {
+    "source": "/learn-guitar-chords",
+    "destination": "/en/works/learn-guitar-chords/",
+    "permanent": true
+  },
+  {
+    "source": "/learn-guitar-chords/",
+    "destination": "/en/works/learn-guitar-chords/",
     "permanent": true
   },
   {
@@ -1357,6 +1417,16 @@
   {
     "source": "/modfont/",
     "destination": "/en/works/modfont/",
+    "permanent": true
+  },
+  {
+    "source": "/monitor-size-comparison",
+    "destination": "/en/works/monitor-size-comparison/",
+    "permanent": true
+  },
+  {
+    "source": "/monitor-size-comparison/",
+    "destination": "/en/works/monitor-size-comparison/",
     "permanent": true
   },
   {
@@ -1717,6 +1787,16 @@
   {
     "source": "/port-of-halvard/",
     "destination": "/en/works/port-of-halvard/",
+    "permanent": true
+  },
+  {
+    "source": "/power-plugs-outlets",
+    "destination": "/en/works/power-plugs-outlets/",
+    "permanent": true
+  },
+  {
+    "source": "/power-plugs-outlets/",
+    "destination": "/en/works/power-plugs-outlets/",
     "permanent": true
   },
   {
@@ -2140,6 +2220,16 @@
     "permanent": true
   },
   {
+    "source": "/tabletop-arena",
+    "destination": "/en/works/tabletop-arena/",
+    "permanent": true
+  },
+  {
+    "source": "/tabletop-arena/",
+    "destination": "/en/works/tabletop-arena/",
+    "permanent": true
+  },
+  {
     "source": "/tea-nook",
     "destination": "/en/works/tea-nook/",
     "permanent": true
@@ -2200,6 +2290,16 @@
     "permanent": true
   },
   {
+    "source": "/tiled-printing",
+    "destination": "/en/works/tiled-printing/",
+    "permanent": true
+  },
+  {
+    "source": "/tiled-printing/",
+    "destination": "/en/works/tiled-printing/",
+    "permanent": true
+  },
+  {
     "source": "/tin-canon",
     "destination": "/en/works/tin-canon/",
     "permanent": true
@@ -2227,6 +2327,16 @@
   {
     "source": "/triple-pendulum/",
     "destination": "/en/works/triple-pendulum/",
+    "permanent": true
+  },
+  {
+    "source": "/tune-tempo",
+    "destination": "/en/works/tune-tempo/",
+    "permanent": true
+  },
+  {
+    "source": "/tune-tempo/",
+    "destination": "/en/works/tune-tempo/",
     "permanent": true
   },
   {
@@ -2840,6 +2950,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/compare-cruise-ships",
+    "destination": "/works/compare-cruise-ships/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/compare-cruise-ships/",
+    "destination": "/works/compare-cruise-ships/",
+    "permanent": true
+  },
+  {
     "source": "/zh/contrib-suite",
     "destination": "/works/contrib-suite/",
     "permanent": true
@@ -3060,6 +3180,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/find-books-in-order",
+    "destination": "/works/find-books-in-order/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/find-books-in-order/",
+    "destination": "/works/find-books-in-order/",
+    "permanent": true
+  },
+  {
     "source": "/zh/fish-tank-screen",
     "destination": "/works/fish-tank-screen/",
     "permanent": true
@@ -3127,6 +3257,16 @@
   {
     "source": "/zh/free-will-gardens/",
     "destination": "/works/free-will-gardens/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/fuel-my-launch",
+    "destination": "/works/fuel-my-launch/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/fuel-my-launch/",
+    "destination": "/works/fuel-my-launch/",
     "permanent": true
   },
   {
@@ -3217,6 +3357,16 @@
   {
     "source": "/zh/goldfish-tank/",
     "destination": "/works/goldfish-tank/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/guia-tv-hoy",
+    "destination": "/works/guia-tv-hoy/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/guia-tv-hoy/",
+    "destination": "/works/guia-tv-hoy/",
     "permanent": true
   },
   {
@@ -3610,6 +3760,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/launchribbon",
+    "destination": "/works/launchribbon/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/launchribbon/",
+    "destination": "/works/launchribbon/",
+    "permanent": true
+  },
+  {
     "source": "/zh/learn-arduino",
     "destination": "/works/learn-arduino/",
     "permanent": true
@@ -3617,6 +3777,16 @@
   {
     "source": "/zh/learn-arduino/",
     "destination": "/works/learn-arduino/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/learn-guitar-chords",
+    "destination": "/works/learn-guitar-chords/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/learn-guitar-chords/",
+    "destination": "/works/learn-guitar-chords/",
     "permanent": true
   },
   {
@@ -3757,6 +3927,16 @@
   {
     "source": "/zh/modfont/",
     "destination": "/works/modfont/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/monitor-size-comparison",
+    "destination": "/works/monitor-size-comparison/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/monitor-size-comparison/",
+    "destination": "/works/monitor-size-comparison/",
     "permanent": true
   },
   {
@@ -4117,6 +4297,16 @@
   {
     "source": "/zh/port-of-halvard/",
     "destination": "/works/port-of-halvard/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/power-plugs-outlets",
+    "destination": "/works/power-plugs-outlets/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/power-plugs-outlets/",
+    "destination": "/works/power-plugs-outlets/",
     "permanent": true
   },
   {
@@ -4540,6 +4730,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/tabletop-arena",
+    "destination": "/works/tabletop-arena/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/tabletop-arena/",
+    "destination": "/works/tabletop-arena/",
+    "permanent": true
+  },
+  {
     "source": "/zh/tea-nook",
     "destination": "/works/tea-nook/",
     "permanent": true
@@ -4600,6 +4800,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/tiled-printing",
+    "destination": "/works/tiled-printing/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/tiled-printing/",
+    "destination": "/works/tiled-printing/",
+    "permanent": true
+  },
+  {
     "source": "/zh/tin-canon",
     "destination": "/works/tin-canon/",
     "permanent": true
@@ -4627,6 +4837,16 @@
   {
     "source": "/zh/triple-pendulum/",
     "destination": "/works/triple-pendulum/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/tune-tempo",
+    "destination": "/works/tune-tempo/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/tune-tempo/",
+    "destination": "/works/tune-tempo/",
     "permanent": true
   },
   {

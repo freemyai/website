@@ -2,6 +2,72 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "tune-tempo",
+      "share_slug": "tune-tempo",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "tabletop-arena",
+      "share_slug": "tabletop-arena",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "tiled-printing",
+      "share_slug": "tiled-printing",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "learn-guitar-chords",
+      "share_slug": "learn-guitar-chords",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "find-books-in-order",
+      "share_slug": "find-books-in-order",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "monitor-size-comparison",
+      "share_slug": "monitor-size-comparison",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "power-plugs-outlets",
+      "share_slug": "power-plugs-outlets",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "guia-tv-hoy",
+      "share_slug": "guia-tv-hoy",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "compare-cruise-ships",
+      "share_slug": "compare-cruise-ships",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "launchribbon",
+      "share_slug": "launchribbon",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "fuel-my-launch",
+      "share_slug": "fuel-my-launch",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "sketchtone",
       "share_slug": "sketchtone",
       "previous_slugs": [],
