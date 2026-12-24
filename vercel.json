@@ -2525,6 +2525,16 @@
       "permanent": true
     },
     {
+      "source": "/year-in-glass",
+      "destination": "/en/works/year-in-glass/",
+      "permanent": true
+    },
+    {
+      "source": "/year-in-glass/",
+      "destination": "/en/works/year-in-glass/",
+      "permanent": true
+    },
+    {
       "source": "/youyuan",
       "destination": "/en/works/youyuan/",
       "permanent": true
@@ -5032,6 +5042,16 @@
     {
       "source": "/zh/yarn-planet/",
       "destination": "/works/yarn-planet/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/year-in-glass",
+      "destination": "/works/year-in-glass/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/year-in-glass/",
+      "destination": "/works/year-in-glass/",
       "permanent": true
     },
     {
