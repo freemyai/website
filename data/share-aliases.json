@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "ds-factory",
+      "share_slug": "ds-factory",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "year-in-glass",
       "share_slug": "year-in-glass",
       "previous_slugs": [],

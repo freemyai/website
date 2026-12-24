@@ -540,6 +540,16 @@
     "permanent": true
   },
   {
+    "source": "/ds-factory",
+    "destination": "/en/works/ds-factory/",
+    "permanent": true
+  },
+  {
+    "source": "/ds-factory/",
+    "destination": "/en/works/ds-factory/",
+    "permanent": true
+  },
+  {
     "source": "/dune-engine",
     "destination": "/en/works/dune-engine/",
     "permanent": true
@@ -3057,6 +3067,16 @@
   {
     "source": "/zh/drum003/",
     "destination": "/works/drum003/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/ds-factory",
+    "destination": "/works/ds-factory/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/ds-factory/",
+    "destination": "/works/ds-factory/",
     "permanent": true
   },
   {
