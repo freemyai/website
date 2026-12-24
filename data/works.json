@@ -66,7 +66,7 @@
     "id":"robot-arm", "slug":"robot-arm", "title_original":"Free Robot Arm Simulator", "title_zh":"给机械臂一个目标",
     "summary_zh":"移动机械臂末端，观察关节如何配合抵达目标。", "primary_category":"robotics", "subcategory":"robotics-kinematics", "formats":["simulation","game"], "tags":["机械臂","逆运动学","拖动操作"], "art":"arm",
     "first_action_zh":"在原站尝试拖动机械臂的手部目标，让它靠近绿色标记。", "expected_result_zh":"观察肩部和肘部角度如何随目标位置变化。", "reason_zh":"通过拖动和小挑战，把逆运动学变成能直观尝试的问题。",
-    "demo_url":"https://www.aiagentslibrary.com/robots/free-robot-arm-simulator/", "creator":{"name":null,"profile_url":null}, "sources":[{"label":"作品原站与说明","url":"https://www.aiagentslibrary.com/robots/free-robot-arm-simulator/"}], "access":{"login":"unknown","pricing":"unknown","language_codes":["en"]}, "device_support":{"desktop":"unknown","mobile":"unknown"},
-    "verification":{"level":"page_fetched","last_checked_at":"2026-11-11","note":"已读取原站对拖动和挑战的说明；尚未完成浏览器交互核验。"}, "quality":{"limitations_zh":"示意模型用于学习运动关系，不是实际机器人的控制器。"}, "editorial":{"status":"published","reviewed_by":"Codex（页面资料检查）"}, "added_at":"2026-11-11"
+    "demo_url":"https://www.aiagentslibrary.com/robots/free-robot-arm-simulator/", "creator":{"name":null,"profile_url":null}, "sources":[{"label":"作品原站与说明","availability":"unavailable","url":"https://www.aiagentslibrary.com/robots/free-robot-arm-simulator/"}], "access":{"login":"unknown","pricing":"unknown","language_codes":["en"]}, "device_support":{"desktop":"unknown","mobile":"unknown"},
+    "verification":{"availability":"unavailable","level":"page_fetched","last_checked_at":"2026-12-25","note":"已读取原站对拖动和挑战的说明；尚未完成浏览器交互核验。"}, "quality":{"limitations_zh":"示意模型用于学习运动关系，不是实际机器人的控制器。"}, "editorial":{"status":"published","reviewed_by":"Codex（页面资料检查）"}, "added_at":"2026-11-11"
   }
 ]

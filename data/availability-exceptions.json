@@ -7,7 +7,7 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-11-16T09:44:56.394Z",
-      "last_checked_at": "2026-12-21T18:07:55.000Z",
+      "last_checked_at": "2026-12-24T22:09:27+00:00",
       "reason": "原站两次返回 200，保留既有菜单证据，未进一步核验玩法。",
       "evidence": [
         {
@@ -89,6 +89,11 @@
           "checked_at": "2026-12-21T18:07:55.000Z",
           "method": "Ordinary HTTP GET and follow-up",
           "observation": "两次普通 GET 均为 200，标题为 Knockbots。保留既有菜单证据，未操作对战功能。"
+        },
+        {
+          "checked_at": "2026-12-24T22:09:27+00:00",
+          "method": "HTTP GET and repeat GET",
+          "observation": "原站两次均返回 HTTP 200。仅确认页面响应，保留原复核状态。"
         }
       ],
       "action": "保留上架并继续复查",
@@ -101,7 +106,7 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-11-16T09:50:14.962Z",
-      "last_checked_at": "2026-12-21T18:08:38.895Z",
+      "last_checked_at": "2026-12-24T22:09:27+00:00",
       "reason": "12 月 22 日复查，两次 GET 和桌面浏览器均为 200，浏览器等候后读取正文超时。仍无法排除本机渲染限制，继续待核验。",
       "evidence": [
         {
@@ -193,6 +198,11 @@
           "checked_at": "2026-12-21T18:08:38.895Z",
           "method": "Ordinary HTTP GET and follow-up with desktop Chromium 156.0.8078.4",
           "observation": "两次 GET 和桌面浏览器均为 200，浏览器等候后读取正文超时。仍无法排除本机渲染限制，继续待核验。"
+        },
+        {
+          "checked_at": "2026-12-24T22:09:27+00:00",
+          "method": "HTTP GET and repeat GET",
+          "observation": "原站两次均返回 HTTP 200。仅确认页面响应，保留原复核状态。"
         }
       ],
       "action": "保留上架并继续复查",
@@ -205,7 +215,7 @@
       "previous_editorial_status": "published",
       "status": "recovered_pending_review",
       "first_detected_at": "2026-11-25T09:58:59+08:00",
-      "last_checked_at": "2026-12-21T18:07:59.000Z",
+      "last_checked_at": "2026-12-24T22:09:28+00:00",
       "reason": "12 月 22 日复查，两次 GET 均为 200，桌面浏览器可见访客学习工作台，未提交推理请求。维持下架待复审。",
       "evidence": [
         {
@@ -322,6 +332,11 @@
               "sha256": "bc184b3ae080dba21b95139710701f024342ea324bfdbdfc5f95586c65a54d22"
             }
           ]
+        },
+        {
+          "checked_at": "2026-12-24T22:09:28+00:00",
+          "method": "HTTP GET and repeat GET",
+          "observation": "原站两次均返回 HTTP 200。仅确认页面响应，保留原复核状态。"
         }
       ],
       "action": "记录原站恢复迹象、待复审。保持作品 verification.availability=unavailable，保留原始资料、中英文详情和原分享短链，不自动恢复推荐、列表或合集。",
@@ -334,7 +349,7 @@
       "previous_editorial_status": "published",
       "status": "recovered_pending_review",
       "first_detected_at": "2026-12-01T10:00:46+08:00",
-      "last_checked_at": "2026-12-21T18:08:03.000Z",
+      "last_checked_at": "2026-12-24T22:09:29+00:00",
       "reason": "12 月 22 日复查，两次 GET 均为 200，桌面浏览器显示金色河面的 Loading 页面，点击 Push off 超时。保留之前进入船景的证据，维持下架待复审。",
       "evidence": [
         {
@@ -417,6 +432,11 @@
               "sha256": "226712a1f9628bc5f8eabd7d8a4236e4e6fd841b9c208a35d8671240f4501cdc"
             }
           ]
+        },
+        {
+          "checked_at": "2026-12-24T22:09:29+00:00",
+          "method": "HTTP GET and repeat GET",
+          "observation": "原站两次均返回 HTTP 200。仅确认页面响应，保留原复核状态。"
         }
       ],
       "action": "暂时下架作品推荐、列表、合集，保留 published、中英文详情、原始资料及原分享短链和历史；后续复查恢复，不能自动恢复上架。",
@@ -429,7 +449,7 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-12-01T10:00:45+08:00",
-      "last_checked_at": "2026-12-21T18:08:01.000Z",
+      "last_checked_at": "2026-12-24T22:09:29+00:00",
       "reason": "两次 GET 均为 429 和 Vercel Security Checkpoint，保留待核验。",
       "evidence": [
         {
@@ -471,6 +491,11 @@
           "checked_at": "2026-12-21T18:08:01.000Z",
           "method": "Ordinary HTTP GET and follow-up",
           "observation": "两次普通 GET 均为 429，显示 Vercel Security Checkpoint。未操作验证页面或游戏，保留待核验。"
+        },
+        {
+          "checked_at": "2026-12-24T22:09:29+00:00",
+          "method": "HTTP GET and repeat GET",
+          "observation": "原站两次均返回 HTTP 429。遇到安全检查，保留待核验。"
         }
       ],
       "action": "记录待核验，保持原上架状态；后续只做普通可用性复查。"
@@ -481,7 +506,7 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-12-07T10:08:38+08:00",
-      "last_checked_at": "2026-12-21T18:08:05.000Z",
+      "last_checked_at": "2026-12-24T22:09:30+00:00",
       "reason": "两次 GET 和桌面访问均遇到 403 验证页，无法确认下线，保留待核验。",
       "evidence": [
         {
@@ -525,6 +550,11 @@
           "checked_at": "2026-12-21T18:08:05.000Z",
           "method": "Ordinary HTTP GET and follow-up with desktop Chromium 156.0.8078.4",
           "observation": "两次 GET 和桌面浏览器均收到 403，标题为 Just a moment...。未操作验证页面，保留待核验。"
+        },
+        {
+          "checked_at": "2026-12-24T22:09:30+00:00",
+          "method": "HTTP GET and repeat GET",
+          "observation": "原站两次均返回 HTTP 403。遇到浏览器验证，保留待核验。"
         }
       ],
       "action": "保留上架，待正常网络环境复核。"
@@ -535,7 +565,7 @@
       "previous_editorial_status": "published",
       "status": "unavailable",
       "first_detected_at": "2026-12-15T17:59:42+00:00",
-      "last_checked_at": "2026-12-21T18:07:55.000Z",
+      "last_checked_at": "2026-12-24T22:09:25+00:00",
       "reason": "HTTP 404。多次公开访问和桌面浏览器均确认原站作品页面不存在，未核实可替代的作者入口。",
       "evidence": [
         {
@@ -598,6 +628,11 @@
               "sha256": "142acadb0e7124230b1b795ad3d3f689065ea65430192431169da3829a772181"
             }
           ]
+        },
+        {
+          "checked_at": "2026-12-24T22:09:25+00:00",
+          "method": "HTTP GET and repeat GET",
+          "observation": "原站两次均返回 HTTP 404。原地址仍不存在，维持下架。"
         }
       ],
       "action": "暂停展示和推荐，保留原作品、双语详情和全部分享短链。后续如恢复则先标记 recovered_pending_review，待复审。"
@@ -608,7 +643,7 @@
       "previous_editorial_status": "published",
       "status": "unavailable",
       "first_detected_at": "2026-12-18T18:08:23+00:00",
-      "last_checked_at": "2026-12-21T18:09:05.848Z",
+      "last_checked_at": "2026-12-24T22:09:30+00:00",
       "reason": "HTTP 404。GitHub Pages 的体验入口持续不存在，作者的 itch.io 备用页也返回 404。",
       "evidence": [
         {
@@ -671,9 +706,53 @@
               "sha256": "4a0857695e14f500c497e11aa89c57a5b8e90bf78ef1386a2b783e00d79a26bb"
             }
           ]
+        },
+        {
+          "checked_at": "2026-12-24T22:09:30+00:00",
+          "method": "HTTP GET and repeat GET",
+          "observation": "原站两次均返回 HTTP 404。原地址仍不存在，维持下架。"
         }
       ],
       "action": "暂停展示与推荐，隐藏失效的原站、备用页及仓库链接。保留双语详情、短链和历史资料。恢复时先记录 recovered_pending_review，复审后再决定是否上架。"
+    },
+    {
+      "work_id": "robot-arm",
+      "original_url": "https://www.aiagentslibrary.com/robots/free-robot-arm-simulator/",
+      "previous_editorial_status": "published",
+      "status": "unavailable",
+      "first_detected_at": "2026-12-24T22:08:13+00:00",
+      "last_checked_at": "2026-12-25T06:15:00+08:00",
+      "reason": "原体验页和域名首页持续返回 HTTP 404，无迁移提示。",
+      "evidence": [
+        {
+          "checked_at": "2026-12-25T06:15:00+08:00",
+          "method": "Repeated GET, desktop Chromium 156 and independent Chrome 157",
+          "observation": "两次 GET 与本机桌面浏览器均显示 404 Not Found。独立网络复核原地址与域名首页同样为 404，无跳转，未发现替代入口。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261225/robot-arm-missing.png",
+              "bytes": 13691,
+              "sha256": "4df75029130a17f7bdf8712d80e7bfba3c62e2b62380487fa926105fc94d3529"
+            },
+            {
+              "path": "outbox/freemy-availability-20261225-robot-arm/01-desktop-original.png",
+              "bytes": 21298,
+              "sha256": "6398344a6628abb28b916361eeb9a81f5063cf65884c6ef15e9c351258d2b311"
+            },
+            {
+              "path": "outbox/freemy-availability-20261225-robot-arm/02-desktop-domain-home.png",
+              "bytes": 38795,
+              "sha256": "9cb902597ccc2326e685e2e1152a5a2a64ad65d32f6216055f6ec2a3d8cd20d2"
+            },
+            {
+              "path": "outbox/freemy-availability-20261225-robot-arm/03-desktop-original-addressbar.png",
+              "bytes": 48389,
+              "sha256": "80bb9584d2e7744c3325d56376a2f2611ff62a71750e55f5efcbc5b9f19313d5"
+            }
+          ]
+        }
+      ],
+      "action": "暂停展示与推荐，保留原始资料、双语详情和短链。恢复后先复审。"
     }
   ]
 }
