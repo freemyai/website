@@ -1,5 +1,64 @@
 [
   {
+    "id": "play-with-light",
+    "works": [
+      "yeondeung",
+      "lightbench",
+      "lantern-flight",
+      "stardust-shapes"
+    ],
+    "cover": "lightbench",
+    "related_collections": [
+      "motion-lab",
+      "ai-browser-puzzles"
+    ],
+    "compare": true,
+    "en": {
+      "title": "Four ways to play with light",
+      "summary": "Turn mirrors, split a beam, float a paper lantern and move a cloud of stars in four hands-on browser experiences.",
+      "intro": [
+        "Start with one glowing line. In Yeondeung the aim is to turn it toward a lantern. In Lightbench the same tracing trick helps you see where a prism splits the beam. Then try guiding a single light in Lantern and a whole cloud in Stardust."
+      ],
+      "selection_notes": [
+        "The first two are for following a path. The last two reward a light touch. You can try all four without granting microphone or camera access."
+      ],
+      "work_notes": {
+        "yeondeung": "Turn the mirror in First Light once and trace the beam back to its source.",
+        "lightbench": "Switch to Free bench. Find the edge of the prism where the rainbow first becomes visible.",
+        "lantern-flight": "Choose keys or touch and release just before the lantern reaches a star.",
+        "stardust-shapes": "Enter mouse mode and hold in the middle of the cloud. Watch the outer edge move."
+      }
+    },
+    "zh": {
+      "title": "光的四种玩法",
+      "summary": "用镜子点灯、让棱镜分色、控制纸灯起伏，再用鼠标拨动一团星尘。四件可以直接在浏览器里体验的光影作品。",
+      "intro": [
+        "先追踪一条亮线。在《燃灯》里，让光转弯去点亮灯笼。到了光路实验台，用同样的方法寻找光束从哪里开始分色。接着在《提灯追星》里控制一个光点，最后试着把一整团星尘握在手里。"
+      ],
+      "selection_notes": [
+        "前两件适合慢慢推敲路径，后两件更考验手感。选用按键和鼠标模式，四件都可以在不打开麦克风和摄像头的情况下体验。"
+      ],
+      "work_notes": {
+        "yeondeung": "第一关转一次镜子，试着从亮起的灯笼倒着追到光源。",
+        "lightbench": "进入 Free bench，看看棱镜的哪一条边最先出现彩虹。",
+        "lantern-flight": "选按键或触控模式，在纸灯快碰到星星时提前松手。",
+        "stardust-shapes": "用鼠标模式在星团中央按住，注意外围的星点怎么移动。"
+      }
+    },
+    "seo": {
+      "en": {
+        "title": "Four Interactive Light Experiments and Games | Freemy",
+        "description": "Turn mirrors, split a beam, float a paper lantern and move a cloud of stars in four hands-on browser experiences.",
+        "updated_at": "2026-12-26"
+      },
+      "zh": {
+        "title": "光的四种玩法 · 反射、色散与粒子交互｜Freemy",
+        "description": "用镜子点灯、让棱镜分色、控制纸灯起伏，再用鼠标拨动一团星尘。四件可以直接在浏览器里体验的光影作品。",
+        "updated_at": "2026-12-26"
+      }
+    }
+  },
+  {
     "id": "inside-machines",
     "works": [
       "nand-machine",

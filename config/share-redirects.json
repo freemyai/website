@@ -80,6 +80,26 @@
     "permanent": true
   },
   {
+    "source": "/ape-race",
+    "destination": "/en/works/ape-race/",
+    "permanent": true
+  },
+  {
+    "source": "/ape-race/",
+    "destination": "/en/works/ape-race/",
+    "permanent": true
+  },
+  {
+    "source": "/apple-park-model",
+    "destination": "/en/works/apple-park-model/",
+    "permanent": true
+  },
+  {
+    "source": "/apple-park-model/",
+    "destination": "/en/works/apple-park-model/",
+    "permanent": true
+  },
+  {
     "source": "/aquarelle",
     "destination": "/en/works/aquarelle/",
     "permanent": true
@@ -107,6 +127,16 @@
   {
     "source": "/atlantis/",
     "destination": "/en/works/atlantis/",
+    "permanent": true
+  },
+  {
+    "source": "/atmos-weather",
+    "destination": "/en/works/atmos-weather/",
+    "permanent": true
+  },
+  {
+    "source": "/atmos-weather/",
+    "destination": "/en/works/atmos-weather/",
     "permanent": true
   },
   {
@@ -220,6 +250,16 @@
     "permanent": true
   },
   {
+    "source": "/body-hop",
+    "destination": "/en/works/body-hop/",
+    "permanent": true
+  },
+  {
+    "source": "/body-hop/",
+    "destination": "/en/works/body-hop/",
+    "permanent": true
+  },
+  {
     "source": "/bosphore-1819",
     "destination": "/en/works/bosphore-1819/",
     "permanent": true
@@ -247,6 +287,16 @@
   {
     "source": "/breathing-and-respiration/",
     "destination": "/en/works/breathing-and-respiration/",
+    "permanent": true
+  },
+  {
+    "source": "/brick-arcade",
+    "destination": "/en/works/brick-arcade/",
+    "permanent": true
+  },
+  {
+    "source": "/brick-arcade/",
+    "destination": "/en/works/brick-arcade/",
     "permanent": true
   },
   {
@@ -480,6 +530,16 @@
     "permanent": true
   },
   {
+    "source": "/copernican-puzzle",
+    "destination": "/en/works/copernican-puzzle/",
+    "permanent": true
+  },
+  {
+    "source": "/copernican-puzzle/",
+    "destination": "/en/works/copernican-puzzle/",
+    "permanent": true
+  },
+  {
     "source": "/coralback-ray",
     "destination": "/en/works/coralback-ray/",
     "permanent": true
@@ -500,6 +560,16 @@
     "permanent": true
   },
   {
+    "source": "/deep-catch",
+    "destination": "/en/works/deep-catch/",
+    "permanent": true
+  },
+  {
+    "source": "/deep-catch/",
+    "destination": "/en/works/deep-catch/",
+    "permanent": true
+  },
+  {
     "source": "/deep-time-planet",
     "destination": "/en/works/deep-time-planet/",
     "permanent": true
@@ -517,6 +587,16 @@
   {
     "source": "/devre-simulatoru/",
     "destination": "/en/works/devre-simulatoru/",
+    "permanent": true
+  },
+  {
+    "source": "/doughnut3d",
+    "destination": "/en/works/doughnut3d/",
+    "permanent": true
+  },
+  {
+    "source": "/doughnut3d/",
+    "destination": "/en/works/doughnut3d/",
     "permanent": true
   },
   {
@@ -610,6 +690,16 @@
     "permanent": true
   },
   {
+    "source": "/eiffel-1887",
+    "destination": "/en/works/eiffel-1887/",
+    "permanent": true
+  },
+  {
+    "source": "/eiffel-1887/",
+    "destination": "/en/works/eiffel-1887/",
+    "permanent": true
+  },
+  {
     "source": "/electric-motor",
     "destination": "/en/works/electric-motor/",
     "permanent": true
@@ -647,6 +737,26 @@
   {
     "source": "/emberwake/",
     "destination": "/en/works/emberwake/",
+    "permanent": true
+  },
+  {
+    "source": "/enamel-design",
+    "destination": "/en/works/enamel-design/",
+    "permanent": true
+  },
+  {
+    "source": "/enamel-design/",
+    "destination": "/en/works/enamel-design/",
+    "permanent": true
+  },
+  {
+    "source": "/energy-at-home",
+    "destination": "/en/works/energy-at-home/",
+    "permanent": true
+  },
+  {
+    "source": "/energy-at-home/",
+    "destination": "/en/works/energy-at-home/",
     "permanent": true
   },
   {
@@ -710,6 +820,16 @@
     "permanent": true
   },
   {
+    "source": "/fasttrack-simulator",
+    "destination": "/en/works/fasttrack-simulator/",
+    "permanent": true
+  },
+  {
+    "source": "/fasttrack-simulator/",
+    "destination": "/en/works/fasttrack-simulator/",
+    "permanent": true
+  },
+  {
     "source": "/fate-and-the-individual",
     "destination": "/en/works/fate-and-the-individual/",
     "permanent": true
@@ -737,6 +857,16 @@
   {
     "source": "/felt-world/",
     "destination": "/en/works/felt-world/",
+    "permanent": true
+  },
+  {
+    "source": "/fifteen-tiles",
+    "destination": "/en/works/fifteen-tiles/",
+    "permanent": true
+  },
+  {
+    "source": "/fifteen-tiles/",
+    "destination": "/en/works/fifteen-tiles/",
     "permanent": true
   },
   {
@@ -780,6 +910,16 @@
     "permanent": true
   },
   {
+    "source": "/fossil-horihori",
+    "destination": "/en/works/fossil-horihori/",
+    "permanent": true
+  },
+  {
+    "source": "/fossil-horihori/",
+    "destination": "/en/works/fossil-horihori/",
+    "permanent": true
+  },
+  {
     "source": "/four-elements",
     "destination": "/en/works/four-elements/",
     "permanent": true
@@ -797,6 +937,16 @@
   {
     "source": "/four-turns-to-the-coast/",
     "destination": "/en/works/four-turns-to-the-coast/",
+    "permanent": true
+  },
+  {
+    "source": "/fraction-playground",
+    "destination": "/en/works/fraction-playground/",
+    "permanent": true
+  },
+  {
+    "source": "/fraction-playground/",
+    "destination": "/en/works/fraction-playground/",
     "permanent": true
   },
   {
@@ -880,6 +1030,16 @@
     "permanent": true
   },
   {
+    "source": "/geoizer",
+    "destination": "/en/works/geoizer/",
+    "permanent": true
+  },
+  {
+    "source": "/geoizer/",
+    "destination": "/en/works/geoizer/",
+    "permanent": true
+  },
+  {
     "source": "/getting-there",
     "destination": "/en/works/getting-there/",
     "permanent": true
@@ -910,6 +1070,16 @@
     "permanent": true
   },
   {
+    "source": "/go1d-trainer",
+    "destination": "/en/works/go1d-trainer/",
+    "permanent": true
+  },
+  {
+    "source": "/go1d-trainer/",
+    "destination": "/en/works/go1d-trainer/",
+    "permanent": true
+  },
+  {
     "source": "/goldfish-tank",
     "destination": "/en/works/goldfish-tank/",
     "permanent": true
@@ -927,6 +1097,16 @@
   {
     "source": "/guia-tv-hoy/",
     "destination": "/en/works/guia-tv-hoy/",
+    "permanent": true
+  },
+  {
+    "source": "/hakobi-algorithm",
+    "destination": "/en/works/hakobi-algorithm/",
+    "permanent": true
+  },
+  {
+    "source": "/hakobi-algorithm/",
+    "destination": "/en/works/hakobi-algorithm/",
     "permanent": true
   },
   {
@@ -1120,6 +1300,16 @@
     "permanent": true
   },
   {
+    "source": "/ice-mori-mori",
+    "destination": "/en/works/ice-mori-mori/",
+    "permanent": true
+  },
+  {
+    "source": "/ice-mori-mori/",
+    "destination": "/en/works/ice-mori-mori/",
+    "permanent": true
+  },
+  {
     "source": "/iconmcp",
     "destination": "/en/works/iconmcp/",
     "permanent": true
@@ -1170,6 +1360,26 @@
     "permanent": true
   },
   {
+    "source": "/ink-tank",
+    "destination": "/en/works/ink-tank/",
+    "permanent": true
+  },
+  {
+    "source": "/ink-tank/",
+    "destination": "/en/works/ink-tank/",
+    "permanent": true
+  },
+  {
+    "source": "/insert-rhyme",
+    "destination": "/en/works/insert-rhyme/",
+    "permanent": true
+  },
+  {
+    "source": "/insert-rhyme/",
+    "destination": "/en/works/insert-rhyme/",
+    "permanent": true
+  },
+  {
     "source": "/interactive-christmas-cards",
     "destination": "/en/works/interactive-christmas-cards/",
     "permanent": true
@@ -1177,6 +1387,16 @@
   {
     "source": "/interactive-christmas-cards/",
     "destination": "/en/works/interactive-christmas-cards/",
+    "permanent": true
+  },
+  {
+    "source": "/iss-edu",
+    "destination": "/en/works/iss-edu/",
+    "permanent": true
+  },
+  {
+    "source": "/iss-edu/",
+    "destination": "/en/works/iss-edu/",
     "permanent": true
   },
   {
@@ -1270,6 +1490,16 @@
     "permanent": true
   },
   {
+    "source": "/kin-of-the-day",
+    "destination": "/en/works/kin-of-the-day/",
+    "permanent": true
+  },
+  {
+    "source": "/kin-of-the-day/",
+    "destination": "/en/works/kin-of-the-day/",
+    "permanent": true
+  },
+  {
     "source": "/klangfiguren",
     "destination": "/en/works/klangfiguren/",
     "permanent": true
@@ -1327,6 +1557,16 @@
   {
     "source": "/lampward/",
     "destination": "/en/works/lampward/",
+    "permanent": true
+  },
+  {
+    "source": "/lantern-flight",
+    "destination": "/en/works/lantern-flight/",
+    "permanent": true
+  },
+  {
+    "source": "/lantern-flight/",
+    "destination": "/en/works/lantern-flight/",
     "permanent": true
   },
   {
@@ -1427,6 +1667,16 @@
   {
     "source": "/light-and-optics/",
     "destination": "/en/works/light-and-optics/",
+    "permanent": true
+  },
+  {
+    "source": "/lightbench",
+    "destination": "/en/works/lightbench/",
+    "permanent": true
+  },
+  {
+    "source": "/lightbench/",
+    "destination": "/en/works/lightbench/",
     "permanent": true
   },
   {
@@ -1550,6 +1800,16 @@
     "permanent": true
   },
   {
+    "source": "/metz-crossroads",
+    "destination": "/en/works/metz-crossroads/",
+    "permanent": true
+  },
+  {
+    "source": "/metz-crossroads/",
+    "destination": "/en/works/metz-crossroads/",
+    "permanent": true
+  },
+  {
     "source": "/mochi-breakout",
     "destination": "/en/works/mochi-breakout/",
     "permanent": true
@@ -1627,6 +1887,16 @@
   {
     "source": "/multimeter/",
     "destination": "/en/works/multimeter/",
+    "permanent": true
+  },
+  {
+    "source": "/murmuration",
+    "destination": "/en/works/murmuration/",
+    "permanent": true
+  },
+  {
+    "source": "/murmuration/",
+    "destination": "/en/works/murmuration/",
     "permanent": true
   },
   {
@@ -1750,6 +2020,16 @@
     "permanent": true
   },
   {
+    "source": "/one-left",
+    "destination": "/en/works/one-left/",
+    "permanent": true
+  },
+  {
+    "source": "/one-left/",
+    "destination": "/en/works/one-left/",
+    "permanent": true
+  },
+  {
     "source": "/ooze2orbit",
     "destination": "/en/works/ooze2orbit/",
     "permanent": true
@@ -1870,6 +2150,16 @@
     "permanent": true
   },
   {
+    "source": "/phone-stage",
+    "destination": "/en/works/phone-stage/",
+    "permanent": true
+  },
+  {
+    "source": "/phone-stage/",
+    "destination": "/en/works/phone-stage/",
+    "permanent": true
+  },
+  {
     "source": "/physical-modeling-piano-f1",
     "destination": "/en/works/physical-modeling-piano-f1/",
     "permanent": true
@@ -1980,6 +2270,16 @@
     "permanent": true
   },
   {
+    "source": "/public-detective",
+    "destination": "/en/works/public-detective/",
+    "permanent": true
+  },
+  {
+    "source": "/public-detective/",
+    "destination": "/en/works/public-detective/",
+    "permanent": true
+  },
+  {
     "source": "/puddlewick-isle",
     "destination": "/en/works/puddlewick-isle/",
     "permanent": true
@@ -1997,6 +2297,16 @@
   {
     "source": "/pulse/",
     "destination": "/en/works/pulse/",
+    "permanent": true
+  },
+  {
+    "source": "/punt-stitches",
+    "destination": "/en/works/punt-stitches/",
+    "permanent": true
+  },
+  {
+    "source": "/punt-stitches/",
+    "destination": "/en/works/punt-stitches/",
     "permanent": true
   },
   {
@@ -2330,6 +2640,16 @@
     "permanent": true
   },
   {
+    "source": "/stardust-shapes",
+    "destination": "/en/works/stardust-shapes/",
+    "permanent": true
+  },
+  {
+    "source": "/stardust-shapes/",
+    "destination": "/en/works/stardust-shapes/",
+    "permanent": true
+  },
+  {
     "source": "/starry-nightrider",
     "destination": "/en/works/starry-nightrider/",
     "permanent": true
@@ -2410,6 +2730,16 @@
     "permanent": true
   },
   {
+    "source": "/summer-festival",
+    "destination": "/en/works/summer-festival/",
+    "permanent": true
+  },
+  {
+    "source": "/summer-festival/",
+    "destination": "/en/works/summer-festival/",
+    "permanent": true
+  },
+  {
     "source": "/svt-3d",
     "destination": "/en/works/svt-3d/",
     "permanent": true
@@ -2430,6 +2760,16 @@
     "permanent": true
   },
   {
+    "source": "/tangshi-gpt",
+    "destination": "/en/works/tangshi-gpt/",
+    "permanent": true
+  },
+  {
+    "source": "/tangshi-gpt/",
+    "destination": "/en/works/tangshi-gpt/",
+    "permanent": true
+  },
+  {
     "source": "/tea-nook",
     "destination": "/en/works/tea-nook/",
     "permanent": true
@@ -2437,6 +2777,16 @@
   {
     "source": "/tea-nook/",
     "destination": "/en/works/tea-nook/",
+    "permanent": true
+  },
+  {
+    "source": "/ten-masterpieces",
+    "destination": "/en/works/ten-masterpieces/",
+    "permanent": true
+  },
+  {
+    "source": "/ten-masterpieces/",
+    "destination": "/en/works/ten-masterpieces/",
     "permanent": true
   },
   {
@@ -2490,6 +2840,16 @@
     "permanent": true
   },
   {
+    "source": "/tide-pool-channels",
+    "destination": "/en/works/tide-pool-channels/",
+    "permanent": true
+  },
+  {
+    "source": "/tide-pool-channels/",
+    "destination": "/en/works/tide-pool-channels/",
+    "permanent": true
+  },
+  {
     "source": "/tiled-printing",
     "destination": "/en/works/tiled-printing/",
     "permanent": true
@@ -2507,6 +2867,16 @@
   {
     "source": "/tin-canon/",
     "destination": "/en/works/tin-canon/",
+    "permanent": true
+  },
+  {
+    "source": "/tower-training-isles",
+    "destination": "/en/works/tower-training-isles/",
+    "permanent": true
+  },
+  {
+    "source": "/tower-training-isles/",
+    "destination": "/en/works/tower-training-isles/",
     "permanent": true
   },
   {
@@ -2567,6 +2937,16 @@
   {
     "source": "/v8-engine/",
     "destination": "/en/works/v8-engine/",
+    "permanent": true
+  },
+  {
+    "source": "/vroom-racing",
+    "destination": "/en/works/vroom-racing/",
+    "permanent": true
+  },
+  {
+    "source": "/vroom-racing/",
+    "destination": "/en/works/vroom-racing/",
     "permanent": true
   },
   {
@@ -2710,6 +3090,26 @@
     "permanent": true
   },
   {
+    "source": "/yeondeung",
+    "destination": "/en/works/yeondeung/",
+    "permanent": true
+  },
+  {
+    "source": "/yeondeung/",
+    "destination": "/en/works/yeondeung/",
+    "permanent": true
+  },
+  {
+    "source": "/yomatsuri-pinball",
+    "destination": "/en/works/yomatsuri-pinball/",
+    "permanent": true
+  },
+  {
+    "source": "/yomatsuri-pinball/",
+    "destination": "/en/works/yomatsuri-pinball/",
+    "permanent": true
+  },
+  {
     "source": "/youyuan",
     "destination": "/en/works/youyuan/",
     "permanent": true
@@ -2810,6 +3210,26 @@
     "permanent": true
   },
   {
+    "source": "/zh/ape-race",
+    "destination": "/works/ape-race/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/ape-race/",
+    "destination": "/works/ape-race/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/apple-park-model",
+    "destination": "/works/apple-park-model/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/apple-park-model/",
+    "destination": "/works/apple-park-model/",
+    "permanent": true
+  },
+  {
     "source": "/zh/aquarelle",
     "destination": "/works/aquarelle/",
     "permanent": true
@@ -2837,6 +3257,16 @@
   {
     "source": "/zh/atlantis/",
     "destination": "/works/atlantis/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/atmos-weather",
+    "destination": "/works/atmos-weather/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/atmos-weather/",
+    "destination": "/works/atmos-weather/",
     "permanent": true
   },
   {
@@ -2950,6 +3380,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/body-hop",
+    "destination": "/works/body-hop/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/body-hop/",
+    "destination": "/works/body-hop/",
+    "permanent": true
+  },
+  {
     "source": "/zh/bosphore-1819",
     "destination": "/works/bosphore-1819/",
     "permanent": true
@@ -2977,6 +3417,16 @@
   {
     "source": "/zh/breathing-and-respiration/",
     "destination": "/works/breathing-and-respiration/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/brick-arcade",
+    "destination": "/works/brick-arcade/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/brick-arcade/",
+    "destination": "/works/brick-arcade/",
     "permanent": true
   },
   {
@@ -3210,6 +3660,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/copernican-puzzle",
+    "destination": "/works/copernican-puzzle/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/copernican-puzzle/",
+    "destination": "/works/copernican-puzzle/",
+    "permanent": true
+  },
+  {
     "source": "/zh/coralback-ray",
     "destination": "/works/coralback-ray/",
     "permanent": true
@@ -3230,6 +3690,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/deep-catch",
+    "destination": "/works/deep-catch/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/deep-catch/",
+    "destination": "/works/deep-catch/",
+    "permanent": true
+  },
+  {
     "source": "/zh/deep-time-planet",
     "destination": "/works/deep-time-planet/",
     "permanent": true
@@ -3247,6 +3717,16 @@
   {
     "source": "/zh/devre-simulatoru/",
     "destination": "/works/devre-simulatoru/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/doughnut3d",
+    "destination": "/works/doughnut3d/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/doughnut3d/",
+    "destination": "/works/doughnut3d/",
     "permanent": true
   },
   {
@@ -3340,6 +3820,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/eiffel-1887",
+    "destination": "/works/eiffel-1887/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/eiffel-1887/",
+    "destination": "/works/eiffel-1887/",
+    "permanent": true
+  },
+  {
     "source": "/zh/electric-motor",
     "destination": "/works/electric-motor/",
     "permanent": true
@@ -3377,6 +3867,26 @@
   {
     "source": "/zh/emberwake/",
     "destination": "/works/emberwake/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/enamel-design",
+    "destination": "/works/enamel-design/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/enamel-design/",
+    "destination": "/works/enamel-design/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/energy-at-home",
+    "destination": "/works/energy-at-home/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/energy-at-home/",
+    "destination": "/works/energy-at-home/",
     "permanent": true
   },
   {
@@ -3440,6 +3950,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/fasttrack-simulator",
+    "destination": "/works/fasttrack-simulator/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/fasttrack-simulator/",
+    "destination": "/works/fasttrack-simulator/",
+    "permanent": true
+  },
+  {
     "source": "/zh/fate-and-the-individual",
     "destination": "/works/fate-and-the-individual/",
     "permanent": true
@@ -3467,6 +3987,16 @@
   {
     "source": "/zh/felt-world/",
     "destination": "/works/felt-world/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/fifteen-tiles",
+    "destination": "/works/fifteen-tiles/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/fifteen-tiles/",
+    "destination": "/works/fifteen-tiles/",
     "permanent": true
   },
   {
@@ -3510,6 +4040,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/fossil-horihori",
+    "destination": "/works/fossil-horihori/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/fossil-horihori/",
+    "destination": "/works/fossil-horihori/",
+    "permanent": true
+  },
+  {
     "source": "/zh/four-elements",
     "destination": "/works/four-elements/",
     "permanent": true
@@ -3527,6 +4067,16 @@
   {
     "source": "/zh/four-turns-to-the-coast/",
     "destination": "/works/four-turns-to-the-coast/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/fraction-playground",
+    "destination": "/works/fraction-playground/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/fraction-playground/",
+    "destination": "/works/fraction-playground/",
     "permanent": true
   },
   {
@@ -3610,6 +4160,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/geoizer",
+    "destination": "/works/geoizer/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/geoizer/",
+    "destination": "/works/geoizer/",
+    "permanent": true
+  },
+  {
     "source": "/zh/getting-there",
     "destination": "/works/getting-there/",
     "permanent": true
@@ -3640,6 +4200,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/go1d-trainer",
+    "destination": "/works/go1d-trainer/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/go1d-trainer/",
+    "destination": "/works/go1d-trainer/",
+    "permanent": true
+  },
+  {
     "source": "/zh/goldfish-tank",
     "destination": "/works/goldfish-tank/",
     "permanent": true
@@ -3657,6 +4227,16 @@
   {
     "source": "/zh/guia-tv-hoy/",
     "destination": "/works/guia-tv-hoy/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/hakobi-algorithm",
+    "destination": "/works/hakobi-algorithm/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/hakobi-algorithm/",
+    "destination": "/works/hakobi-algorithm/",
     "permanent": true
   },
   {
@@ -3850,6 +4430,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/ice-mori-mori",
+    "destination": "/works/ice-mori-mori/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/ice-mori-mori/",
+    "destination": "/works/ice-mori-mori/",
+    "permanent": true
+  },
+  {
     "source": "/zh/iconmcp",
     "destination": "/works/iconmcp/",
     "permanent": true
@@ -3900,6 +4490,26 @@
     "permanent": true
   },
   {
+    "source": "/zh/ink-tank",
+    "destination": "/works/ink-tank/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/ink-tank/",
+    "destination": "/works/ink-tank/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/insert-rhyme",
+    "destination": "/works/insert-rhyme/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/insert-rhyme/",
+    "destination": "/works/insert-rhyme/",
+    "permanent": true
+  },
+  {
     "source": "/zh/interactive-christmas-cards",
     "destination": "/works/interactive-christmas-cards/",
     "permanent": true
@@ -3907,6 +4517,16 @@
   {
     "source": "/zh/interactive-christmas-cards/",
     "destination": "/works/interactive-christmas-cards/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/iss-edu",
+    "destination": "/works/iss-edu/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/iss-edu/",
+    "destination": "/works/iss-edu/",
     "permanent": true
   },
   {
@@ -4000,6 +4620,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/kin-of-the-day",
+    "destination": "/works/kin-of-the-day/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/kin-of-the-day/",
+    "destination": "/works/kin-of-the-day/",
+    "permanent": true
+  },
+  {
     "source": "/zh/klangfiguren",
     "destination": "/works/klangfiguren/",
     "permanent": true
@@ -4057,6 +4687,16 @@
   {
     "source": "/zh/lampward/",
     "destination": "/works/lampward/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/lantern-flight",
+    "destination": "/works/lantern-flight/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/lantern-flight/",
+    "destination": "/works/lantern-flight/",
     "permanent": true
   },
   {
@@ -4157,6 +4797,16 @@
   {
     "source": "/zh/light-and-optics/",
     "destination": "/works/light-and-optics/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/lightbench",
+    "destination": "/works/lightbench/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/lightbench/",
+    "destination": "/works/lightbench/",
     "permanent": true
   },
   {
@@ -4280,6 +4930,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/metz-crossroads",
+    "destination": "/works/metz-crossroads/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/metz-crossroads/",
+    "destination": "/works/metz-crossroads/",
+    "permanent": true
+  },
+  {
     "source": "/zh/mochi-breakout",
     "destination": "/works/mochi-breakout/",
     "permanent": true
@@ -4357,6 +5017,16 @@
   {
     "source": "/zh/multimeter/",
     "destination": "/works/multimeter/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/murmuration",
+    "destination": "/works/murmuration/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/murmuration/",
+    "destination": "/works/murmuration/",
     "permanent": true
   },
   {
@@ -4480,6 +5150,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/one-left",
+    "destination": "/works/one-left/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/one-left/",
+    "destination": "/works/one-left/",
+    "permanent": true
+  },
+  {
     "source": "/zh/ooze2orbit",
     "destination": "/works/ooze2orbit/",
     "permanent": true
@@ -4600,6 +5280,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/phone-stage",
+    "destination": "/works/phone-stage/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/phone-stage/",
+    "destination": "/works/phone-stage/",
+    "permanent": true
+  },
+  {
     "source": "/zh/physical-modeling-piano-f1",
     "destination": "/works/physical-modeling-piano-f1/",
     "permanent": true
@@ -4710,6 +5400,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/public-detective",
+    "destination": "/works/public-detective/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/public-detective/",
+    "destination": "/works/public-detective/",
+    "permanent": true
+  },
+  {
     "source": "/zh/puddlewick-isle",
     "destination": "/works/puddlewick-isle/",
     "permanent": true
@@ -4727,6 +5427,16 @@
   {
     "source": "/zh/pulse/",
     "destination": "/works/pulse/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/punt-stitches",
+    "destination": "/works/punt-stitches/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/punt-stitches/",
+    "destination": "/works/punt-stitches/",
     "permanent": true
   },
   {
@@ -5060,6 +5770,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/stardust-shapes",
+    "destination": "/works/stardust-shapes/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/stardust-shapes/",
+    "destination": "/works/stardust-shapes/",
+    "permanent": true
+  },
+  {
     "source": "/zh/starry-nightrider",
     "destination": "/works/starry-nightrider/",
     "permanent": true
@@ -5140,6 +5860,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/summer-festival",
+    "destination": "/works/summer-festival/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/summer-festival/",
+    "destination": "/works/summer-festival/",
+    "permanent": true
+  },
+  {
     "source": "/zh/svt-3d",
     "destination": "/works/svt-3d/",
     "permanent": true
@@ -5160,6 +5890,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/tangshi-gpt",
+    "destination": "/works/tangshi-gpt/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/tangshi-gpt/",
+    "destination": "/works/tangshi-gpt/",
+    "permanent": true
+  },
+  {
     "source": "/zh/tea-nook",
     "destination": "/works/tea-nook/",
     "permanent": true
@@ -5167,6 +5907,16 @@
   {
     "source": "/zh/tea-nook/",
     "destination": "/works/tea-nook/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/ten-masterpieces",
+    "destination": "/works/ten-masterpieces/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/ten-masterpieces/",
+    "destination": "/works/ten-masterpieces/",
     "permanent": true
   },
   {
@@ -5220,6 +5970,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/tide-pool-channels",
+    "destination": "/works/tide-pool-channels/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/tide-pool-channels/",
+    "destination": "/works/tide-pool-channels/",
+    "permanent": true
+  },
+  {
     "source": "/zh/tiled-printing",
     "destination": "/works/tiled-printing/",
     "permanent": true
@@ -5237,6 +5997,16 @@
   {
     "source": "/zh/tin-canon/",
     "destination": "/works/tin-canon/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/tower-training-isles",
+    "destination": "/works/tower-training-isles/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/tower-training-isles/",
+    "destination": "/works/tower-training-isles/",
     "permanent": true
   },
   {
@@ -5297,6 +6067,16 @@
   {
     "source": "/zh/v8-engine/",
     "destination": "/works/v8-engine/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/vroom-racing",
+    "destination": "/works/vroom-racing/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/vroom-racing/",
+    "destination": "/works/vroom-racing/",
     "permanent": true
   },
   {
@@ -5437,6 +6217,26 @@
   {
     "source": "/zh/year-in-glass/",
     "destination": "/works/year-in-glass/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/yeondeung",
+    "destination": "/works/yeondeung/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/yeondeung/",
+    "destination": "/works/yeondeung/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/yomatsuri-pinball",
+    "destination": "/works/yomatsuri-pinball/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/yomatsuri-pinball/",
+    "destination": "/works/yomatsuri-pinball/",
     "permanent": true
   },
   {
