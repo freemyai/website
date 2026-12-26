@@ -1,5 +1,64 @@
 [
   {
+    "id": "inside-machines",
+    "works": [
+      "nand-machine",
+      "exploded-machines",
+      "how-it-works-models",
+      "starship-taken-apart"
+    ],
+    "cover": "exploded-machines",
+    "related_collections": [
+      "machines-in-motion",
+      "make-and-learn"
+    ],
+    "compare": true,
+    "en": {
+      "title": "Take a machine apart",
+      "summary": "Explore four interactive cutaways in your browser. Compare a NAND chip, a radial engine, an escalator and a rocket engine.",
+      "intro": [
+        "Start with the escalator to follow a single moving part. For a closer look at how many parts cooperate, open the chip tour or the radial engine."
+      ],
+      "selection_notes": [
+        "The rocket drawing is bilingual. The other three guides are in English. A larger screen helps with instrument labels and small parts."
+      ],
+      "work_notes": {
+        "nand-machine": "Zoom from the full chip to a register. Find the adder beside it.",
+        "exploded-machines": "Choose Radial and match a cylinder to the firing diagram.",
+        "how-it-works-models": "Follow a step around the end of the escalator and back underneath.",
+        "starship-taken-apart": "Switch from the stack to One Raptor 3 to see a single nozzle."
+      }
+    },
+    "zh": {
+      "title": "拆开机器看里面",
+      "summary": "在浏览器里拆解芯片、星形发动机、扶梯和火箭。四个交互模型，分别从逻辑门、气缸、梯级和喷管入手。",
+      "intro": [
+        "想追踪一个零件，先看扶梯。想弄清许多零件怎样配合，打开芯片导览或星形发动机。"
+      ],
+      "selection_notes": [
+        "火箭图支持中英文，其他三件以英文为主。仪表和细小的零件标注适合用大屏幕看。"
+      ],
+      "work_notes": {
+        "nand-machine": "从芯片全貌放大到寄存器，找找旁边的加法器。",
+        "exploded-machines": "打开 Radial，对照点火图找一只气缸。",
+        "how-it-works-models": "跟着一级台阶绕过扶梯顶端，沿底部返回。",
+        "starship-taken-apart": "从整箭切换到 One Raptor 3，观察单个喷管。"
+      }
+    },
+    "seo": {
+      "en": {
+        "title": "Interactive Machine Cutaways, from Chips to Rockets | Freemy",
+        "description": "Explore four interactive cutaways in your browser. Compare a NAND chip, a radial engine, an escalator and a rocket engine.",
+        "updated_at": "2026-12-26"
+      },
+      "zh": {
+        "title": "交互机械拆解图 · 从芯片到火箭发动机｜Freemy",
+        "description": "在浏览器里拆解芯片、星形发动机、扶梯和火箭。四个交互模型，分别从逻辑门、气缸、梯级和喷管入手。",
+        "updated_at": "2026-12-26"
+      }
+    }
+  },
+  {
     "id": "interactive-paper",
     "works": [
       "the-folded-atlas",

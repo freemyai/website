@@ -190,6 +190,16 @@
     "permanent": true
   },
   {
+    "source": "/blob-atelier",
+    "destination": "/en/works/blob-atelier/",
+    "permanent": true
+  },
+  {
+    "source": "/blob-atelier/",
+    "destination": "/en/works/blob-atelier/",
+    "permanent": true
+  },
+  {
     "source": "/bloom-hop",
     "destination": "/en/works/bloom-hop/",
     "permanent": true
@@ -267,6 +277,16 @@
   {
     "source": "/candy-claw/",
     "destination": "/en/works/candy-claw/",
+    "permanent": true
+  },
+  {
+    "source": "/carved-light",
+    "destination": "/en/works/carved-light/",
+    "permanent": true
+  },
+  {
+    "source": "/carved-light/",
+    "destination": "/en/works/carved-light/",
     "permanent": true
   },
   {
@@ -480,6 +500,16 @@
     "permanent": true
   },
   {
+    "source": "/deep-time-planet",
+    "destination": "/en/works/deep-time-planet/",
+    "permanent": true
+  },
+  {
+    "source": "/deep-time-planet/",
+    "destination": "/en/works/deep-time-planet/",
+    "permanent": true
+  },
+  {
     "source": "/devre-simulatoru",
     "destination": "/en/works/devre-simulatoru/",
     "permanent": true
@@ -560,6 +590,16 @@
     "permanent": true
   },
   {
+    "source": "/dyed-first",
+    "destination": "/en/works/dyed-first/",
+    "permanent": true
+  },
+  {
+    "source": "/dyed-first/",
+    "destination": "/en/works/dyed-first/",
+    "permanent": true
+  },
+  {
     "source": "/earth-antenna",
     "destination": "/en/works/earth-antenna/",
     "permanent": true
@@ -627,6 +667,26 @@
   {
     "source": "/estheet/",
     "destination": "/en/works/estheet/",
+    "permanent": true
+  },
+  {
+    "source": "/every-satellite",
+    "destination": "/en/works/every-satellite/",
+    "permanent": true
+  },
+  {
+    "source": "/every-satellite/",
+    "destination": "/en/works/every-satellite/",
+    "permanent": true
+  },
+  {
+    "source": "/exploded-machines",
+    "destination": "/en/works/exploded-machines/",
+    "permanent": true
+  },
+  {
+    "source": "/exploded-machines/",
+    "destination": "/en/works/exploded-machines/",
     "permanent": true
   },
   {
@@ -970,6 +1030,36 @@
     "permanent": true
   },
   {
+    "source": "/hot-chips",
+    "destination": "/en/works/hot-chips/",
+    "permanent": true
+  },
+  {
+    "source": "/hot-chips/",
+    "destination": "/en/works/hot-chips/",
+    "permanent": true
+  },
+  {
+    "source": "/hourglass-twin",
+    "destination": "/en/works/hourglass-twin/",
+    "permanent": true
+  },
+  {
+    "source": "/hourglass-twin/",
+    "destination": "/en/works/hourglass-twin/",
+    "permanent": true
+  },
+  {
+    "source": "/how-it-works-models",
+    "destination": "/en/works/how-it-works-models/",
+    "permanent": true
+  },
+  {
+    "source": "/how-it-works-models/",
+    "destination": "/en/works/how-it-works-models/",
+    "permanent": true
+  },
+  {
     "source": "/huamo",
     "destination": "/en/works/huamo/",
     "permanent": true
@@ -1087,6 +1177,16 @@
   {
     "source": "/interactive-christmas-cards/",
     "destination": "/en/works/interactive-christmas-cards/",
+    "permanent": true
+  },
+  {
+    "source": "/jalebi-loops",
+    "destination": "/en/works/jalebi-loops/",
+    "permanent": true
+  },
+  {
+    "source": "/jalebi-loops/",
+    "destination": "/en/works/jalebi-loops/",
     "permanent": true
   },
   {
@@ -1240,6 +1340,16 @@
     "permanent": true
   },
   {
+    "source": "/lantern-vigil",
+    "destination": "/en/works/lantern-vigil/",
+    "permanent": true
+  },
+  {
+    "source": "/lantern-vigil/",
+    "destination": "/en/works/lantern-vigil/",
+    "permanent": true
+  },
+  {
     "source": "/lanterntown",
     "destination": "/en/works/lanterntown/",
     "permanent": true
@@ -1257,6 +1367,26 @@
   {
     "source": "/last-hexagon/",
     "destination": "/en/works/last-hexagon/",
+    "permanent": true
+  },
+  {
+    "source": "/last-train-records",
+    "destination": "/en/works/last-train-records/",
+    "permanent": true
+  },
+  {
+    "source": "/last-train-records/",
+    "destination": "/en/works/last-train-records/",
+    "permanent": true
+  },
+  {
+    "source": "/lattu",
+    "destination": "/en/works/lattu/",
+    "permanent": true
+  },
+  {
+    "source": "/lattu/",
+    "destination": "/en/works/lattu/",
     "permanent": true
   },
   {
@@ -1390,6 +1520,16 @@
     "permanent": true
   },
   {
+    "source": "/matrix-typer",
+    "destination": "/en/works/matrix-typer/",
+    "permanent": true
+  },
+  {
+    "source": "/matrix-typer/",
+    "destination": "/en/works/matrix-typer/",
+    "permanent": true
+  },
+  {
     "source": "/meander-river",
     "destination": "/en/works/meander-river/",
     "permanent": true
@@ -1510,6 +1650,16 @@
     "permanent": true
   },
   {
+    "source": "/nand-machine",
+    "destination": "/en/works/nand-machine/",
+    "permanent": true
+  },
+  {
+    "source": "/nand-machine/",
+    "destination": "/en/works/nand-machine/",
+    "permanent": true
+  },
+  {
     "source": "/nectar-bee-garden",
     "destination": "/en/works/nectar-bee-garden/",
     "permanent": true
@@ -1517,6 +1667,16 @@
   {
     "source": "/nectar-bee-garden/",
     "destination": "/en/works/nectar-bee-garden/",
+    "permanent": true
+  },
+  {
+    "source": "/no-conductor",
+    "destination": "/en/works/no-conductor/",
+    "permanent": true
+  },
+  {
+    "source": "/no-conductor/",
+    "destination": "/en/works/no-conductor/",
     "permanent": true
   },
   {
@@ -1890,6 +2050,16 @@
     "permanent": true
   },
   {
+    "source": "/ring-and-roll",
+    "destination": "/en/works/ring-and-roll/",
+    "permanent": true
+  },
+  {
+    "source": "/ring-and-roll/",
+    "destination": "/en/works/ring-and-roll/",
+    "permanent": true
+  },
+  {
     "source": "/roadster-explorer",
     "destination": "/en/works/roadster-explorer/",
     "permanent": true
@@ -2180,6 +2350,16 @@
     "permanent": true
   },
   {
+    "source": "/starship-taken-apart",
+    "destination": "/en/works/starship-taken-apart/",
+    "permanent": true
+  },
+  {
+    "source": "/starship-taken-apart/",
+    "destination": "/en/works/starship-taken-apart/",
+    "permanent": true
+  },
+  {
     "source": "/stave",
     "destination": "/en/works/stave/",
     "permanent": true
@@ -2207,6 +2387,16 @@
   {
     "source": "/stepping-stones/",
     "destination": "/en/works/stepping-stones/",
+    "permanent": true
+  },
+  {
+    "source": "/stone-clock-jaipur",
+    "destination": "/en/works/stone-clock-jaipur/",
+    "permanent": true
+  },
+  {
+    "source": "/stone-clock-jaipur/",
+    "destination": "/en/works/stone-clock-jaipur/",
     "permanent": true
   },
   {
@@ -2437,6 +2627,16 @@
   {
     "source": "/wedulab-voltlab/",
     "destination": "/en/works/wedulab-voltlab/",
+    "permanent": true
+  },
+  {
+    "source": "/wet-paper",
+    "destination": "/en/works/wet-paper/",
+    "permanent": true
+  },
+  {
+    "source": "/wet-paper/",
+    "destination": "/en/works/wet-paper/",
     "permanent": true
   },
   {
@@ -2720,6 +2920,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/blob-atelier",
+    "destination": "/works/blob-atelier/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/blob-atelier/",
+    "destination": "/works/blob-atelier/",
+    "permanent": true
+  },
+  {
     "source": "/zh/bloom-hop",
     "destination": "/works/bloom-hop/",
     "permanent": true
@@ -2797,6 +3007,16 @@
   {
     "source": "/zh/candy-claw/",
     "destination": "/works/candy-claw/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/carved-light",
+    "destination": "/works/carved-light/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/carved-light/",
+    "destination": "/works/carved-light/",
     "permanent": true
   },
   {
@@ -3010,6 +3230,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/deep-time-planet",
+    "destination": "/works/deep-time-planet/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/deep-time-planet/",
+    "destination": "/works/deep-time-planet/",
+    "permanent": true
+  },
+  {
     "source": "/zh/devre-simulatoru",
     "destination": "/works/devre-simulatoru/",
     "permanent": true
@@ -3090,6 +3320,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/dyed-first",
+    "destination": "/works/dyed-first/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/dyed-first/",
+    "destination": "/works/dyed-first/",
+    "permanent": true
+  },
+  {
     "source": "/zh/earth-antenna",
     "destination": "/works/earth-antenna/",
     "permanent": true
@@ -3157,6 +3397,26 @@
   {
     "source": "/zh/estheet/",
     "destination": "/works/estheet/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/every-satellite",
+    "destination": "/works/every-satellite/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/every-satellite/",
+    "destination": "/works/every-satellite/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/exploded-machines",
+    "destination": "/works/exploded-machines/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/exploded-machines/",
+    "destination": "/works/exploded-machines/",
     "permanent": true
   },
   {
@@ -3500,6 +3760,36 @@
     "permanent": true
   },
   {
+    "source": "/zh/hot-chips",
+    "destination": "/works/hot-chips/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/hot-chips/",
+    "destination": "/works/hot-chips/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/hourglass-twin",
+    "destination": "/works/hourglass-twin/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/hourglass-twin/",
+    "destination": "/works/hourglass-twin/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/how-it-works-models",
+    "destination": "/works/how-it-works-models/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/how-it-works-models/",
+    "destination": "/works/how-it-works-models/",
+    "permanent": true
+  },
+  {
     "source": "/zh/huamo",
     "destination": "/works/huamo/",
     "permanent": true
@@ -3617,6 +3907,16 @@
   {
     "source": "/zh/interactive-christmas-cards/",
     "destination": "/works/interactive-christmas-cards/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/jalebi-loops",
+    "destination": "/works/jalebi-loops/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/jalebi-loops/",
+    "destination": "/works/jalebi-loops/",
     "permanent": true
   },
   {
@@ -3770,6 +4070,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/lantern-vigil",
+    "destination": "/works/lantern-vigil/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/lantern-vigil/",
+    "destination": "/works/lantern-vigil/",
+    "permanent": true
+  },
+  {
     "source": "/zh/lanterntown",
     "destination": "/works/lanterntown/",
     "permanent": true
@@ -3787,6 +4097,26 @@
   {
     "source": "/zh/last-hexagon/",
     "destination": "/works/last-hexagon/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/last-train-records",
+    "destination": "/works/last-train-records/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/last-train-records/",
+    "destination": "/works/last-train-records/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/lattu",
+    "destination": "/works/lattu/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/lattu/",
+    "destination": "/works/lattu/",
     "permanent": true
   },
   {
@@ -3920,6 +4250,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/matrix-typer",
+    "destination": "/works/matrix-typer/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/matrix-typer/",
+    "destination": "/works/matrix-typer/",
+    "permanent": true
+  },
+  {
     "source": "/zh/meander-river",
     "destination": "/works/meander-river/",
     "permanent": true
@@ -4040,6 +4380,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/nand-machine",
+    "destination": "/works/nand-machine/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/nand-machine/",
+    "destination": "/works/nand-machine/",
+    "permanent": true
+  },
+  {
     "source": "/zh/nectar-bee-garden",
     "destination": "/works/nectar-bee-garden/",
     "permanent": true
@@ -4047,6 +4397,16 @@
   {
     "source": "/zh/nectar-bee-garden/",
     "destination": "/works/nectar-bee-garden/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/no-conductor",
+    "destination": "/works/no-conductor/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/no-conductor/",
+    "destination": "/works/no-conductor/",
     "permanent": true
   },
   {
@@ -4420,6 +4780,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/ring-and-roll",
+    "destination": "/works/ring-and-roll/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/ring-and-roll/",
+    "destination": "/works/ring-and-roll/",
+    "permanent": true
+  },
+  {
     "source": "/zh/roadster-explorer",
     "destination": "/works/roadster-explorer/",
     "permanent": true
@@ -4710,6 +5080,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/starship-taken-apart",
+    "destination": "/works/starship-taken-apart/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/starship-taken-apart/",
+    "destination": "/works/starship-taken-apart/",
+    "permanent": true
+  },
+  {
     "source": "/zh/stave",
     "destination": "/works/stave/",
     "permanent": true
@@ -4737,6 +5117,16 @@
   {
     "source": "/zh/stepping-stones/",
     "destination": "/works/stepping-stones/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/stone-clock-jaipur",
+    "destination": "/works/stone-clock-jaipur/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/stone-clock-jaipur/",
+    "destination": "/works/stone-clock-jaipur/",
     "permanent": true
   },
   {
@@ -4967,6 +5357,16 @@
   {
     "source": "/zh/wedulab-voltlab/",
     "destination": "/works/wedulab-voltlab/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/wet-paper",
+    "destination": "/works/wet-paper/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/wet-paper/",
+    "destination": "/works/wet-paper/",
     "permanent": true
   },
   {

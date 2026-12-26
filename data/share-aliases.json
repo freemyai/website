@@ -2,6 +2,126 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "exploded-machines",
+      "share_slug": "exploded-machines",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "blob-atelier",
+      "share_slug": "blob-atelier",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "lantern-vigil",
+      "share_slug": "lantern-vigil",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "carved-light",
+      "share_slug": "carved-light",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "every-satellite",
+      "share_slug": "every-satellite",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "hot-chips",
+      "share_slug": "hot-chips",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "nand-machine",
+      "share_slug": "nand-machine",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "dyed-first",
+      "share_slug": "dyed-first",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "last-train-records",
+      "share_slug": "last-train-records",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "deep-time-planet",
+      "share_slug": "deep-time-planet",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "how-it-works-models",
+      "share_slug": "how-it-works-models",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "ring-and-roll",
+      "share_slug": "ring-and-roll",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "no-conductor",
+      "share_slug": "no-conductor",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "starship-taken-apart",
+      "share_slug": "starship-taken-apart",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "wet-paper",
+      "share_slug": "wet-paper",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "hourglass-twin",
+      "share_slug": "hourglass-twin",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "lattu",
+      "share_slug": "lattu",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "matrix-typer",
+      "share_slug": "matrix-typer",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "stone-clock-jaipur",
+      "share_slug": "stone-clock-jaipur",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "jalebi-loops",
+      "share_slug": "jalebi-loops",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "ds-factory",
       "share_slug": "ds-factory",
       "previous_slugs": [],
