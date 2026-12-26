@@ -1,5 +1,5 @@
 import { messages, topicNames, urlFor, creatorName } from './i18n.mjs';
-import { safeExternalUrl } from './catalog.mjs';
+import { safeExternalUrl, visibleSourceUrl, hasAiEvidence } from './catalog.mjs';
 import { siteUrl } from './site-config.mjs';
 
 const available = work => work.editorial?.status==='published' && work.verification?.availability!=='unavailable';
@@ -41,14 +41,26 @@ export function buildStructuredData(page, manifest, catalog) {
   if(page.kind==='work') {
     const work=catalog.works.find(x=>x.id===page.entityId), original=safeExternalUrl(work.demo_url);
     const creator=creatorName(work,lang);
-    const creation={'@type':'CreativeWork',name:work.title_original,...(original?{url:original}:{}),...(creator?{creator:{name:creator}}:{})};
-    nodes.push({'@context':'https://schema.org','@type':'WebPage',name:work.locales[lang].title,description:work.locales[lang].summary,url:canonical,mainEntity:creation});
+    const profile=safeExternalUrl(work.creator?.profile_url);
+    const creation={'@type':'CreativeWork',name:work.title_original,
+      ...(available(work)&&original?{url:original}:{}),
+      ...(creator?{creator:{name:creator,...(profile?{url:profile}:{})}}:{})};
+    const proof=available(work)&&hasAiEvidence(work)&&visibleSourceUrl(work,work.ai_provenance.evidence_url);
+    const checked=work.verification?.last_checked_at;
+    nodes.push({'@context':'https://schema.org','@type':'WebPage',name:work.locales[lang].title,description:work.locales[lang].summary,url:canonical,inLanguage:lang==='zh'?'zh-Hans':'en',
+      isPartOf:{'@type':'WebSite',url:siteUrl('/'),name:'Freemy'},
+      ...(work.media?.poster?.src?{image:siteUrl(work.media.poster.src)}:{}),
+      ...(proof?{citation:proof}:{}),
+      ...(/^\d{4}-\d{2}-\d{2}$/.test(checked||'')?{lastReviewed:checked}:{}),
+      ...(page.contentUpdatedAt?{dateModified:page.contentUpdatedAt}:{}),mainEntity:creation});
   }
   if(['explore','type','collection','topic','collectionIndex'].includes(page.kind)) {
     let title=crumbs.at(-1)?.name||m.explore, links;
     if(page.kind==='collectionIndex') links=catalog.collections.map(c=>({name:c[lang].title,path:urlFor(lang,`/collections/${c.id}/`)}));
     else links=listedWorks(page,catalog).map(work=>({name:work.locales[lang].title,path:urlFor(lang,`/works/${work.slug}/`)}));
-    nodes.push({'@context':'https://schema.org','@type':'CollectionPage',name:title,url:canonical,mainEntity:{'@type':'ItemList',itemListElement:links.map((item,index)=>({'@type':'ListItem',position:index+1,name:item.name,item:siteUrl(item.path)}))}});
+    nodes.push({'@context':'https://schema.org','@type':'CollectionPage',name:title,url:canonical,inLanguage:lang==='zh'?'zh-Hans':'en',
+      ...(page.kind==='collection'?{description:catalog.collections.find(c=>c.id===page.entityId)?.[lang].summary}:{}),
+      mainEntity:{'@type':'ItemList',numberOfItems:links.length,itemListElement:links.map((item,index)=>({'@type':'ListItem',position:index+1,name:item.name,item:siteUrl(item.path)}))}});
   }
   return nodes;
 }

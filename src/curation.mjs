@@ -12,6 +12,7 @@ export function qualityLabels(work,lang){
   const result=[];
   if(grade==='S')result.push(zh?'编辑精选':"Editor's pick");
   if(work.verification?.level==='interaction_tested')result.push(zh?'核心交互已测':'Core interaction tested');
+  else if(work.verification?.level==='page_rendered'&&work.mobile_verification?.status==='tested_supported')result.push(zh?'已查看桌面页面':'Desktop page rendered');
   else if(work.verification?.level==='page_rendered')result.push(zh?'已查看页面，交互待测':'Page rendered, interactions pending');
   else result.push(zh?'交互待核验':'Interaction pending');
   const mobile=work.device_support?.mobile;

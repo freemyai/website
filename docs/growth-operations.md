@@ -55,3 +55,19 @@
 各入口的 copy 和 share 分别统计复制成功和系统分享返回。单独查看礼物链接打开和 `experience_open` 中形如 `zh:cards:cards` 的原站点击。不要将复制、回赠入口或链接打开当成已送达、已完成回赠或新访客。禁止采集留言、卡片或邀请链接、分数、日期和访客标识。
 
 日历和盲盒共用磁带的有效作品。核对每日选择和每种时间、心情组合，下架优先，必要时补充同类已核验作品。贺卡的印刷日期不影响开封。各类插画修改后运行 `node scripts/generate-originals-art.mjs`，在本机服务上运行 `node tests/originals-browser.mjs` 检查两端交互。
+
+## 导览与 Freemy Studio
+
+按北京时间完整 14 天与前一等长周期比较。只看生产环境，事件排除 `eventData/placement` 以 `qa:` 开头的记录。访客按目标事件整体查询去重，不能把各入口访客相加。按来源域名单列搜索与 AI 引荐，空来源保留为未知。引荐量无法说明搜索曝光、排名或回答引用次数。
+
+- 观察点过原站的访客占全站访客的比例，结合绝对人数判断。按作品看 `experience_open` 的 `detail-image`（海报）与 `detail`（主按钮），检查原有点击是否只是换了入口。
+- 分开统计 `interactive-paper`、`browser-design-tools` 的中英文访问量和 `collection_open`。从 `related_click` 中分出 `comparison`（导览表格），避免与旧相似作品入口混算。
+- 定制服务事件仅用 `语言:页面类型:位置` 区分来源与方向。按下表依次排查访问、样例吸引力和询价意向。事件互相独立，不推断同一人的连续行为。
+
+| 事件 | 位置 | 含义 |
+| --- | --- | --- |
+| studio_open | footer、work、guide | 选择进入定制服务区 |
+| studio_sample | demo、gift、collection | 打开挑战、贺卡、磁带样例 |
+| studio_inquiry | demo、gift、collection | 点击某一方向的邮件询价 |
+
+询价按钮调用本机邮件应用。以收到的带有 [Freemy Studio] 主题的有效来信为线索，另记人工报价、签约、实收与交付成本。直接联系的来信也需核对，按项目去重。不要将来信、预算或邮箱写入分析事件或公开仓库。报价前先核实需求范围和交付条件，付费项目不影响免费投稿、收录或排序。

@@ -19,7 +19,7 @@ function contentFor(page, catalog) {
   }
   if(page.kind==='mixtape')return {title:zh?'灵感磁带 · 把三件作品送给朋友 | Freemy':'Freemy Mixtape — A gift of three tiny adventures',description:zh?'挑选三件浏览器互动作品，选一款插画封面，写句话送给朋友。每天解锁一件，或一次拆开。免费，无需注册。':'Pick three interactive creations and an illustrated cassette cover. Send a personal note and a surprise for each of three days, free without an account.'};
   if(page.kind==='home') return {title:zh?'Freemy｜AI 创意作品、互动实验与网页游戏':'Freemy — AI Games, Interactive Experiments & Creative Apps',description:m.intro};
-  if(page.kind==='explore') return {title:withBrand(m.explore,locale),description:zh?'浏览精选互动作品、实验、游戏和创意应用，查看真实预览并打开原作。':'Browse interactive creations, experiments, games and creative apps, with real previews and links to the originals.'};
+  if(page.kind==='explore') return {title:zh?'探索 AI 网页游戏、互动实验和开源作品｜Freemy':'Explore AI Browser Games, Interactive Art & Tools | Freemy',description:zh?'按设备、开源许可和类型筛选 AI 作品，查看互动截图、核验记录与作者原站。':'Filter AI-made games, experiments and creative tools by device, type or verified open source. See screenshots and test notes, then open the original.'};
   if(page.kind==='collectionIndex') return {title:withBrand(m.collections,locale),description:zh?'按兴趣浏览 Freemy 精选合集，发现游戏、声音、机械和更多互动作品。':'Explore curated collections of games, sound, machines and other interactive creations.'};
   if(page.kind==='type') {
     const item=catalog.types.find(x=>x.id===page.entityId), copy=item?.seo?.[locale];
@@ -37,8 +37,8 @@ function contentFor(page, catalog) {
     const name=topicNames[page.entityId]?.[zh?0:1]||page.entityId;
     return {title:withBrand(name,locale),description:zh?`浏览与${name}相关的互动作品，查看预览、作者及原站入口。`:`Explore interactive creations about ${name}, with previews, creator credits and links to the originals.`};
   }
-  if(page.kind==='about') return {title:withBrand(m.about,locale),description:zh?m.aboutText:'Freemy curates interactive AI creations and references, credits their creators, and links directly to the original experiences.'};
-  if(page.kind==='contact') return {title:withBrand(m.contact,locale),description:m.contactIntro};
+  if(page.kind==='about') return {title:zh?'关于 Freemy · AI 作品筛选与核验方法':'About Freemy – How We Test Interactive AI Creations',description:zh?'了解 Freemy 如何核对 AI 创作依据、浏览器交互、模拟触屏、作者署名和开源代码许可。':'How Freemy checks AI creation claims, browser interactions, touch emulation, author credits and source code licenses.'};
+  if(page.kind==='contact') return {title:zh?'互动网页定制、专题策展与联系合作｜Freemy':'Custom Interactive Web Pages & Partnerships | Freemy',description:zh?'了解 Freemy 互动演示、品牌网页贺卡与专题策展服务。体验原创示例，按项目范围询价，或反馈作品资料。':'Try Freemy Originals and request a quote for a custom interactive demo, branded web card or curated collection. Send feedback or suggest a partnership.'};
   if(page.kind==='privacy') return {title:withBrand(m.privacy,locale),description:zh?'了解 Freemy 的访问统计、语言设置及第三方链接。':'Learn about Freemy analytics, language preferences and third-party links.'};
   if(page.kind==='submit') return {title:withBrand(m.submit,locale),description:m.submitText};
   return {title:withBrand('404',locale),description:m.notFound};

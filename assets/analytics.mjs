@@ -1,4 +1,4 @@
-const events=new Set(['original_action','tape_action','newsletter_expand','newsletter_request','collection_copy','feed_open','preview_open','experience_open','related_click','collection_open','work_view','work_impression','source_open','learning_open','share_menu_open','share_copy','share_native_return','share_x_open','share_qr_open','contact_click','contact_copy','campaign_arrival','campaign_experience_open']);
+const events=new Set(['studio_open','studio_sample','studio_inquiry','original_action','tape_action','newsletter_expand','newsletter_request','collection_copy','feed_open','preview_open','experience_open','related_click','collection_open','work_view','work_impression','source_open','learning_open','share_menu_open','share_copy','share_native_return','share_x_open','share_qr_open','contact_click','contact_copy','campaign_arrival','campaign_experience_open']);
 const safeToken=(value,fallback='unknown')=>typeof value==='string'&&/^[a-z0-9-]{1,80}$/i.test(value)?value:fallback;
 const learningPages=new Set(['home','explore','type','topic','collection','work']);
 const sourcePlacements=new Set(['github','huggingface','other'].flatMap(provider=>['card','dialog','detail','related'].map(place=>`source-${provider}-${place}`)));
@@ -29,6 +29,12 @@ export function createTracker({enabled=false,origin='',mode='normal',send=()=>{}
     const locale=['zh','en'].includes(fields.locale)?fields.locale:'unknown';
     const page=safeToken(fields.page_type), placement=safeToken(fields.placement);
     const id=safeToken(fields.work_id,'');
+    if(name.startsWith('studio_')){
+      if(id||fields.work_id!=null||locale==='unknown'||!sitePages.has(page))return false;
+      if(name==='studio_open'){
+        if(placement!=='footer'&&!(placement==='work'&&page==='work')&&!(placement==='guide'&&page==='collection'))return false;
+      }else if(page!=='contact'||!['demo','gift','collection'].includes(placement))return false;
+    }
     if(name==='original_action'){
       const actions={
         home:['shelf','daily','duel','capsule','cards'],originals:['daily','duel','capsule','cards','mixtape'],

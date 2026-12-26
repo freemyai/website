@@ -1,5 +1,123 @@
 [
   {
+    "id": "interactive-paper",
+    "works": [
+      "the-folded-atlas",
+      "qingming-papercraft",
+      "merrow-pocket-plan",
+      "senbazuru"
+    ],
+    "cover": "the-folded-atlas",
+    "related_collections": [
+      "art-and-history",
+      "interactive-ai-art"
+    ],
+    "seo": {
+      "en": {
+        "title": "Interactive Pop-Up Books, Paper Maps & Origami | Freemy",
+        "description": "Explore an interactive pop-up book, a 3D Qingming scroll, a folding city map and an animated origami crane in your browser.",
+        "updated_at": "2026-12-26"
+      },
+      "zh": {
+        "title": "在线互动立体书、折纸动画与纸艺地图｜Freemy",
+        "description": "在线翻阅三维立体故事书、游览纸上的清明上河图、展开城市地图，或跟着八步动画观察纸鹤的折法。",
+        "updated_at": "2026-12-26"
+      }
+    },
+    "compare": true,
+    "en": {
+      "title": "Paper worlds you can unfold",
+      "summary": "Explore an interactive pop-up book, a 3D Qingming scroll, a folding city map and an animated origami crane in your browser.",
+      "intro": [
+        "Choose The Folded Atlas for a story or Senbazuru to study a single fold. For a closer look at a city, compare the streets of Bianjing with the imaginary town of Merrow."
+      ],
+      "selection_notes": [
+        "Try the same gesture in two works. A tap turns a page in one and moves centuries of painted detail in another."
+      ],
+      "work_notes": {
+        "the-folded-atlas": "Turn the first page to find the river. Watch the bridge rise as the paper settles.",
+        "qingming-papercraft": "Choose 虹桥 (Rainbow Bridge) on the bottom scroll. Give the WebGL scene time to catch up.",
+        "merrow-pocket-plan": "Choose Open the map and follow the river across the creases. Allow time for the map to load.",
+        "senbazuru": "Jump from step 2 to step 8, then go back to see where the neck comes from."
+      }
+    },
+    "zh": {
+      "title": "在屏幕上展开纸世界",
+      "summary": "在线翻阅三维立体故事书、游览纸上的清明上河图、展开城市地图，或跟着八步动画观察纸鹤的折法。",
+      "intro": [
+        "想读故事，先翻《折叠地图集》。想看清一道折痕，试试 Senbazuru。也可以把汴京的街巷与虚构的 Merrow 河畔小镇放在一起看。"
+      ],
+      "selection_notes": [
+        "同样是轻点一下，一边翻过书页，另一边让整幅长卷移动。"
+      ],
+      "work_notes": {
+        "the-folded-atlas": "翻到第二章找河流，留意书页落下时纸桥怎样立起来。",
+        "qingming-papercraft": "选底部的「虹桥」刻度。WebGL 场景可能比游标慢几秒。",
+        "merrow-pocket-plan": "点 Open the map，沿着河流找出跨过折痕的街道。地图加载需要一点时间。",
+        "senbazuru": "从第 2 步跳到第 8 步，再往回看鹤的脖子从哪一道折痕出现。"
+      }
+    }
+  },
+  {
+    "id": "browser-design-tools",
+    "works": [
+      "ds-factory",
+      "bezier-type",
+      "modfont",
+      "bottle-studio"
+    ],
+    "cover": "ds-factory",
+    "related_collections": [
+      "creative-studio",
+      "open-source-creative-ai"
+    ],
+    "seo": {
+      "en": {
+        "title": "Browser Design Tools for UI, Type & 3D Mockups | Freemy",
+        "description": "Compare four browser design tools for styling UI components, inspecting Bézier curves, building modular type and shaping a 3D bottle.",
+        "updated_at": "2026-12-26"
+      },
+      "zh": {
+        "title": "在线设计工具对比 · 界面组件、字体与三维样机｜Freemy",
+        "description": "比较四款在线设计工具，试配界面组件、观察贝塞尔曲线、用网格拼字，或给三维玻璃瓶调整造型。",
+        "updated_at": "2026-12-26"
+      }
+    },
+    "compare": true,
+    "en": {
+      "title": "A browser design workbench",
+      "summary": "Compare four browser design tools for styling UI components, inspecting Bézier curves, building modular type and shaping a 3D bottle.",
+      "intro": [
+        "Start with DS Factory for interface design. To study a letter, use Bézier Type for curves or ModFont for a grid. Bottle Studio takes shape and color into three dimensions."
+      ],
+      "selection_notes": [
+        "These picks focus on what you can change in the editor. Check export options and usage rights before using the result in a project."
+      ],
+      "work_notes": {
+        "ds-factory": "Keep the pink and select Neo-brutalist. On a phone, tap Preview to compare button outlines.",
+        "bezier-type": "Select B and compare the letter with the nodes around its two bowls. A wide screen helps.",
+        "modfont": "Place modules on the grid, then change the preview text to see the letter in a word.",
+        "bottle-studio": "Change the glass color and rotate the view to see where highlights gather."
+      }
+    },
+    "zh": {
+      "title": "浏览器里的设计工作台",
+      "summary": "比较四款在线设计工具，试配界面组件、观察贝塞尔曲线、用网格拼字，或给三维玻璃瓶调整造型。",
+      "intro": [
+        "做界面先试 DS Factory。想看字形曲线用 Bézier Type，想从格子开始拼字用 ModFont。Bottle Studio 适合观察颜色落在立体物件上的效果。"
+      ],
+      "selection_notes": [
+        "这里比较编辑器里能做的操作。用于正式项目之前，请另查导出选项和使用许可。"
+      ],
+      "work_notes": {
+        "ds-factory": "保留粉色，切到 Neo-brutalist。手机上点 Preview 查看按钮轮廓。",
+        "bezier-type": "选 B，对照字母上下两段曲线与节点。宽屏更方便。",
+        "modfont": "把模块放进网格，改动预览文字，看这个字母在单词里的样子。",
+        "bottle-studio": "更换玻璃颜色，再切换视角，看看高光集中在哪里。"
+      }
+    }
+  },
+  {
     "id": "one-line",
     "zh": {
       "title": "一条线，三种玩法",

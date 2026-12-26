@@ -83,3 +83,15 @@ export function deviceLabel(devices = {}) {
 export function escapeHtml(value = '') {
   return String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
 }
+
+export function visibleSourceUrl(w,value){
+  const unavailableRepos=(w.learning?.sources||[])
+    .filter(source=>source.availability==='unavailable' && source.repository_url)
+    .map(source=>source.repository_url.replace(/\/$/,''));
+  const unavailableSources=new Set((w.sources||[])
+    .filter(source=>source.availability==='unavailable')
+    .map(source=>safeExternalUrl(source.url)));
+
+  const url=safeExternalUrl(value);
+  return url && !unavailableSources.has(url) && !unavailableRepos.some(repo=>url===repo || url.startsWith(repo+'/')) ? url : null;
+}

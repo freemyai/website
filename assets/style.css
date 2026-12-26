@@ -125,3 +125,47 @@ body:has(dialog[open]){overflow:hidden}.dialog-media{aspect-ratio:16/10;overflow
  .original-shortcuts a{padding:9px 0}
 }
 @media(max-width:380px){.original-shortcuts{gap:1px 10px;font-size:11px}}
+
+/* Reading paths and the launch target on work pages */
+.detail-launch{display:block;position:relative;width:100%;height:100%}
+.detail-launch>span{position:absolute;right:16px;bottom:16px;background:#192019eb;color:white;font-size:23px;border-radius:50%;display:grid;place-items:center;width:44px;height:44px;box-shadow:0 2px 15px #0002}
+.detail-launch:is(:hover,:focus-visible)>span{color:var(--ink);background:var(--lime)}
+.detail-launch:focus-visible{outline:3px solid var(--lime);outline-offset:-4px}
+.detail-heading small{color:#525e51;font-size:12px;line-height:1.45}
+.guide-links{display:flex;flex-wrap:wrap;column-gap:28px;row-gap:8px;margin:20px 0}
+.guide-links a,.jump-compare,.review-link,.studio-link,.sample{font-size:14px;font-weight:700;color:#345533;line-height:1.55}
+.guide-links span{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#576653;margin-right:7px}
+.guide-links a:hover,.review-link:hover,.studio-link:hover,.comparison a:hover,.sample,.jump-compare{text-decoration:underline;text-underline-offset:4px}
+.jump-compare,.review-link{display:inline-block;padding:8px 0}
+.comparison,#studio,#method{scroll-margin-top:90px}
+.comparison{padding-top:32px}
+.comparison h2,.studio h2{letter-spacing:-.025em;font-size:clamp(24px,3vw,34px);margin:0 0 10px}
+.comparison>p,.studio>p:not(.eyebrow),#method p{color:#505b50;font-size:15px;line-height:1.65}
+.comparison ul{list-style:none;margin:24px 0 0;padding:0;border-bottom:1px solid var(--line)}
+.comparison li{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:28px;align-items:baseline;padding:22px 0;border-top:1px solid var(--line);line-height:1.55;font-size:15px}
+.comparison li a{font-size:18px;font-weight:750}
+.comparison li p{margin:0}
+.comparison li div:last-child,.comparison li small{font-size:13px;color:#515f50}
+.comparison li small{display:block;margin-top:4px}
+.comparison li div:last-child small{color:#345533;font-weight:700}
+.footer-inner nav .studio-link{font-size:inherit;line-height:inherit}
+.detail-wrap>.studio-link,.comparison+.studio-link{display:block;margin:24px 0}
+.comparison+.studio-link{width:min(1320px,calc(100% - 96px));margin-inline:auto}
+.studio{border:1px solid #d5dfcc;background:#f0f4e9;border-radius:20px;margin-top:54px;padding:clamp(20px,4vw,42px)}
+.studio .eyebrow{color:#496341}
+.studio-options{margin:24px 0;border-bottom:1px solid #d5dfcc}
+.studio-options article{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:24px 0;border-top:1px solid #d5dfcc}
+.studio-options h3{margin:0;font-size:19px;letter-spacing:-.02em}
+.studio-options h3 span{background:var(--lime);padding:4px 7px;margin-right:10px;font-size:13px;border-radius:6px;vertical-align:middle;font-variant-numeric:tabular-nums}
+.studio-options p{margin:9px 0;color:#495649;font-size:14px;line-height:1.65;max-width:56ch}
+.studio-options .button{margin-top:0;flex-shrink:0;white-space:nowrap}
+.studio p.studio-note:not(.eyebrow){font-size:13px;margin-bottom:0}
+@media(max-width:760px){
+  .comparison li{grid-template-columns:1fr;gap:8px;padding:18px 0}
+  .comparison+.studio-link{width:calc(100% - 32px)}
+  .studio-options article{align-items:flex-start;flex-direction:column;gap:16px}
+  .detail-heading .detail-summary{line-height:1.6;margin-bottom:10px}
+  .detail-heading h1{font-size:28px;margin-bottom:8px}
+  .detail-top{gap:18px}
+  .guide-links{flex-direction:column}
+}

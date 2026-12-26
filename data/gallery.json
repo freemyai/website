@@ -34,7 +34,7 @@
   {"id":"crab-dash","slug":"crab-dash","tags":["crab","rhythm","platformer"],"type":"games","primary_category":"games","subcategory":"games-arcade","title_original":"Crab Dash","demo_url":"https://playcrabdash.com/","creator":{"name":"itsdannyt","profile_url":"https://github.com/itsdannyt"},"locales":{"zh":{"title":"螃蟹冲刺","summary":"橙色小螃蟹沿着蓝色跑道自动前进。你只管起跳，第一枚尖刺就能让你看出早半拍和晚半拍的区别。","action":"点绿色播放键，选 Low Tide 标题牌。等尖刺靠近，再按空格或点一下屏幕。","why":"先盯着螃蟹的落点，再看上方的进度条。每次重来都能试着把起跳时机往后挪一点。","limit":"手机请用横屏。按住和短点的效果可能不同，先用短点练习。"},"en":{"title":"Crab Dash","summary":"A little orange crab runs on its own. You pick the instant it jumps, and the first spike gives you a good reason to try again.","action":"Hit the green play button and select the Low Tide title card. Tap or press Space as the first spike approaches.","why":"Watch where the crab lands. On the next run, delay the jump a fraction and see how the landing shifts.","limit":"Turn your phone sideways to play. Try short taps for your first few jumps."}},"ai_provenance":{"status":"author_claimed","usage":"mixed","tools":["Claude Opus 5.5"],"evidence_url":"https://github.com/itsdannyt/crab-dash/blob/f60dc600f2f733f95521820e2a2a3c1d2afe5418/README.md","description":{"zh":"作者在 README 中说明，Claude Opus 5.5 用一轮提示和一次反馈完成了物理引擎、程序绘图、合成配乐和六个关卡。","en":"The creator credits Claude Opus 5.5 with the physics, code-drawn art, synthesized music and six levels, built from a prompt and one round of feedback."}},"sources":[{"url":"https://github.com/itsdannyt/crab-dash/blob/f60dc600f2f733f95521820e2a2a3c1d2afe5418/README.md"},{"url":"https://github.com/itsdannyt/crab-dash"}],"verification":{"level":"interaction_tested","availability":"available","last_checked_at":"2026-12-13","note":"桌面按空格、横屏 844×390 触屏模拟点按，均进入 Low Tide，看到螃蟹从地面跳起。未测完整关卡、音效或真机。","note_en":"Space on desktop and a tap in 844 × 390 landscape touch emulation both made the crab jump in Low Tide. Full levels, sound and physical phones were not tested."},"media":{"poster":{"src":"/media/crab-dash-960.webp","base":"crab-dash","width":1440,"height":900,"alt":{"zh":"紫色方格跑道上，一只橙色螃蟹站在绿色播放键下方。","en":"An orange crab stands below a green play button on a purple grid."}},"provenance":{"source_url":"https://playcrabdash.com/","captured_at":"2026-12-13","method":"desktop_browser_capture","note":"Captured independently on the original website during a desktop interaction. Resized for preview."}},"access":{"login":"none","pricing":"free","language_codes":["en"]},"device_support":{"desktop":"tested_supported","mobile":"tested_supported"},"editorial":{"status":"published","featured_order":2.2912},"added_at":"2026-12-13"},
   {"id":"bloom-hop","slug":"bloom-hop","tags":["frog","puzzle","lily-pads"],"type":"games","primary_category":"games","subcategory":"games-puzzle","title_original":"Bloom Hop","demo_url":"https://bloomhop.synapticnoise.com","creator":{"name":"zeveck","profile_url":"https://github.com/zeveck"},"locales":{"zh":{"title":"Bloom Hop · 青蛙跳荷叶","summary":"每片荷叶只能承受几次落脚。吃掉眼前的苍蝇容易，难的是给自己留一条回来的路。","action":"点 Play，按右方向键翻完教程，手机可点 Skip。第一关先跳到下方发光的荷叶，再顺着光圈跳一次。","why":"用 Undo 退回一跳，看看刚才消失的荷叶如何重新连起一条路。","limit":"界面为英文。实测首关前两跳，未核验整套关卡或音效。"},"en":{"title":"Bloom Hop","summary":"Each lily pad only lasts a few visits. Eat the flies without stranding your frog on the wrong side of the pond.","action":"Choose Play. Page through the tutorial with the right arrow or tap Skip on mobile. Hop to the glowing pad below the frog, then follow the next ring.","why":"Undo a jump and watch how one restored pad changes the routes still open to you.","limit":"We tested the first two hops, not the entire set of levels or the audio."}},"ai_provenance":{"status":"author_claimed","usage":"mixed","tools":["Claude Code","gamegen","GPT Image","Gemini"],"evidence_url":"https://github.com/zeveck/bloom-hop/blob/1648e69eadb59b71939361ec27a3c784be00d89e/README.md","description":{"zh":"作者在固定版本的 README 中说明，Claude Code 和 gamegen 参与了从关卡设计到代码、插画、动画与音效的制作。","en":"The pinned README credits Claude Code and gamegen for the level design, code, illustrations, animation and sound."}},"sources":[{"url":"https://github.com/zeveck/bloom-hop/blob/1648e69eadb59b71939361ec27a3c784be00d89e/README.md"},{"url":"https://github.com/zeveck/bloom-hop"}],"verification":{"level":"interaction_tested","availability":"available","last_checked_at":"2026-12-12","note":"桌面鼠标和 390×844 触屏模拟均完成首关前两跳，苍蝇数从 4 降到 3，再降到 2，Undo 可用。未用真机。","note_en":"The first two hops reduced the fly count from 4 to 3 to 2 and enabled Undo on desktop and in 390 × 844 touch emulation. No physical phone tested."},"media":{"poster":{"src":"/media/bloom-hop-960.webp","base":"bloom-hop","width":1440,"height":900,"alt":{"zh":"青蛙落在开花的荷叶上，下方另一片叶子亮起一圈白光。","en":"A frog sits on a flowering pad above the white ring marking its next landing."}},"provenance":{"source_url":"https://bloomhop.synapticnoise.com","captured_at":"2026-12-12","method":"desktop_browser_capture","note":"Captured during independent desktop interaction with the original site. Resized for preview."}},"access":{"login":"none","pricing":"free","language_codes":["en"]},"device_support":{"desktop":"tested_supported","mobile":"tested_supported"},"editorial":{"status":"published","featured_order":2.2914},"added_at":"2026-12-12"},
   {"id":"logo-modernism","slug":"logo-modernism","tags":["geometry","compass","graphic-design"],"type":"learning","primary_category":"mathematics","subcategory":"mathematics-geometry","title_original":"Logo Modernism, Constructed","demo_url":"https://alimahy.github.io/logo-modernism/","creator":{"name":"Ali Youssef (alimahy)","profile_url":"https://github.com/alimahy"},"locales":{"zh":{"title":"标志现代主义 · 尺规作图","summary":"七个圆怎样织出一朵花？从第一段圆弧开始，一步一步看设计里的几何关系。","action":"选 Seven interlaced circles (shippo)，点 Pause，再按右箭头逐步作图。先看圆周上六个落点，再看外圈如何闭合。","why":"保持圆规开口不变，就能沿圆周走出一个正六边形。把落点当圆心，花瓣随之出现。","limit":"英文界面。部分图案仍待作者复核，展示用于学习，商标不随代码授权。"},"en":{"title":"Logo Modernism, Constructed","summary":"Watch a single arc grow into a seven-circle flower, one compass stroke at a time.","action":"Select Seven interlaced circles (shippo), press Pause and use the right arrow to advance. Find the six points before the outer circles appear.","why":"The same compass opening steps out a hexagon. Reusing those six points as centers produces the petals.","limit":"The author flags some marks as pending review. The code license does not include trademarks."}},"ai_provenance":{"status":"author_claimed","usage":"coding","tools":["Claude Code"],"evidence_url":"https://github.com/alimahy/logo-modernism/blob/3ff3370783a142e2c9cf22e123435d1b707fcf53/README.md","description":{"zh":"作者在 README 中记录了用 Claude Code 分工绘制、复查和修正几何构造的过程，最终判断由人完成。","en":"The author documents how Claude Code helped draw, review and revise the geometric constructions, with a human making the final decisions."}},"sources":[{"url":"https://github.com/alimahy/logo-modernism/blob/3ff3370783a142e2c9cf22e123435d1b707fcf53/README.md"},{"url":"https://github.com/alimahy/logo-modernism"}],"verification":{"level":"interaction_tested","availability":"available","last_checked_at":"2026-12-12","note":"桌面与 390×844 触屏模拟均选中七宝纹，暂停后逐步操作。进度到 333/1000 时出现六等分构造线，继续至 1000/1000 显示七圆。未用真机。","note_en":"On desktop and in 390 × 844 touch emulation, stepping through Shippo reached six division marks at 333/1000 and seven circles at 1000/1000. No physical phone tested."},"media":{"poster":{"src":"/media/logo-modernism-960.webp","base":"logo-modernism","width":1440,"height":900,"alt":{"zh":"黑色的七个等圆相互交叠，左边是红色图案索引，右边列着构造步骤。","en":"Seven overlapping black circles sit between a red index and a list of construction steps."}},"provenance":{"source_url":"https://alimahy.github.io/logo-modernism/","captured_at":"2026-12-12","method":"desktop_browser_capture","note":"Captured during independent desktop interaction with the original site. Resized for preview."}},"access":{"login":"none","pricing":"free","language_codes":["en"]},"device_support":{"desktop":"tested_supported","mobile":"tested_supported"},"editorial":{"status":"published","featured_order":2.2916},"added_at":"2026-12-12"},
-  {"id":"qingming-papercraft","slug":"qingming-papercraft","tags":["papercraft","scroll","WebGL2"],"type":"experiments","primary_category":"spatial","subcategory":"spatial-stories","title_original":"清明上河图 · 纸上汴京","demo_url":"https://smartlanny.github.io/qingming-papercraft/","creator":{"name":"smartLanny","profile_url":"https://github.com/smartLanny"},"locales":{"zh":{"title":"清明上河图 · 纸上汴京","summary":"屋檐折起来，驴队沿土路前行。北宋长卷变成了一座从纸面慢慢立起的城。","action":"等展卷结束，点底部卷轴的「虹桥」刻度，观察红色游标和纸景变化，再按暂停细看屋舍。","why":"把镜头停在村口，沿着路边的篱笆看过去，就能看清几层纸片如何叠出纵深。","limit":"需要 WebGL2。本机首次搭景约半分钟，画面可能落后于游标。以观看和选段为主，未测试配乐。"},"en":{"title":"Along the River · Paper Bianjing","summary":"Paper rooftops unfold above a pack train as a painted Song dynasty scroll becomes a moving miniature city.","action":"Wait for the opening scene. Tap 虹桥 (Rainbow Bridge) on the bottom scroll, watch the red playhead move and pause to inspect the houses.","why":"Follow the fence along the road. The gaps between cutouts give the village its depth.","limit":"Chinese interface. Requires WebGL2. The initial build took about half a minute here. Scenes can lag behind the playhead. Audio was not tested."}},"ai_provenance":{"status":"author_claimed","usage":"mixed","tools":["Claude Code"],"evidence_url":"https://github.com/smartLanny/qingming-papercraft/blob/8b335ee3f926d5ecc74e31803d02074445679b83/README.md","description":{"zh":"作者在 README 中说明，多个 Claude Code 智能体参与考证、纸艺素材、分段搭建、镜头、配乐与审片，采用 papercraft 技能。","en":"The project README describes Claude Code agents working on research, paper scenery, camera movement, score and review with the papercraft skill."}},"sources":[{"url":"https://github.com/smartLanny/qingming-papercraft/blob/8b335ee3f926d5ecc74e31803d02074445679b83/README.md"},{"url":"https://github.com/smartLanny/qingming-papercraft"}],"verification":{"level":"interaction_tested","availability":"available","last_checked_at":"2026-12-12","note":"桌面和 390×844 触屏模拟点击底部虹桥刻度，卷轴游标从右端移到中部，纸屋和行旅出现。未确认桥身精确定位，未用真机。","note_en":"Clicking or tapping the Rainbow Bridge marker moved the playhead toward the center and changed the scene on desktop and in 390 × 844 touch emulation. Exact bridge framing and a physical phone were not tested."},"media":{"poster":{"src":"/media/qingming-papercraft-960.webp","base":"qingming-papercraft","width":1440,"height":900,"alt":{"zh":"驴队经过纸艺村庄的篱笆和树木，下方卷轴显示各段位置。","en":"A pack train passes fences and trees beside a paper village above a scroll timeline."}},"provenance":{"source_url":"https://smartlanny.github.io/qingming-papercraft/","captured_at":"2026-12-12","method":"desktop_browser_capture","note":"Captured during independent desktop interaction with the original site. Resized for preview."}},"access":{"login":"none","pricing":"free","language_codes":["zh"]},"device_support":{"desktop":"tested_supported","mobile":"tested_supported"},"editorial":{"status":"published","featured_order":2.2918},"added_at":"2026-12-12"},
+  {"id":"qingming-papercraft","slug":"qingming-papercraft","tags":["papercraft","scroll","WebGL2"],"type":"experiments","primary_category":"spatial","subcategory":"spatial-stories","title_original":"清明上河图 · 纸上汴京","demo_url":"https://smartlanny.github.io/qingming-papercraft/","creator":{"name":"smartLanny","profile_url":"https://github.com/smartLanny"},"locales":{"zh":{"title":"清明上河图 · 纸上汴京","summary":"在浏览器里展开《清明上河图》，看北宋汴京从纸面立起来。点卷轴上的「虹桥」，暂停细看层叠的屋檐与街道。","action":"等展卷结束，点底部卷轴的「虹桥」刻度，观察红色游标和纸景变化，再按暂停细看屋舍。","why":"把镜头停在村口，沿着路边的篱笆看过去，就能看清几层纸片如何叠出纵深。","limit":"需要 WebGL2。本机首次搭景约半分钟，画面可能落后于游标。以观看和选段为主，未测试配乐。"},"en":{"title":"Along the River · Paper Bianjing","summary":"Explore Along the River During the Qingming Festival as a 3D paper city. Tap Rainbow Bridge on the scroll and pause to inspect the layered rooftops.","action":"Wait for the opening scene. Tap 虹桥 (Rainbow Bridge) on the bottom scroll, watch the red playhead move and pause to inspect the houses.","why":"Follow the fence along the road. The gaps between cutouts give the village its depth.","limit":"Chinese interface. Requires WebGL2. The initial build took about half a minute here. Scenes can lag behind the playhead. Audio was not tested."}},"ai_provenance":{"status":"author_claimed","usage":"mixed","tools":["Claude Code"],"evidence_url":"https://github.com/smartLanny/qingming-papercraft/blob/8b335ee3f926d5ecc74e31803d02074445679b83/README.md","description":{"zh":"作者在 README 中说明，多个 Claude Code 智能体参与考证、纸艺素材、分段搭建、镜头、配乐与审片，采用 papercraft 技能。","en":"The project README describes Claude Code agents working on research, paper scenery, camera movement, score and review with the papercraft skill."}},"sources":[{"url":"https://github.com/smartLanny/qingming-papercraft/blob/8b335ee3f926d5ecc74e31803d02074445679b83/README.md"},{"url":"https://github.com/smartLanny/qingming-papercraft"}],"verification":{"level":"interaction_tested","availability":"available","last_checked_at":"2026-12-12","note":"桌面和 390×844 触屏模拟点击底部虹桥刻度，卷轴游标从右端移到中部，纸屋和行旅出现。未确认桥身精确定位，未用真机。","note_en":"Clicking or tapping the Rainbow Bridge marker moved the playhead toward the center and changed the scene on desktop and in 390 × 844 touch emulation. Exact bridge framing and a physical phone were not tested."},"media":{"poster":{"src":"/media/qingming-papercraft-960.webp","base":"qingming-papercraft","width":1440,"height":900,"alt":{"zh":"驴队经过纸艺村庄的篱笆和树木，下方卷轴显示各段位置。","en":"A pack train passes fences and trees beside a paper village above a scroll timeline."}},"provenance":{"source_url":"https://smartlanny.github.io/qingming-papercraft/","captured_at":"2026-12-12","method":"desktop_browser_capture","note":"Captured during independent desktop interaction with the original site. Resized for preview."}},"access":{"login":"none","pricing":"free","language_codes":["zh"]},"device_support":{"desktop":"tested_supported","mobile":"tested_supported"},"editorial":{"status":"published","featured_order":2.2918},"added_at":"2026-12-12","seo":{"en":{"title":"Qingming Scroll – Interactive 3D Papercraft City | Freemy","description":"Explore Along the River During the Qingming Festival as a 3D paper city. Tap Rainbow Bridge on the scroll and pause to inspect the layered rooftops.","updated_at":"2026-12-26"},"zh":{"title":"清明上河图 · 在线互动 3D 纸上汴京｜Freemy","description":"在浏览器里展开《清明上河图》，看北宋汴京从纸面立起来。点卷轴上的「虹桥」，暂停细看层叠的屋檐与街道。","updated_at":"2026-12-26"}}},
   {"id":"draw-one-line","slug":"draw-one-line","tags":["drawing","one-line"],"type":"experiments","primary_category":"creative","subcategory":"creative-music","title_original":"Draw One Line","demo_url":"https://transitionlevel.aero/draw-one-line/","creator":{"name":"Sami Mäkeläinen (Heliophyte)","profile_url":"https://github.com/Heliophyte"},"locales":{"zh":{"title":"画一条线","summary":"随手画一道弧线，看它变成一段有高低起伏的旋律。","action":"从画布左侧一笔拖到右侧，松手后看圆点怎样沿着线条落到音阶上。","why":"同一条曲线既是画，也是乐谱。试着画一道陡坡，再画一段平缓的波浪，比较音高变化。","limit":"这次验证了画线和音阶画面，未核验后续全部章节及声音输出。"},"en":{"title":"Draw One Line","summary":"Draw a curve and watch its peaks and dips turn into a melody.","action":"Drag across the canvas in one stroke. Release and watch dots settle onto the pitch grid.","why":"Your line doubles as a score. Try a steep climb and then a shallow wave to see how the pitch changes.","limit":"We checked drawing and the visible pitch sequence. Audio output and later chapters were not verified."}},"ai_provenance":{"status":"author_claimed","usage":"coding","tools":["Claude"],"evidence_url":"https://github.com/Heliophyte/draw-one-line/blob/ed695f517724fb4b477dc7d5567651fb74363a3c/README.md","description":{"zh":"作者在 README 中说明，Claude 从一条提示出发设计体验、编写规格、实现并审查代码。","en":"The README credits Claude with choosing the concept, writing the specification, coding and reviewing the project from one prompt."}},"sources":[{"url":"https://github.com/Heliophyte/draw-one-line/blob/ed695f517724fb4b477dc7d5567651fb74363a3c/README.md"},{"url":"https://github.com/Heliophyte/draw-one-line"}],"verification":{"level":"interaction_tested","availability":"available","last_checked_at":"2026-12-12","note":"桌面和 390×844 触屏模拟画线后，粉色曲线与音符出现。未测真机。","note_en":"Drawing on desktop and in 390 × 844 touch emulation produced a pink curve and notes. No physical phone tested."},"media":{"poster":{"src":"/media/draw-one-line-960.webp","base":"draw-one-line","width":1440,"height":900,"alt":{"zh":"深色音阶线上，粉色波浪穿过一串白色音符。","en":"A pink wave with white notes crosses a dark pitch grid."}},"provenance":{"source_url":"https://transitionlevel.aero/draw-one-line/","captured_at":"2026-12-12","method":"desktop_browser_capture","note":"Captured during independent desktop interaction with the original site. Resized for preview."}},"access":{"login":"none","pricing":"free","language_codes":["en"]},"device_support":{"desktop":"tested_supported","mobile":"tested_supported"},"editorial":{"status":"published","featured_order":2.292},"added_at":"2026-12-12"},
   {"id":"ketsuro","slug":"ketsuro","tags":["drawing","one-line"],"type":"art","primary_category":"creative","subcategory":"creative-shaders","title_original":"Ketsuro","demo_url":"https://dotty-little-studio.github.io/ketsuro/","creator":{"name":"Dotty (dotty-little-studio)","profile_url":"https://github.com/dotty-little-studio"},"locales":{"zh":{"title":"结露 · Ketsuro","summary":"用指尖擦过冰饮杯壁，在琥珀色的水雾上留下一道弯曲的痕迹。","action":"沿杯壁缓慢画一条波浪线，松开后观察水珠从哪里滑下来。","why":"明亮的冰块和细密的雾珠衬出手指擦过的暗纹，画布就是一只冰凉的玻璃杯。","limit":"实时渲染依赖图形性能，低性能设备上可能较慢。未测试录制功能。"},"en":{"title":"Ketsuro","summary":"Wipe a path through the condensation on a glass of iced tea.","action":"Trace a slow wave across the glass. Lift your finger and follow the drops that start to slide.","why":"Backlit ice and tiny beads of moisture make each dark stroke stand out against the amber glass.","limit":"Real-time graphics can be slow on less powerful devices. Recording was not tested."}},"ai_provenance":{"status":"author_claimed","usage":"coding","tools":["GPT Image 2","GPT-6.2 Astra","Claude Code"],"evidence_url":"https://github.com/dotty-little-studio/ketsuro/blob/9bb41c63a4eac8e104e0d24c6b281ccc2212dae7/README.md","description":{"zh":"作者说明概念图由 GPT Image 2 绘制，GPT-6.2 Astra 编程，Claude Code 用于指导与审查。","en":"Dotty credits GPT Image 2 for concept art, GPT-6.2 Astra for code and Claude Code for direction and review."}},"sources":[{"url":"https://github.com/dotty-little-studio/ketsuro/blob/9bb41c63a4eac8e104e0d24c6b281ccc2212dae7/README.md"},{"url":"https://github.com/dotty-little-studio/ketsuro"}],"verification":{"level":"interaction_tested","availability":"available","last_checked_at":"2026-12-12","note":"桌面与 390×844 触屏模拟均在杯壁上擦出连续波纹。未测真机。","note_en":"A wavy swipe cleared a continuous trail on desktop and in 390 × 844 touch emulation. No physical phone tested."},"media":{"poster":{"src":"/media/ketsuro-960.webp","base":"ketsuro","width":1440,"height":900,"alt":{"zh":"琥珀色玻璃杯上有一条刚擦出的波浪线，四周布满水滴。","en":"A freshly wiped trail curves through droplets on an amber glass."}},"provenance":{"source_url":"https://dotty-little-studio.github.io/ketsuro/","captured_at":"2026-12-12","method":"desktop_browser_capture","note":"Captured during independent desktop interaction with the original site. Resized for preview."}},"access":{"login":"none","pricing":"free","language_codes":["en"]},"device_support":{"desktop":"tested_supported","mobile":"tested_supported"},"editorial":{"status":"published","featured_order":2.293},"added_at":"2026-12-12"},
   {"id":"hopbook","slug":"hopbook","tags":["drawing","one-line"],"type":"apps","primary_category":"creative","subcategory":"creative-creative-coding","title_original":"Hopbook","demo_url":"https://waywardskylark.github.io/hopbook/","creator":{"name":"WaywardSkylark","profile_url":"https://github.com/WaywardSkylark"},"locales":{"zh":{"title":"Hopbook 翻页画本","summary":"画一张笑脸，复制一页再添几道光，让太阳一闪一闪。","action":"选 New book → Classic，画好第一帧，点 Copy page，再修改第二帧并按 Play。","why":"每一页只需改动几笔。两张几乎相同的画交替出现，就能让静止的图案动起来。","limit":"推荐桌面浏览器。画本保存在当前浏览器内，重要作品请用原站的备份功能保存。"},"en":{"title":"Hopbook","summary":"Sketch a smiling face, copy the page and add rays to make a blinking sun.","action":"Choose New book → Classic. Draw the first frame, select Copy page, change a few strokes and press Play.","why":"Two nearly identical drawings are enough for a loop. The page thumbnails let you compare each change as you draw.","limit":"Desktop recommended. Books live in this browser, so use the built-in backup option to keep a copy."}},"ai_provenance":{"status":"author_claimed","usage":"coding","tools":["Claude Fable 5.2","DeepSeek V4.1 Flash"],"evidence_url":"https://github.com/WaywardSkylark/hopbook","description":{"zh":"作者在 GitHub 仓库简介中注明使用了 Claude Fable 5.2 和 DeepSeek V4.1 Flash。","en":"The GitHub project description credits Claude Fable 5.2 and DeepSeek V4.1 Flash."}},"sources":[{"url":"https://github.com/WaywardSkylark/hopbook/blob/c7f4aeb387ae04506657d9e04a94b83e53984703/README.md"},{"url":"https://github.com/WaywardSkylark/hopbook"}],"verification":{"level":"interaction_tested","availability":"available","last_checked_at":"2026-12-12","note":"桌面画图、复制到第 2 页并播放成功。早期触屏测试只确认了绘图，复测时已能复制页面并启动播放。","note_en":"Desktop drawing, copying to page two and playback worked. The first touch check confirmed drawing. A follow-up also confirmed copying a page and starting playback."},"media":{"poster":{"src":"/media/hopbook-960.webp","base":"hopbook","width":1440,"height":900,"alt":{"zh":"绿色翻页画本里画着太阳笑脸，下方是两帧缩略图。","en":"A smiling sun on a green flipbook editor with two frame thumbnails."}},"provenance":{"source_url":"https://waywardskylark.github.io/hopbook/","captured_at":"2026-12-12","method":"desktop_browser_capture","note":"Captured during independent desktop interaction with the original site. Resized for preview."}},"access":{"login":"none","pricing":"free","language_codes":["en"]},"device_support":{"desktop":"tested_supported","mobile":"unknown"},"editorial":{"status":"published","featured_order":2.294},"added_at":"2026-12-12"},
@@ -897,8 +897,8 @@
     "verification": {
       "level": "page_rendered",
       "last_checked_at": "2026-11-11",
-      "note": "已在桌面浏览器打开作品并捕获实际画面；完整交互及手机尚未核验。",
-      "note_en": "The original experience was rendered and captured in a desktop browser; the full interaction and mobile have not been verified."
+      "note": "已在桌面浏览器中打开并截图。手机真机未测。",
+      "note_en": "We captured the page in a desktop browser. We did not test a physical phone."
     },
     "editorial": {
       "status": "published",
@@ -3924,14 +3924,14 @@
     "locales": {
       "zh": {
         "title": "ER-6：火星车地形探索",
-        "summary": "切换地形并驾驶六轮探测车，观察轮组和行驶状态的变化。",
+        "summary": "在 Dilum Sanjaya 的 ER-6 网页模拟器中驾驶六轮探测车翻越虚拟沙丘，切换 X-Ray 透视模式观察轮组如何适应起伏的地形。",
         "action": "选择 Dunes 试试沙丘，打开 X-Ray 查看结构；关闭 Autonomous 后可用 W 驾驶。",
         "why": "把探测车的行走机构和不同地表放在同一个可操作的模型中。",
         "limit": "仅测试了沙丘、透视和短距离手动驾驶；其他地形与手机体验未知。"
       },
       "en": {
         "title": "ER-6 Terrain Explorer",
-        "summary": "Switch terrain and drive a six-wheeled rover while observing its wheels and motion.",
+        "summary": "Drive a six-wheel rover over virtual dunes in Dilum Sanjaya’s ER-6 browser simulator. Switch to X-Ray to see how the wheels move over uneven ground.",
         "action": "Choose Dunes, try X-Ray to inspect the structure, then turn off Autonomous and drive with W.",
         "why": "A rover’s suspension and different surfaces come together in one interactive model.",
         "limit": "Only dunes, X-Ray and a short manual drive were tested; other terrain and mobile are unverified."
@@ -3990,7 +3990,8 @@
         "captured_at": "2026-11-12",
         "method": "independent_desktop_browser_capture"
       }
-    }
+    },
+    "seo": {"en": {"title": "ER-6 Terrain Explorer – 6-Wheel Rover Simulator | Freemy", "description": "Drive a six-wheel rover over virtual dunes in Dilum Sanjaya’s ER-6 browser simulator. Switch to X-Ray to see how the wheels move over uneven ground.", "updated_at": "2026-12-26"}, "zh": {"title": "ER-6 六轮探测车模拟器 · 沙丘驾驶与透视模式｜Freemy", "description": "在 Dilum Sanjaya 的 ER-6 网页模拟器中驾驶六轮探测车翻越虚拟沙丘，切换 X-Ray 透视模式观察轮组如何适应起伏的地形。", "updated_at": "2026-12-26"}}
   },
   {
     "id": "robolabs",
@@ -4597,8 +4598,8 @@
     "verification": {
       "level": "interaction_tested",
       "last_checked_at": "2026-11-12",
-      "note": "Grok 在云端桌面点击北大西洋释放虚拟染料并观察尾迹；本机确认原站响应，其他图层与手机未测。",
-      "note_en": "Grok clicked the North Atlantic to release virtual dye and watched its trail in a desktop browser. The site responded locally; other layers and mobile were not tested."
+      "note": "Grok 在云端桌面点击北大西洋释放虚拟染料并观察尾迹；本机确认原站响应，其他图层与手机真机未测。",
+      "note_en": "Grok clicked the North Atlantic to release virtual dye and watched its trail in a desktop browser. The site responded locally; other layers and physical phones were not tested."
     },
     "slug": "ocean-currents",
     "media": {
@@ -5784,14 +5785,14 @@
         "summary": "在现有字体上探索字形，并查看对应的贝塞尔曲线节点。",
         "action": "在字母矩阵中选择 B，观察画布中的字形和节点随之变化。",
         "why": "笔刷画布与矢量节点并排显示，适合观察字体轮廓和装饰笔画。",
-        "limit": "仅测试桌面字母切换；绘制、导出与手机体验未完整核验。使用导出字形时请留意所选字体的许可。"
+        "limit": "仅测试桌面字母切换；绘制、导出与手机真机体验未完整核验。使用导出字形时请留意所选字体的许可。"
       },
       "en": {
         "title": "Bezier Type",
         "summary": "Explore letterforms and inspect their Bézier curve nodes side by side.",
         "action": "Select B in the letter grid and watch the glyph and node view update.",
         "why": "A brush canvas and vector-node view sit together for exploring type outlines and flourishes.",
-        "limit": "Only letter switching was tested on desktop; drawing, export and mobile were not fully checked. Check the selected font’s license when using exported outlines."
+        "limit": "We tested letter switching on desktop; drawing, export and physical phones were not fully checked. Check the selected font’s license when using exported outlines."
       }
     },
     "ai_provenance": {
@@ -5813,8 +5814,8 @@
       "level": "interaction_tested",
       "availability": "available",
       "last_checked_at": "2026-11-17",
-      "note": "本机桌面 Chrome 点击字母 B，左右画布从 A 切换为 B，节点面板更新为 26 个节点；未测试导出、完整绘制或手机。",
-      "note_en": "In local desktop Chrome, selecting B changed both canvases from A to B and updated the panel to 26 nodes. Export, complete drawing and mobile were not tested."
+      "note": "本机桌面 Chrome 点击字母 B，左右画布从 A 切换为 B，节点面板更新为 26 个节点；未测试导出、完整绘制或手机真机。",
+      "note_en": "In local desktop Chrome, selecting B changed both canvases from A to B and updated the panel to 26 nodes. Export, complete drawing and physical phones were not tested."
     },
     "media": {
       "poster": {
@@ -5950,14 +5951,14 @@
         "summary": "把 GitHub 贡献方格或自己绘制的图案，转换成可播放的音乐。",
         "action": "先用示例方格点击 Play the year，观察播放进度；也可以尝试绘制自己的图案。",
         "why": "每周一小节、行对应音高，网格的深浅成为音乐的组织方式。",
-        "limit": "仅测试桌面示例的播放状态，未实际听测音频；GitHub 数据导入、录制与手机体验未测。"
+        "limit": "仅测试桌面示例的播放状态，未实际听测音频；GitHub 数据导入、录制与手机真机体验未测。"
       },
       "en": {
         "title": "Contrib Suite",
         "summary": "Turn a GitHub contribution grid or a pattern you draw into a playable piece.",
         "action": "Press “Play the year” on the sample grid and follow its progress; you can also try drawing a pattern.",
         "why": "Weeks become bars and rows become pitches, giving the grid a musical structure.",
-        "limit": "Only playback state on the desktop sample was checked; audio was not audibly verified. GitHub data import, recording and mobile were not tested."
+        "limit": "Only playback state on the desktop sample was checked; audio was not audibly verified. GitHub data import, recording and physical phones were not tested."
       }
     },
     "ai_provenance": {
@@ -5979,8 +5980,8 @@
       "level": "interaction_tested",
       "availability": "available",
       "last_checked_at": "2026-11-17",
-      "note": "本机桌面 Chrome 点击 Play the year 后按钮变为 Stop，进度前进至第 2 小节；未听测音频，数据导入、录制与手机未测。",
-      "note_en": "In local desktop Chrome, Play the year changed to Stop and progress reached bar 2. Audio, data import, recording and mobile were not verified."
+      "note": "本机桌面 Chrome 点击 Play the year 后按钮变为 Stop，进度前进至第 2 小节；未听测音频，数据导入、录制与手机真机未测。",
+      "note_en": "In local desktop Chrome, Play the year changed to Stop and progress reached bar 2. Audio, data import, recording and physical phones were not verified."
     },
     "media": {
       "poster": {
@@ -6034,14 +6035,14 @@
         "summary": "跟着魔法伙伴读分级英语故事，在学习地图上逐步探索。",
         "action": "选择“直接开始，一起学英语”，再点击“开始第一个故事”，进入《魔法苹果》阅读页。",
         "why": "故事、学习地图与练习被组织成适合循序探索的英语启蒙旅程。",
-        "limit": "原站界面以中文为主；本次只测试进入学习地图和第一篇故事，朗读声音、跟读录音、练习及移动端未测。"
+        "limit": "原站界面以中文为主；本次只测试进入学习地图和第一篇故事，朗读声音、跟读录音、练习及手机真机未测。"
       },
       "en": {
         "title": "Magic English Buddy",
         "summary": "Read graded English stories with a magical companion and explore a learning map.",
         "action": "Choose “直接开始，一起学英语”, then “开始第一个故事” to open The Magic Apple.",
         "why": "Stories, a learning map and exercises make a playful introduction to English.",
-        "limit": "The original interface is primarily Chinese. We opened the learning map and first story on desktop; audio, recording, exercises and mobile were not tested."
+        "limit": "The original interface is primarily Chinese. We opened the learning map and first story on desktop; audio, recording, exercises and physical phones were not tested."
       }
     },
     "ai_provenance": {
@@ -6068,8 +6069,8 @@
       "level": "interaction_tested",
       "availability": "available",
       "last_checked_at": "2026-11-17",
-      "note": "本机桌面 Chrome 无账号直接进入学习地图，并打开第一篇《魔法苹果》；未听测声音，录音、练习和手机未测。",
-      "note_en": "Local desktop Chrome entered the learning map without an account and opened The Magic Apple. Audio, recording, exercises and mobile were not tested."
+      "note": "本机桌面 Chrome 无账号直接进入学习地图，并打开第一篇《魔法苹果》；未听测声音，录音、练习和手机真机未测。",
+      "note_en": "Local desktop Chrome entered the learning map without an account and opened The Magic Apple. Audio, recording, exercises and physical phones were not tested."
     },
     "media": {
       "poster": {
@@ -6644,14 +6645,14 @@
         "summary": "选择一张小小的圣诞卡，打开后查看卡片里的祝福。",
         "action": "点击底部的卡片缩略图切换款式，再点击卡片打开。",
         "why": "纸张、手绘插画和翻开的动作组成一组安静的节日小场景。",
-        "limit": "需要能运行 WebGL 的浏览器；仅在桌面测试切换并打开卡片，声音和手机未测。"
+        "limit": "需要能运行 WebGL 的浏览器；仅在桌面测试切换并打开卡片，声音和手机真机未测。"
       },
       "en": {
         "title": "Interactive Christmas Cards",
         "summary": "Choose a small Christmas card and open it to reveal a message.",
         "action": "Select a thumbnail along the bottom, then click the card to open it.",
         "why": "Paper textures, hand-drawn illustrations and a folding motion create small festive scenes.",
-        "limit": "A browser capable of WebGL is needed. Only switching and opening a card on desktop were tested; audio and mobile were not."
+        "limit": "A browser capable of WebGL is needed. We tested switching and opening a card on desktop; audio and physical phones were not."
       }
     },
     "ai_provenance": {
@@ -6675,8 +6676,8 @@
       "level": "interaction_tested",
       "availability": "available",
       "last_checked_at": "2026-11-17",
-      "note": "本机桌面 Chrome 成功渲染卡片，选择第二个缩略图后点击卡片，画面显示其内部祝福；声音和手机未测。",
-      "note_en": "Local desktop Chrome rendered the cards; selecting the second thumbnail and clicking the card revealed its inside message. Audio and mobile were not tested."
+      "note": "本机桌面 Chrome 成功渲染卡片，选择第二个缩略图后点击卡片，画面显示其内部祝福；声音和手机真机未测。",
+      "note_en": "Local desktop Chrome rendered the cards; selecting the second thumbnail and clicking the card revealed its inside message. Audio and physical phones were not tested."
     },
     "media": {
       "poster": {
@@ -6813,17 +6814,17 @@
     "locales": {
       "zh": {
         "title": "RoverKit：机器人小车装配指南",
-        "summary": "通过分步图解查看机器人小车的零件、装配与代码。",
+        "summary": "RoverKit 是 Dilum Sanjaya 制作的免费机器人小车装配图解。打开网页工作台就能看零件清单和电机步骤，无需登录。",
         "action": "在工作台点击 Next: Motors，从零件清单进入电机和车轮步骤。",
         "why": "可视化零件与分步说明把一辆小车的组成放在同一处浏览。",
-        "limit": "仅测试桌面从零件进入电机步骤；模拟驾驶、连接真实硬件和手机未测。实物制作需要另行核验电路与器材说明。"
+        "limit": "已在桌面与触屏模拟中验证前两个步骤。未测试驾驶、实物连接或手机真机。"
       },
       "en": {
         "title": "RoverKit",
-        "summary": "Explore the parts, assembly and code of a robot car through a step-by-step guide.",
+        "summary": "RoverKit is a free, step-by-step robot car assembly guide by Dilum Sanjaya. Browse the illustrated parts list and motor checklist without signing in.",
         "action": "In the workbench, choose Next: Motors to move from the parts list to the motors and wheels step.",
         "why": "Visual parts and staged instructions put a rover’s components in one browsable workspace.",
-        "limit": "Only the desktop transition from parts to motors was tested; simulated driving, real-hardware connection and mobile were not. Verify circuits and equipment separately before building anything physical."
+        "limit": "We checked the first two steps on desktop and in touch emulation. Driving, hardware connections and physical phones were not tested."
       }
     },
     "ai_provenance": {
@@ -6847,8 +6848,8 @@
       "level": "interaction_tested",
       "availability": "available",
       "last_checked_at": "2026-11-18",
-      "note": "本机桌面 Chrome 点击 Next: Motors 后，页面从 Step 1 切换至 Step 2 · Motors & wheels；模拟器、真实硬件及手机未测。",
-      "note_en": "In local desktop Chrome, Next: Motors moved the page from step one to step two, Motors & wheels. The simulator, real hardware and mobile were not tested."
+      "note": "本机桌面 Chrome 点击 Next: Motors 后，页面从 Step 1 切换至 Step 2 · Motors & wheels；模拟器、真实硬件及手机真机未测。",
+      "note_en": "In local desktop Chrome, Next: Motors moved the page from step one to step two, Motors & wheels. The simulator, real hardware and physical phones were not tested."
     },
     "media": {
       "poster": {
@@ -6882,7 +6883,8 @@
       "status": "published",
       "featured_order": 2.262
     },
-    "added_at": "2026-11-18"
+    "added_at": "2026-11-18",
+    "seo": {"en": {"title": "RoverKit – Interactive Robot Car Assembly Guide | Freemy", "description": "RoverKit is a free, step-by-step robot car assembly guide by Dilum Sanjaya. Browse the illustrated parts list and motor checklist without signing in.", "updated_at": "2026-12-26"}, "zh": {"title": "RoverKit 机器人小车装配图解与零件清单｜Freemy", "description": "RoverKit 是 Dilum Sanjaya 制作的免费机器人小车装配图解。打开网页工作台就能看零件清单和电机步骤，无需登录。", "updated_at": "2026-12-26"}}
   },
   {
     "id": "mxene-in-3d",
@@ -7104,8 +7106,8 @@
       "level": "interaction_tested",
       "availability": "available",
       "last_checked_at": "2026-11-18",
-      "note": "本机桌面 Chrome 点击 Hexagonal plate 后，天气条件由 −15.0°C、过饱和度 0.30 变为 −2.0°C、0.05，雪晶变成六角片；其他功能及手机未测。",
-      "note_en": "In local desktop Chrome, choosing Hexagonal plate changed the displayed conditions from −15.0°C and 0.30 supersaturation to −2.0°C and 0.05, and the crystal became a hexagonal plate. Other features and mobile were not tested."
+      "note": "本机桌面 Chrome 点击 Hexagonal plate 后，天气条件由 −15.0°C、过饱和度 0.30 变为 −2.0°C、0.05，雪晶变成六角片；其他功能及手机真机未测。",
+      "note_en": "In local desktop Chrome, choosing Hexagonal plate changed the displayed conditions from −15.0°C and 0.30 supersaturation to −2.0°C and 0.05, and the crystal became a hexagonal plate. Other features and physical phones were not tested."
     },
     "media": {
       "poster": {
@@ -7159,14 +7161,14 @@
         "summary": "在一个立体房间里探索谱表、音符与左右声像的关系。",
         "action": "点击 Play，观察谱表上移动的播放头；也可以试着拖动音符。",
         "why": "作者把谱表放进空间，让音符的位置成为探索声音布局的方式。",
-        "limit": "仅测试桌面 Play 按钮和画面变化；声音、拖动交互及手机未独立核验。"
+        "limit": "仅测试桌面 Play 按钮和画面变化；声音、拖动交互及手机真机未独立核验。"
       },
       "en": {
         "title": "Stave Room",
         "summary": "Explore a stave, notes and stereo position in a three-dimensional room.",
         "action": "Choose Play to watch the playhead move across the stave; you can also try dragging a note.",
         "why": "The creator places a stave in space so the position of a note becomes a way to explore sound placement.",
-        "limit": "Only the desktop Play button and visual response were tested; audio, dragging and mobile were not independently verified."
+        "limit": "Only the desktop Play button and visual response were tested; audio, dragging and physical phones were not independently verified."
       }
     },
     "ai_provenance": {
@@ -7190,8 +7192,8 @@
       "level": "interaction_tested",
       "availability": "available",
       "last_checked_at": "2026-11-18",
-      "note": "本机桌面 Chrome 点击 Play 后按钮变为 Stop，谱表中出现蓝色播放头；声音、拖动及手机未独立核验。",
-      "note_en": "In local desktop Chrome, Play changed to Stop and a blue playhead appeared on the stave. Audio, dragging and mobile were not independently verified."
+      "note": "本机桌面 Chrome 点击 Play 后按钮变为 Stop，谱表中出现蓝色播放头；声音、拖动及手机真机未独立核验。",
+      "note_en": "In local desktop Chrome, Play changed to Stop and a blue playhead appeared on the stave. Audio, dragging and physical phones were not independently verified."
     },
     "media": {
       "poster": {
@@ -8950,14 +8952,14 @@
         "summary": "把开关、滑块和按钮变成可以操作的弹珠机零件。",
         "action": "点击开关，观察钢珠滚动和灯光变化。",
         "why": "复古机件和球体动画让常见控件变成可玩的微交互。",
-        "limit": "本机桌面测试了开关；其他控件、声音和手机未完整测试。"
+        "limit": "本机桌面测试了开关；其他控件、声音和手机真机未完整测试。"
       },
       "en": {
         "title": "Pinball UI",
         "summary": "Explore switches, sliders and buttons built as pinball parts.",
         "action": "Click the toggle and watch its steel ball move and lamp change.",
         "why": "Retro machine parts and ball animation turn everyday controls into playful interactions.",
-        "limit": "A local desktop check tested the toggle; other controls, audio and mobile were not fully tested."
+        "limit": "A local desktop check tested the toggle; other controls, audio and physical phones were not fully tested."
       }
     },
     "ai_provenance": {
@@ -8985,8 +8987,8 @@
       "level": "interaction_tested",
       "availability": "available",
       "last_checked_at": "2026-11-20",
-      "note": "本机桌面点击开关，钢珠从左侧移动到右侧；其他控件、声音与手机未完整测试。",
-      "note_en": "A local desktop check clicked the toggle and the ball moved from left to right; other controls, audio and mobile were not fully tested."
+      "note": "本机桌面点击开关，钢珠从左侧移动到右侧；其他控件、声音与手机真机未完整测试。",
+      "note_en": "A local desktop check clicked the toggle and the ball moved from left to right; other controls, audio and physical phones were not fully tested."
     },
     "media": {
       "poster": {
@@ -9484,14 +9486,14 @@
         "summary": "操纵日地月三维示意图，观察月相与照亮比例。",
         "action": "拖动底部 Moon Position 滑块，观察从新月到满月的变化。",
         "why": "将相对位置、轨道与观测到的月相联系起来。",
-        "limit": "Grok 实测月相滑块；未验证测验全程、声音及手机。"
+        "limit": "Grok 实测月相滑块；未验证测验全程、声音及手机真机。"
       },
       "en": {
         "title": "Moon Phases Explorer",
         "summary": "Explore how the positions of Sun, Earth and Moon change the phase and illuminated fraction.",
         "action": "Drag the Moon Position slider and observe the change from new to full moon.",
         "why": "Connect relative positions and orbits with the observed lunar phase.",
-        "limit": "Grok tested the phase slider; the full quiz, audio and mobile remain untested."
+        "limit": "Grok tested the phase slider; the full quiz, audio and physical phones remain untested."
       }
     },
     "ai_provenance": {
@@ -9742,17 +9744,17 @@
     "locales": {
       "zh": {
         "title": "折叠地图集：纸艺立体故事书",
-        "summary": "翻开一本可以在浏览器中探索的三维纸艺故事书。",
-        "action": "点击右下角的翻页箭头，观察立体场景随章节改变；尝试书中的互动提示。",
+        "summary": "《折叠地图集》是 John Lindquist 制作的三维立体故事书。跟着小狐狸从灯笼门走到纸桥，直接在浏览器里免费翻页，无需登录。",
+        "action": "在 The Lantern Gate（01/05）点右下角箭头，翻到 The Ribbon Bridge（02/05），看看桥下出现的河流。",
         "why": "纸艺插图、小狐狸角色与可翻动的立体书结合成故事空间。",
-        "limit": "Grok 已实测从第一章翻到第二章；其他章节、谜题、声音与手机未测。"
+        "limit": "已在桌面和触屏模拟中验证从第一章翻到第二章。后续章节、谜题、音效和手机真机未测。"
       },
       "en": {
         "title": "The Folded Atlas",
-        "summary": "Explore a 3D papercraft storybook in your browser.",
-        "action": "Use the bottom-right chapter arrows to turn the page and observe each new scene; try the on-page prompts.",
+        "summary": "The Folded Atlas is a free 3D pop-up book by John Lindquist. Follow a fox from a lantern gate to a paper bridge in your browser, with no sign-in.",
+        "action": "Use the bottom-right arrow on The Lantern Gate (01/05). The page folds over to The Ribbon Bridge (02/05). Look for the river under the bridge.",
         "why": "Papercraft illustrations, a fox character and animated page turns create an explorable story space.",
-        "limit": "Grok tested the first-to-second chapter turn; other chapters, puzzles, audio and mobile were not tested."
+        "limit": "The first page turn was checked on desktop and with simulated touch. Later chapters, puzzles, audio and physical phones were not tested."
       }
     },
     "ai_provenance": {
@@ -9812,7 +9814,8 @@
       "status": "published",
       "featured_order": 2.299
     },
-    "added_at": "2026-11-21"
+    "added_at": "2026-11-21",
+    "seo": {"en": {"title": "The Folded Atlas – Interactive 3D Pop-Up Book | Freemy", "description": "The Folded Atlas is a free 3D pop-up book by John Lindquist. Follow a fox from a lantern gate to a paper bridge in your browser, with no sign-in.", "updated_at": "2026-12-26"}, "zh": {"title": "折叠地图集 The Folded Atlas · 在线互动立体书｜Freemy", "description": "《折叠地图集》是 John Lindquist 制作的三维立体故事书。跟着小狐狸从灯笼门走到纸桥，直接在浏览器里免费翻页，无需登录。", "updated_at": "2026-12-26"}}
   },
   {
     "id": "drift-neon-survival",
@@ -9919,14 +9922,14 @@
         "summary": "在具有硬件外观的鼓机上编排16步节奏。",
         "action": "点击网格中的节拍按钮，观察音轨的激活状态；尝试播放与节奏旋钮。",
         "why": "将音乐编辑界面设计成触感十足的电子乐器。",
-        "limit": "Grok 已测试节拍网格切换；未独立验证声音、MP3导出及手机。"
+        "limit": "Grok 已测试节拍网格切换；未独立验证声音、MP3导出及手机真机。"
       },
       "en": {
         "title": "DRUM003",
         "summary": "Arrange 16-step rhythms on a hardware-inspired browser drum machine.",
         "action": "Select a grid step and observe its active state; try the play control and tempo dial.",
         "why": "A tactile electronic-instrument design makes the sequencer itself a creative interaction.",
-        "limit": "Grok tested toggling a sequencer step; audio, MP3 export and mobile were not independently verified."
+        "limit": "Grok tested toggling a sequencer step; audio, MP3 export and physical phones were not independently verified."
       }
     },
     "ai_provenance": {
@@ -10813,14 +10816,14 @@
         "summary": "探索以 p5.js 代码绘制的武汉长卷，回放从矾绢到题跋的十道工序。",
         "action": "拖动进度条或聚焦后按 Home / End 查看不同阶段；可拖动画面或缩略图卷动。",
         "why": "传统手卷的分层绘制过程结合智能体编程与独立视觉评审，让作品的构建过程本身可被体验。",
-        "limit": "桌面实测进度从 100% 回到 0% 再复原，工序标签改变；这是既有作品的浏览与回放，并非在线生成新图。页面为中文；录制、音频和手机未测。"
+        "limit": "桌面实测进度从 100% 回到 0% 再复原，工序标签改变；这是既有作品的浏览与回放，并非在线生成新图。页面为中文；录制、音频和手机真机未测。"
       },
       "en": {
         "title": "ALIGN: Qingming in Wuhan",
         "summary": "Explore a programmatically drawn handscroll of Wuhan and replay its ten stages, from silk preparation to the final inscriptions.",
         "action": "Drag the progress slider or focus it and press Home / End to see distinct stages; drag the image or overview to pan.",
         "why": "A traditional handscroll becomes an explorable account of agent-coded art and iterative visual critique.",
-        "limit": "Desktop testing moved progress from 100% to 0% and back, changing the stage label. This is a replay of a prebuilt work, not an online generator. The interface is Chinese; recording, audio and mobile were not tested."
+        "limit": "Desktop testing moved progress from 100% to 0% and back, changing the stage label. This is a replay of a prebuilt work, not an online generator. The interface is Chinese; recording, audio and physical phones were not tested."
       }
     },
     "ai_provenance": {
@@ -11735,14 +11738,14 @@
         "summary": "在夜空中漂浮的数字灯笼里，找出加起来等于目标数的组合。",
         "action": "点击 Start 开始，选择数字灯笼；先尝试凑出目标 10。",
         "why": "把心算变成轻量的浏览器小游戏，作者还公开了开发任务卡和使用的提示词。",
-        "limit": "本机桌面实测启动及点击选择（灯笼高亮），未验证得分、后续关卡、主题或手机。"
+        "limit": "本机桌面实测启动及点击选择（灯笼高亮），未验证得分、后续关卡、主题或手机真机。"
       },
       "en": {
         "title": "Lantern Sums",
         "summary": "Find combinations of numbered paper lanterns drifting through the night sky that add up to the target.",
         "action": "Press Start and choose numbered lanterns, beginning with the target of 10.",
         "why": "A lightweight arithmetic game with the creator’s development cards and prompts available to read.",
-        "limit": "Desktop testing verified starting the game and selecting a highlighted lantern; scoring, later levels, themes and mobile remain unverified."
+        "limit": "Desktop testing verified starting the game and selecting a highlighted lantern; scoring, later levels, themes and physical phones remain unverified."
       }
     },
     "ai_provenance": {
@@ -12682,14 +12685,14 @@
         "summary": "从历史音乐理论出发，用浏览器实验对比弦的张力、频率与音程，探索故事和可测量现象。",
         "action": "在第一站选择 Galilei’s result: 4:1 weight，观察第二根弦的频率与音程读数。",
         "why": "把历史观点变成可操作、可比较的声学学习体验。",
-        "limit": "桌面实测第一站张力和读数；未实际听测声音、其余九站、手机或所有历史解释。原站页面为英文，不需登录即可尝试。"
+        "limit": "桌面实测第一站张力和读数；未实际听测声音、其余九站、手机真机或所有历史解释。原站页面为英文，不需登录即可尝试。"
       },
       "en": {
         "title": "The Sound Laboratory",
         "summary": "Explore historical musical theories through browser experiments on string tension, frequency and intervals.",
         "action": "At the first station, choose Galilei’s result: 4:1 weight and watch the second string frequency and interval readouts.",
         "why": "Historical claims become interactive comparisons rather than only text to read.",
-        "limit": "Desktop testing covered the first station’s tension and readouts; sound playback, the other nine stations, mobile and all historical interpretations were not fully tested. The article is English and the tested station does not require sign-in."
+        "limit": "Desktop testing covered the first station’s tension and readouts; sound playback, the other nine stations, physical phones and all historical interpretations were not fully tested. The article is English and the tested station does not require sign-in."
       }
     },
     "ai_provenance": {
@@ -12979,14 +12982,14 @@
         "summary": "一张怀旧纸质街道地图在三维木桌上展开。利用折痕探索这座虚构河畔城市及它失落的路线。",
         "action": "点击 Open the map 展开地图，再尝试折叠、翻面与调整光照，寻找藏在纸面中的线索。",
         "why": "把程序生成的街道、纸张折叠规则、光影和解谜结合成独特的数字纸艺。",
-        "limit": "桌面 WebGL 实测从折叠封面展开为完整地图，本机未验证解谜通关、逐次折叠、声音或手机。加载需要少许等待，依赖网络和 WebGL。"
+        "limit": "桌面 WebGL 实测从折叠封面展开为完整地图，本机未验证解谜通关、逐次折叠、声音或手机真机。加载需要少许等待，依赖网络和 WebGL。"
       },
       "en": {
         "title": "Merrow Pocket Plan",
         "summary": "Unfold a vintage-looking paper street map of an imaginary riverside city on a 3D wooden desk. Explore its creases to find a forgotten walk.",
         "action": "Select Open the map to unfold the plan, then try folding, turning it over or changing the lighting as you look for clues.",
         "why": "Procedural streets, paper-folding rules, light and puzzle design make an unusually tactile digital artifact.",
-        "limit": "Desktop WebGL testing opened the folded cover into the full map. Individual folds, puzzle completion, audio and mobile were not verified. Loading takes a little time and requires network access and WebGL."
+        "limit": "Desktop WebGL testing opened the folded cover into the full map. Individual folds, puzzle completion, audio and physical phones were not verified. Loading takes a little time and requires network access and WebGL."
       }
     },
     "ai_provenance": {
@@ -13075,14 +13078,14 @@
         "summary": "穿过可爱的三维花园格子，帮助小虫找到长度正好合适的洞穴。",
         "action": "打开第一关 First wiggle，用方向键或滑动移动一格；观察步数和小虫长度。",
         "why": "将简单的格子路线、长度限制与花园场景结合，形成轻松的回合制益智体验。",
-        "limit": "本机实测进入第一关、关闭教程并移动一步，步数0→1，未完成关卡；随机关卡、联机分享、声音及移动端未全面测试。"
+        "limit": "本机实测进入第一关、关闭教程并移动一步，步数0→1，未完成关卡；随机关卡、联机分享、声音及手机真机未全面测试。"
       },
       "en": {
         "title": "Squirm",
         "summary": "Guide a cheerful little worm across garden tiles and towards a burrow matching its length.",
         "action": "Open First wiggle, then use the arrow keys or swipe to move a tile; watch the move counter and length.",
         "why": "Simple grid paths and length constraints become a cozy turn-based puzzle in a bright garden.",
-        "limit": "Local testing entered the first patch, dismissed the tutorial and moved once (0 to 1 move). Level completion, generated patches, race sharing, audio and mobile were not verified."
+        "limit": "Local testing entered the first patch, dismissed the tutorial and moved once (0 to 1 move). Level completion, generated patches, race sharing, audio and physical phones were not verified."
       }
     },
     "ai_provenance": {
@@ -13174,14 +13177,14 @@
         "summary": "可直接编辑经纬交织图案和色彩，并把图案转化为能够观察正反面的三维织物。",
         "action": "打开页面中的 3D cloth，再选择 Show back，观察纱线如何交织与反面纹样。",
         "why": "将纺织设计图与立体可视化连接，帮助理解图案如何由纱线形成。",
-        "limit": "本机实测默认32×32织物的三维预览及正反面切换。未验证导出、真实织机适用性、其他织法和移动端。无需账户即可使用所测功能。"
+        "limit": "本机实测默认32×32织物的三维预览及正反面切换。未验证导出、真实织机适用性、其他织法和手机真机。无需账户即可使用所测功能。"
       },
       "en": {
         "title": "Weave Patterner",
         "summary": "Design woven patterns and colors in a browser, then inspect the front and reverse of a live 3D cloth preview.",
         "action": "Open 3D cloth and select Show back to inspect how the threads intertwine and the pattern looks from the other side.",
         "why": "The connection between a weaving draft and a rendered cloth makes textile structure tangible.",
-        "limit": "Local testing covered the default 32×32 cloth preview and flipping to the reverse side. Export, real loom compatibility, other weave structures and mobile were not tested. No account was required for the tested experience."
+        "limit": "Local testing covered the default 32×32 cloth preview and flipping to the reverse side. Export, real loom compatibility, other weave structures and physical phones were not tested. No account was required for the tested experience."
       }
     },
     "ai_provenance": {
