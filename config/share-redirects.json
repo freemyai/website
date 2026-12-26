@@ -350,6 +350,16 @@
     "permanent": true
   },
   {
+    "source": "/canvas-physics-lab",
+    "destination": "/en/works/canvas-physics-lab/",
+    "permanent": true
+  },
+  {
+    "source": "/canvas-physics-lab/",
+    "destination": "/en/works/canvas-physics-lab/",
+    "permanent": true
+  },
+  {
     "source": "/carved-light",
     "destination": "/en/works/carved-light/",
     "permanent": true
@@ -397,6 +407,16 @@
   {
     "source": "/chimeway/",
     "destination": "/en/works/chimeway/",
+    "permanent": true
+  },
+  {
+    "source": "/chimney-letters",
+    "destination": "/en/works/chimney-letters/",
+    "permanent": true
+  },
+  {
+    "source": "/chimney-letters/",
+    "destination": "/en/works/chimney-letters/",
     "permanent": true
   },
   {
@@ -537,6 +557,16 @@
   {
     "source": "/compare-cruise-ships/",
     "destination": "/en/works/compare-cruise-ships/",
+    "permanent": true
+  },
+  {
+    "source": "/component-flock",
+    "destination": "/en/works/component-flock/",
+    "permanent": true
+  },
+  {
+    "source": "/component-flock/",
+    "destination": "/en/works/component-flock/",
     "permanent": true
   },
   {
@@ -710,6 +740,16 @@
     "permanent": true
   },
   {
+    "source": "/earcade",
+    "destination": "/en/works/earcade/",
+    "permanent": true
+  },
+  {
+    "source": "/earcade/",
+    "destination": "/en/works/earcade/",
+    "permanent": true
+  },
+  {
     "source": "/earth-antenna",
     "destination": "/en/works/earth-antenna/",
     "permanent": true
@@ -790,6 +830,16 @@
     "permanent": true
   },
   {
+    "source": "/escape-rooms-keep",
+    "destination": "/en/works/escape-rooms-keep/",
+    "permanent": true
+  },
+  {
+    "source": "/escape-rooms-keep/",
+    "destination": "/en/works/escape-rooms-keep/",
+    "permanent": true
+  },
+  {
     "source": "/escapement",
     "destination": "/en/works/escapement/",
     "permanent": true
@@ -820,6 +870,16 @@
     "permanent": true
   },
   {
+    "source": "/everything-is-circles",
+    "destination": "/en/works/everything-is-circles/",
+    "permanent": true
+  },
+  {
+    "source": "/everything-is-circles/",
+    "destination": "/en/works/everything-is-circles/",
+    "permanent": true
+  },
+  {
     "source": "/exploded-machines",
     "destination": "/en/works/exploded-machines/",
     "permanent": true
@@ -827,6 +887,16 @@
   {
     "source": "/exploded-machines/",
     "destination": "/en/works/exploded-machines/",
+    "permanent": true
+  },
+  {
+    "source": "/f1-airflow",
+    "destination": "/en/works/f1-airflow/",
+    "permanent": true
+  },
+  {
+    "source": "/f1-airflow/",
+    "destination": "/en/works/f1-airflow/",
     "permanent": true
   },
   {
@@ -927,6 +997,26 @@
   {
     "source": "/fjord-flight/",
     "destination": "/en/works/fjord-flight/",
+    "permanent": true
+  },
+  {
+    "source": "/flag-cup",
+    "destination": "/en/works/flag-cup/",
+    "permanent": true
+  },
+  {
+    "source": "/flag-cup/",
+    "destination": "/en/works/flag-cup/",
+    "permanent": true
+  },
+  {
+    "source": "/flipsmith",
+    "destination": "/en/works/flipsmith/",
+    "permanent": true
+  },
+  {
+    "source": "/flipsmith/",
+    "destination": "/en/works/flipsmith/",
     "permanent": true
   },
   {
@@ -1147,6 +1237,16 @@
   {
     "source": "/haldane-4/",
     "destination": "/en/works/haldane-4/",
+    "permanent": true
+  },
+  {
+    "source": "/harbor-jam",
+    "destination": "/en/works/harbor-jam/",
+    "permanent": true
+  },
+  {
+    "source": "/harbor-jam/",
+    "destination": "/en/works/harbor-jam/",
     "permanent": true
   },
   {
@@ -1560,6 +1660,16 @@
     "permanent": true
   },
   {
+    "source": "/klondike-table",
+    "destination": "/en/works/klondike-table/",
+    "permanent": true
+  },
+  {
+    "source": "/klondike-table/",
+    "destination": "/en/works/klondike-table/",
+    "permanent": true
+  },
+  {
     "source": "/knit-the-film",
     "destination": "/en/works/knit-the-film/",
     "permanent": true
@@ -1667,6 +1777,16 @@
   {
     "source": "/last-hexagon/",
     "destination": "/en/works/last-hexagon/",
+    "permanent": true
+  },
+  {
+    "source": "/last-night-at-changi",
+    "destination": "/en/works/last-night-at-changi/",
+    "permanent": true
+  },
+  {
+    "source": "/last-night-at-changi/",
+    "destination": "/en/works/last-night-at-changi/",
     "permanent": true
   },
   {
@@ -2050,6 +2170,16 @@
     "permanent": true
   },
   {
+    "source": "/notecircle",
+    "destination": "/en/works/notecircle/",
+    "permanent": true
+  },
+  {
+    "source": "/notecircle/",
+    "destination": "/en/works/notecircle/",
+    "permanent": true
+  },
+  {
     "source": "/null-range",
     "destination": "/en/works/null-range/",
     "permanent": true
@@ -2310,6 +2440,26 @@
     "permanent": true
   },
   {
+    "source": "/pixelcut-parts",
+    "destination": "/en/works/pixelcut-parts/",
+    "permanent": true
+  },
+  {
+    "source": "/pixelcut-parts/",
+    "destination": "/en/works/pixelcut-parts/",
+    "permanent": true
+  },
+  {
+    "source": "/pixelforge-demo",
+    "destination": "/en/works/pixelforge-demo/",
+    "permanent": true
+  },
+  {
+    "source": "/pixelforge-demo/",
+    "destination": "/en/works/pixelforge-demo/",
+    "permanent": true
+  },
+  {
     "source": "/plane-of-focus",
     "destination": "/en/works/plane-of-focus/",
     "permanent": true
@@ -2337,6 +2487,16 @@
   {
     "source": "/playrusty/",
     "destination": "/en/works/playrusty/",
+    "permanent": true
+  },
+  {
+    "source": "/plotto-builder",
+    "destination": "/en/works/plotto-builder/",
+    "permanent": true
+  },
+  {
+    "source": "/plotto-builder/",
+    "destination": "/en/works/plotto-builder/",
     "permanent": true
   },
   {
@@ -2467,6 +2627,16 @@
   {
     "source": "/regolith/",
     "destination": "/en/works/regolith/",
+    "permanent": true
+  },
+  {
+    "source": "/regular-division",
+    "destination": "/en/works/regular-division/",
+    "permanent": true
+  },
+  {
+    "source": "/regular-division/",
+    "destination": "/en/works/regular-division/",
     "permanent": true
   },
   {
@@ -2610,6 +2780,16 @@
     "permanent": true
   },
   {
+    "source": "/seasonal-time-zones",
+    "destination": "/en/works/seasonal-time-zones/",
+    "permanent": true
+  },
+  {
+    "source": "/seasonal-time-zones/",
+    "destination": "/en/works/seasonal-time-zones/",
+    "permanent": true
+  },
+  {
     "source": "/senbazuru",
     "destination": "/en/works/senbazuru/",
     "permanent": true
@@ -2627,6 +2807,16 @@
   {
     "source": "/shan-hai-scroll-3d/",
     "destination": "/en/works/shan-hai-scroll-3d/",
+    "permanent": true
+  },
+  {
+    "source": "/sixline",
+    "destination": "/en/works/sixline/",
+    "permanent": true
+  },
+  {
+    "source": "/sixline/",
+    "destination": "/en/works/sixline/",
     "permanent": true
   },
   {
@@ -2657,6 +2847,16 @@
   {
     "source": "/sled-send/",
     "destination": "/en/works/sled-send/",
+    "permanent": true
+  },
+  {
+    "source": "/snowfall-card",
+    "destination": "/en/works/snowfall-card/",
+    "permanent": true
+  },
+  {
+    "source": "/snowfall-card/",
+    "destination": "/en/works/snowfall-card/",
     "permanent": true
   },
   {
@@ -2850,6 +3050,16 @@
     "permanent": true
   },
   {
+    "source": "/sudoku-companion",
+    "destination": "/en/works/sudoku-companion/",
+    "permanent": true
+  },
+  {
+    "source": "/sudoku-companion/",
+    "destination": "/en/works/sudoku-companion/",
+    "permanent": true
+  },
+  {
     "source": "/summer-festival",
     "destination": "/en/works/summer-festival/",
     "permanent": true
@@ -2950,6 +3160,16 @@
     "permanent": true
   },
   {
+    "source": "/there-is-a-sofa",
+    "destination": "/en/works/there-is-a-sofa/",
+    "permanent": true
+  },
+  {
+    "source": "/there-is-a-sofa/",
+    "destination": "/en/works/there-is-a-sofa/",
+    "permanent": true
+  },
+  {
     "source": "/tide-atlas",
     "destination": "/en/works/tide-atlas/",
     "permanent": true
@@ -2977,6 +3197,16 @@
   {
     "source": "/tiled-printing/",
     "destination": "/en/works/tiled-printing/",
+    "permanent": true
+  },
+  {
+    "source": "/timeslip-worlds",
+    "destination": "/en/works/timeslip-worlds/",
+    "permanent": true
+  },
+  {
+    "source": "/timeslip-worlds/",
+    "destination": "/en/works/timeslip-worlds/",
     "permanent": true
   },
   {
@@ -3047,6 +3277,16 @@
   {
     "source": "/type-sound/",
     "destination": "/en/works/type-sound/",
+    "permanent": true
+  },
+  {
+    "source": "/universal-plotter",
+    "destination": "/en/works/universal-plotter/",
+    "permanent": true
+  },
+  {
+    "source": "/universal-plotter/",
+    "destination": "/en/works/universal-plotter/",
     "permanent": true
   },
   {
@@ -3170,6 +3410,16 @@
     "permanent": true
   },
   {
+    "source": "/which-chess-legend",
+    "destination": "/en/works/which-chess-legend/",
+    "permanent": true
+  },
+  {
+    "source": "/which-chess-legend/",
+    "destination": "/en/works/which-chess-legend/",
+    "permanent": true
+  },
+  {
     "source": "/whitepoint-neon-alley",
     "destination": "/en/works/whitepoint-neon-alley/",
     "permanent": true
@@ -3197,6 +3447,16 @@
   {
     "source": "/windtunnel/",
     "destination": "/en/works/windtunnel/",
+    "permanent": true
+  },
+  {
+    "source": "/woodblock-puzzle",
+    "destination": "/en/works/woodblock-puzzle/",
+    "permanent": true
+  },
+  {
+    "source": "/woodblock-puzzle/",
+    "destination": "/en/works/woodblock-puzzle/",
     "permanent": true
   },
   {
@@ -3620,6 +3880,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/canvas-physics-lab",
+    "destination": "/works/canvas-physics-lab/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/canvas-physics-lab/",
+    "destination": "/works/canvas-physics-lab/",
+    "permanent": true
+  },
+  {
     "source": "/zh/carved-light",
     "destination": "/works/carved-light/",
     "permanent": true
@@ -3667,6 +3937,16 @@
   {
     "source": "/zh/chimeway/",
     "destination": "/works/chimeway/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/chimney-letters",
+    "destination": "/works/chimney-letters/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/chimney-letters/",
+    "destination": "/works/chimney-letters/",
     "permanent": true
   },
   {
@@ -3807,6 +4087,16 @@
   {
     "source": "/zh/compare-cruise-ships/",
     "destination": "/works/compare-cruise-ships/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/component-flock",
+    "destination": "/works/component-flock/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/component-flock/",
+    "destination": "/works/component-flock/",
     "permanent": true
   },
   {
@@ -3980,6 +4270,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/earcade",
+    "destination": "/works/earcade/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/earcade/",
+    "destination": "/works/earcade/",
+    "permanent": true
+  },
+  {
     "source": "/zh/earth-antenna",
     "destination": "/works/earth-antenna/",
     "permanent": true
@@ -4060,6 +4360,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/escape-rooms-keep",
+    "destination": "/works/escape-rooms-keep/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/escape-rooms-keep/",
+    "destination": "/works/escape-rooms-keep/",
+    "permanent": true
+  },
+  {
     "source": "/zh/escapement",
     "destination": "/works/escapement/",
     "permanent": true
@@ -4090,6 +4400,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/everything-is-circles",
+    "destination": "/works/everything-is-circles/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/everything-is-circles/",
+    "destination": "/works/everything-is-circles/",
+    "permanent": true
+  },
+  {
     "source": "/zh/exploded-machines",
     "destination": "/works/exploded-machines/",
     "permanent": true
@@ -4097,6 +4417,16 @@
   {
     "source": "/zh/exploded-machines/",
     "destination": "/works/exploded-machines/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/f1-airflow",
+    "destination": "/works/f1-airflow/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/f1-airflow/",
+    "destination": "/works/f1-airflow/",
     "permanent": true
   },
   {
@@ -4197,6 +4527,26 @@
   {
     "source": "/zh/fjord-flight/",
     "destination": "/works/fjord-flight/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/flag-cup",
+    "destination": "/works/flag-cup/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/flag-cup/",
+    "destination": "/works/flag-cup/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/flipsmith",
+    "destination": "/works/flipsmith/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/flipsmith/",
+    "destination": "/works/flipsmith/",
     "permanent": true
   },
   {
@@ -4417,6 +4767,16 @@
   {
     "source": "/zh/haldane-4/",
     "destination": "/works/haldane-4/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/harbor-jam",
+    "destination": "/works/harbor-jam/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/harbor-jam/",
+    "destination": "/works/harbor-jam/",
     "permanent": true
   },
   {
@@ -4830,6 +5190,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/klondike-table",
+    "destination": "/works/klondike-table/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/klondike-table/",
+    "destination": "/works/klondike-table/",
+    "permanent": true
+  },
+  {
     "source": "/zh/knit-the-film",
     "destination": "/works/knit-the-film/",
     "permanent": true
@@ -4937,6 +5307,16 @@
   {
     "source": "/zh/last-hexagon/",
     "destination": "/works/last-hexagon/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/last-night-at-changi",
+    "destination": "/works/last-night-at-changi/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/last-night-at-changi/",
+    "destination": "/works/last-night-at-changi/",
     "permanent": true
   },
   {
@@ -5320,6 +5700,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/notecircle",
+    "destination": "/works/notecircle/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/notecircle/",
+    "destination": "/works/notecircle/",
+    "permanent": true
+  },
+  {
     "source": "/zh/null-range",
     "destination": "/works/null-range/",
     "permanent": true
@@ -5580,6 +5970,26 @@
     "permanent": true
   },
   {
+    "source": "/zh/pixelcut-parts",
+    "destination": "/works/pixelcut-parts/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/pixelcut-parts/",
+    "destination": "/works/pixelcut-parts/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/pixelforge-demo",
+    "destination": "/works/pixelforge-demo/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/pixelforge-demo/",
+    "destination": "/works/pixelforge-demo/",
+    "permanent": true
+  },
+  {
     "source": "/zh/plane-of-focus",
     "destination": "/works/plane-of-focus/",
     "permanent": true
@@ -5607,6 +6017,16 @@
   {
     "source": "/zh/playrusty/",
     "destination": "/works/playrusty/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/plotto-builder",
+    "destination": "/works/plotto-builder/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/plotto-builder/",
+    "destination": "/works/plotto-builder/",
     "permanent": true
   },
   {
@@ -5737,6 +6157,16 @@
   {
     "source": "/zh/regolith/",
     "destination": "/works/regolith/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/regular-division",
+    "destination": "/works/regular-division/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/regular-division/",
+    "destination": "/works/regular-division/",
     "permanent": true
   },
   {
@@ -5880,6 +6310,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/seasonal-time-zones",
+    "destination": "/works/seasonal-time-zones/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/seasonal-time-zones/",
+    "destination": "/works/seasonal-time-zones/",
+    "permanent": true
+  },
+  {
     "source": "/zh/senbazuru",
     "destination": "/works/senbazuru/",
     "permanent": true
@@ -5897,6 +6337,16 @@
   {
     "source": "/zh/shan-hai-scroll-3d/",
     "destination": "/works/shan-hai-scroll-3d/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/sixline",
+    "destination": "/works/sixline/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/sixline/",
+    "destination": "/works/sixline/",
     "permanent": true
   },
   {
@@ -5927,6 +6377,16 @@
   {
     "source": "/zh/sled-send/",
     "destination": "/works/sled-send/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/snowfall-card",
+    "destination": "/works/snowfall-card/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/snowfall-card/",
+    "destination": "/works/snowfall-card/",
     "permanent": true
   },
   {
@@ -6120,6 +6580,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/sudoku-companion",
+    "destination": "/works/sudoku-companion/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/sudoku-companion/",
+    "destination": "/works/sudoku-companion/",
+    "permanent": true
+  },
+  {
     "source": "/zh/summer-festival",
     "destination": "/works/summer-festival/",
     "permanent": true
@@ -6220,6 +6690,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/there-is-a-sofa",
+    "destination": "/works/there-is-a-sofa/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/there-is-a-sofa/",
+    "destination": "/works/there-is-a-sofa/",
+    "permanent": true
+  },
+  {
     "source": "/zh/tide-atlas",
     "destination": "/works/tide-atlas/",
     "permanent": true
@@ -6247,6 +6727,16 @@
   {
     "source": "/zh/tiled-printing/",
     "destination": "/works/tiled-printing/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/timeslip-worlds",
+    "destination": "/works/timeslip-worlds/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/timeslip-worlds/",
+    "destination": "/works/timeslip-worlds/",
     "permanent": true
   },
   {
@@ -6317,6 +6807,16 @@
   {
     "source": "/zh/type-sound/",
     "destination": "/works/type-sound/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/universal-plotter",
+    "destination": "/works/universal-plotter/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/universal-plotter/",
+    "destination": "/works/universal-plotter/",
     "permanent": true
   },
   {
@@ -6440,6 +6940,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/which-chess-legend",
+    "destination": "/works/which-chess-legend/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/which-chess-legend/",
+    "destination": "/works/which-chess-legend/",
+    "permanent": true
+  },
+  {
     "source": "/zh/whitepoint-neon-alley",
     "destination": "/works/whitepoint-neon-alley/",
     "permanent": true
@@ -6467,6 +6977,16 @@
   {
     "source": "/zh/windtunnel/",
     "destination": "/works/windtunnel/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/woodblock-puzzle",
+    "destination": "/works/woodblock-puzzle/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/woodblock-puzzle/",
+    "destination": "/works/woodblock-puzzle/",
     "permanent": true
   },
   {
@@ -6537,6 +7057,26 @@
   {
     "source": "/zh/zen-sand-ui/",
     "destination": "/works/zen-sand-ui/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/zoomie-zoe",
+    "destination": "/works/zoomie-zoe/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/zoomie-zoe/",
+    "destination": "/works/zoomie-zoe/",
+    "permanent": true
+  },
+  {
+    "source": "/zoomie-zoe",
+    "destination": "/en/works/zoomie-zoe/",
+    "permanent": true
+  },
+  {
+    "source": "/zoomie-zoe/",
+    "destination": "/en/works/zoomie-zoe/",
     "permanent": true
   }
 ]

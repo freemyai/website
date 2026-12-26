@@ -2,6 +2,168 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "regular-division",
+      "share_slug": "regular-division",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "flipsmith",
+      "share_slug": "flipsmith",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "harbor-jam",
+      "share_slug": "harbor-jam",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "f1-airflow",
+      "share_slug": "f1-airflow",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "component-flock",
+      "share_slug": "component-flock",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "everything-is-circles",
+      "share_slug": "everything-is-circles",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "zoomie-zoe",
+      "share_slug": "zoomie-zoe",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "escape-rooms-keep",
+      "share_slug": "escape-rooms-keep",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "seasonal-time-zones",
+      "share_slug": "seasonal-time-zones",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "which-chess-legend",
+      "share_slug": "which-chess-legend",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "chimney-letters",
+      "share_slug": "chimney-letters",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "snowfall-card",
+      "share_slug": "snowfall-card",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "canvas-physics-lab",
+      "share_slug": "canvas-physics-lab",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "flag-cup",
+      "share_slug": "flag-cup",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "sixline",
+      "share_slug": "sixline",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "last-night-at-changi",
+      "share_slug": "last-night-at-changi",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "timeslip-worlds",
+      "share_slug": "timeslip-worlds",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "plotto-builder",
+      "share_slug": "plotto-builder",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "notecircle",
+      "share_slug": "notecircle",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "woodblock-puzzle",
+      "share_slug": "woodblock-puzzle",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "pixelforge-demo",
+      "share_slug": "pixelforge-demo",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "klondike-table",
+      "share_slug": "klondike-table",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "there-is-a-sofa",
+      "share_slug": "there-is-a-sofa",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "universal-plotter",
+      "share_slug": "universal-plotter",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "sudoku-companion",
+      "share_slug": "sudoku-companion",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "earcade",
+      "share_slug": "earcade",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "pixelcut-parts",
+      "share_slug": "pixelcut-parts",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "vitra-glass",
       "share_slug": "vitra-glass",
       "previous_slugs": [],
