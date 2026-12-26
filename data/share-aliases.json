@@ -2,6 +2,90 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "vitra-glass",
+      "share_slug": "vitra-glass",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "vesta-drift",
+      "share_slug": "vesta-drift",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "knit-the-film",
+      "share_slug": "knit-the-film",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "hexworld",
+      "share_slug": "hexworld",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "cruci",
+      "share_slug": "cruci",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "hush-window",
+      "share_slug": "hush-window",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "one-hong-kong-life",
+      "share_slug": "one-hong-kong-life",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "backroad-rally",
+      "share_slug": "backroad-rally",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "atlas-of-matter",
+      "share_slug": "atlas-of-matter",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "logicpath",
+      "share_slug": "logicpath",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "mazequest-mini",
+      "share_slug": "mazequest-mini",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "learn-signal-chain",
+      "share_slug": "learn-signal-chain",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "penguin-maze",
+      "share_slug": "penguin-maze",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "playrusty",
+      "share_slug": "playrusty",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "murmuration",
       "share_slug": "murmuration",
       "previous_slugs": [],

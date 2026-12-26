@@ -165,6 +165,16 @@
       "permanent": true
     },
     {
+      "source": "/atlas-of-matter",
+      "destination": "/en/works/atlas-of-matter/",
+      "permanent": true
+    },
+    {
+      "source": "/atlas-of-matter/",
+      "destination": "/en/works/atlas-of-matter/",
+      "permanent": true
+    },
+    {
       "source": "/atmos-weather",
       "destination": "/en/works/atmos-weather/",
       "permanent": true
@@ -192,6 +202,16 @@
     {
       "source": "/aurora-synth/",
       "destination": "/en/works/aurora-synth/",
+      "permanent": true
+    },
+    {
+      "source": "/backroad-rally",
+      "destination": "/en/works/backroad-rally/",
+      "permanent": true
+    },
+    {
+      "source": "/backroad-rally/",
+      "destination": "/en/works/backroad-rally/",
       "permanent": true
     },
     {
@@ -592,6 +612,16 @@
     {
       "source": "/crab-dash/",
       "destination": "/en/works/crab-dash/",
+      "permanent": true
+    },
+    {
+      "source": "/cruci",
+      "destination": "/en/works/cruci/",
+      "permanent": true
+    },
+    {
+      "source": "/cruci/",
+      "destination": "/en/works/cruci/",
       "permanent": true
     },
     {
@@ -1215,6 +1245,16 @@
       "permanent": true
     },
     {
+      "source": "/hexworld",
+      "destination": "/en/works/hexworld/",
+      "permanent": true
+    },
+    {
+      "source": "/hexworld/",
+      "destination": "/en/works/hexworld/",
+      "permanent": true
+    },
+    {
       "source": "/hidden-layers",
       "destination": "/en/works/hidden-layers/",
       "permanent": true
@@ -1312,6 +1352,16 @@
     {
       "source": "/huolong/",
       "destination": "/en/works/huolong/",
+      "permanent": true
+    },
+    {
+      "source": "/hush-window",
+      "destination": "/en/works/hush-window/",
+      "permanent": true
+    },
+    {
+      "source": "/hush-window/",
+      "destination": "/en/works/hush-window/",
       "permanent": true
     },
     {
@@ -1545,6 +1595,16 @@
       "permanent": true
     },
     {
+      "source": "/knit-the-film",
+      "destination": "/en/works/knit-the-film/",
+      "permanent": true
+    },
+    {
+      "source": "/knit-the-film/",
+      "destination": "/en/works/knit-the-film/",
+      "permanent": true
+    },
+    {
       "source": "/knockbots",
       "destination": "/en/works/knockbots/",
       "permanent": true
@@ -1695,6 +1755,16 @@
       "permanent": true
     },
     {
+      "source": "/learn-signal-chain",
+      "destination": "/en/works/learn-signal-chain/",
+      "permanent": true
+    },
+    {
+      "source": "/learn-signal-chain/",
+      "destination": "/en/works/learn-signal-chain/",
+      "permanent": true
+    },
+    {
       "source": "/light-and-optics",
       "destination": "/en/works/light-and-optics/",
       "permanent": true
@@ -1755,6 +1825,16 @@
       "permanent": true
     },
     {
+      "source": "/logicpath",
+      "destination": "/en/works/logicpath/",
+      "permanent": true
+    },
+    {
+      "source": "/logicpath/",
+      "destination": "/en/works/logicpath/",
+      "permanent": true
+    },
+    {
       "source": "/logo-modernism",
       "destination": "/en/works/logo-modernism/",
       "permanent": true
@@ -1812,6 +1892,16 @@
     {
       "source": "/matrix-typer/",
       "destination": "/en/works/matrix-typer/",
+      "permanent": true
+    },
+    {
+      "source": "/mazequest-mini",
+      "destination": "/en/works/mazequest-mini/",
+      "permanent": true
+    },
+    {
+      "source": "/mazequest-mini/",
+      "destination": "/en/works/mazequest-mini/",
       "permanent": true
     },
     {
@@ -2055,6 +2145,16 @@
       "permanent": true
     },
     {
+      "source": "/one-hong-kong-life",
+      "destination": "/en/works/one-hong-kong-life/",
+      "permanent": true
+    },
+    {
+      "source": "/one-hong-kong-life/",
+      "destination": "/en/works/one-hong-kong-life/",
+      "permanent": true
+    },
+    {
       "source": "/one-left",
       "destination": "/en/works/one-left/",
       "permanent": true
@@ -2175,6 +2275,16 @@
       "permanent": true
     },
     {
+      "source": "/penguin-maze",
+      "destination": "/en/works/penguin-maze/",
+      "permanent": true
+    },
+    {
+      "source": "/penguin-maze/",
+      "destination": "/en/works/penguin-maze/",
+      "permanent": true
+    },
+    {
       "source": "/petalwake",
       "destination": "/en/works/petalwake/",
       "permanent": true
@@ -2252,6 +2362,16 @@
     {
       "source": "/planet-forge/",
       "destination": "/en/works/planet-forge/",
+      "permanent": true
+    },
+    {
+      "source": "/playrusty",
+      "destination": "/en/works/playrusty/",
+      "permanent": true
+    },
+    {
+      "source": "/playrusty/",
+      "destination": "/en/works/playrusty/",
       "permanent": true
     },
     {
@@ -2975,6 +3095,26 @@
       "permanent": true
     },
     {
+      "source": "/vesta-drift",
+      "destination": "/en/works/vesta-drift/",
+      "permanent": true
+    },
+    {
+      "source": "/vesta-drift/",
+      "destination": "/en/works/vesta-drift/",
+      "permanent": true
+    },
+    {
+      "source": "/vitra-glass",
+      "destination": "/en/works/vitra-glass/",
+      "permanent": true
+    },
+    {
+      "source": "/vitra-glass/",
+      "destination": "/en/works/vitra-glass/",
+      "permanent": true
+    },
+    {
       "source": "/vroom-racing",
       "destination": "/en/works/vroom-racing/",
       "permanent": true
@@ -3295,6 +3435,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/atlas-of-matter",
+      "destination": "/works/atlas-of-matter/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/atlas-of-matter/",
+      "destination": "/works/atlas-of-matter/",
+      "permanent": true
+    },
+    {
       "source": "/zh/atmos-weather",
       "destination": "/works/atmos-weather/",
       "permanent": true
@@ -3322,6 +3472,16 @@
     {
       "source": "/zh/aurora-synth/",
       "destination": "/works/aurora-synth/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/backroad-rally",
+      "destination": "/works/backroad-rally/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/backroad-rally/",
+      "destination": "/works/backroad-rally/",
       "permanent": true
     },
     {
@@ -3722,6 +3882,16 @@
     {
       "source": "/zh/crab-dash/",
       "destination": "/works/crab-dash/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/cruci",
+      "destination": "/works/cruci/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/cruci/",
+      "destination": "/works/cruci/",
       "permanent": true
     },
     {
@@ -4345,6 +4515,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/hexworld",
+      "destination": "/works/hexworld/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/hexworld/",
+      "destination": "/works/hexworld/",
+      "permanent": true
+    },
+    {
       "source": "/zh/hidden-layers",
       "destination": "/works/hidden-layers/",
       "permanent": true
@@ -4442,6 +4622,16 @@
     {
       "source": "/zh/huolong/",
       "destination": "/works/huolong/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/hush-window",
+      "destination": "/works/hush-window/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/hush-window/",
+      "destination": "/works/hush-window/",
       "permanent": true
     },
     {
@@ -4675,6 +4865,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/knit-the-film",
+      "destination": "/works/knit-the-film/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/knit-the-film/",
+      "destination": "/works/knit-the-film/",
+      "permanent": true
+    },
+    {
       "source": "/zh/knockbots",
       "destination": "/works/knockbots/",
       "permanent": true
@@ -4825,6 +5025,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/learn-signal-chain",
+      "destination": "/works/learn-signal-chain/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/learn-signal-chain/",
+      "destination": "/works/learn-signal-chain/",
+      "permanent": true
+    },
+    {
       "source": "/zh/light-and-optics",
       "destination": "/works/light-and-optics/",
       "permanent": true
@@ -4885,6 +5095,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/logicpath",
+      "destination": "/works/logicpath/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/logicpath/",
+      "destination": "/works/logicpath/",
+      "permanent": true
+    },
+    {
       "source": "/zh/logo-modernism",
       "destination": "/works/logo-modernism/",
       "permanent": true
@@ -4942,6 +5162,16 @@
     {
       "source": "/zh/matrix-typer/",
       "destination": "/works/matrix-typer/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/mazequest-mini",
+      "destination": "/works/mazequest-mini/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/mazequest-mini/",
+      "destination": "/works/mazequest-mini/",
       "permanent": true
     },
     {
@@ -5185,6 +5415,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/one-hong-kong-life",
+      "destination": "/works/one-hong-kong-life/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/one-hong-kong-life/",
+      "destination": "/works/one-hong-kong-life/",
+      "permanent": true
+    },
+    {
       "source": "/zh/one-left",
       "destination": "/works/one-left/",
       "permanent": true
@@ -5305,6 +5545,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/penguin-maze",
+      "destination": "/works/penguin-maze/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/penguin-maze/",
+      "destination": "/works/penguin-maze/",
+      "permanent": true
+    },
+    {
       "source": "/zh/petalwake",
       "destination": "/works/petalwake/",
       "permanent": true
@@ -5382,6 +5632,16 @@
     {
       "source": "/zh/planet-forge/",
       "destination": "/works/planet-forge/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/playrusty",
+      "destination": "/works/playrusty/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/playrusty/",
+      "destination": "/works/playrusty/",
       "permanent": true
     },
     {
@@ -6102,6 +6362,26 @@
     {
       "source": "/zh/v8-engine/",
       "destination": "/works/v8-engine/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/vesta-drift",
+      "destination": "/works/vesta-drift/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/vesta-drift/",
+      "destination": "/works/vesta-drift/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/vitra-glass",
+      "destination": "/works/vitra-glass/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/vitra-glass/",
+      "destination": "/works/vitra-glass/",
       "permanent": true
     },
     {
