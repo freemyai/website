@@ -2,6 +2,78 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "tiny-isles",
+      "share_slug": "tiny-isles",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "fractal-explorer-web",
+      "share_slug": "fractal-explorer-web",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "telepage",
+      "share_slug": "telepage",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "complaint-mountain",
+      "share_slug": "complaint-mountain",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "capybara-roam",
+      "share_slug": "capybara-roam",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "twin-rails",
+      "share_slug": "twin-rails",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "how-a-model-reads",
+      "share_slug": "how-a-model-reads",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "hockey-heroes",
+      "share_slug": "hockey-heroes",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "broccoli-challenge",
+      "share_slug": "broccoli-challenge",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "glass-pomodoro",
+      "share_slug": "glass-pomodoro",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "chase-the-pig",
+      "share_slug": "chase-the-pig",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "whack-a-mole",
+      "share_slug": "whack-a-mole",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "one-long-day",
       "share_slug": "one-long-day",
       "previous_slugs": [],
