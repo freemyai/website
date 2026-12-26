@@ -365,6 +365,16 @@
       "permanent": true
     },
     {
+      "source": "/cairn-studio",
+      "destination": "/en/works/cairn-studio/",
+      "permanent": true
+    },
+    {
+      "source": "/cairn-studio/",
+      "destination": "/en/works/cairn-studio/",
+      "permanent": true
+    },
+    {
       "source": "/calculus-3d-explorer",
       "destination": "/en/works/calculus-3d-explorer/",
       "permanent": true
@@ -725,6 +735,16 @@
       "permanent": true
     },
     {
+      "source": "/drive-sim",
+      "destination": "/en/works/drive-sim/",
+      "permanent": true
+    },
+    {
+      "source": "/drive-sim/",
+      "destination": "/en/works/drive-sim/",
+      "permanent": true
+    },
+    {
       "source": "/drone-lab",
       "destination": "/en/works/drone-lab/",
       "permanent": true
@@ -1025,6 +1045,16 @@
       "permanent": true
     },
     {
+      "source": "/fizzwick-lab",
+      "destination": "/en/works/fizzwick-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/fizzwick-lab/",
+      "destination": "/en/works/fizzwick-lab/",
+      "permanent": true
+    },
+    {
       "source": "/fjord-flight",
       "destination": "/en/works/fjord-flight/",
       "permanent": true
@@ -1155,6 +1185,16 @@
       "permanent": true
     },
     {
+      "source": "/garden-differences",
+      "destination": "/en/works/garden-differences/",
+      "permanent": true
+    },
+    {
+      "source": "/garden-differences/",
+      "destination": "/en/works/garden-differences/",
+      "permanent": true
+    },
+    {
       "source": "/gears",
       "destination": "/en/works/gears/",
       "permanent": true
@@ -1162,6 +1202,16 @@
     {
       "source": "/gears/",
       "destination": "/en/works/gears/",
+      "permanent": true
+    },
+    {
+      "source": "/ged-math-practice",
+      "destination": "/en/works/ged-math-practice/",
+      "permanent": true
+    },
+    {
+      "source": "/ged-math-practice/",
+      "destination": "/en/works/ged-math-practice/",
       "permanent": true
     },
     {
@@ -1965,6 +2015,16 @@
       "permanent": true
     },
     {
+      "source": "/loves-word-game",
+      "destination": "/en/works/loves-word-game/",
+      "permanent": true
+    },
+    {
+      "source": "/loves-word-game/",
+      "destination": "/en/works/loves-word-game/",
+      "permanent": true
+    },
+    {
       "source": "/luminote",
       "destination": "/en/works/luminote/",
       "permanent": true
@@ -2002,6 +2062,16 @@
     {
       "source": "/math-animals/",
       "destination": "/en/works/math-animals/",
+      "permanent": true
+    },
+    {
+      "source": "/mathcade",
+      "destination": "/en/works/mathcade/",
+      "permanent": true
+    },
+    {
+      "source": "/mathcade/",
+      "destination": "/en/works/mathcade/",
       "permanent": true
     },
     {
@@ -2295,6 +2365,16 @@
       "permanent": true
     },
     {
+      "source": "/one-long-day",
+      "destination": "/en/works/one-long-day/",
+      "permanent": true
+    },
+    {
+      "source": "/one-long-day/",
+      "destination": "/en/works/one-long-day/",
+      "permanent": true
+    },
+    {
       "source": "/ooze2orbit",
       "destination": "/en/works/ooze2orbit/",
       "permanent": true
@@ -2332,6 +2412,16 @@
     {
       "source": "/orbital/",
       "destination": "/en/works/orbital/",
+      "permanent": true
+    },
+    {
+      "source": "/origami-steps",
+      "destination": "/en/works/origami-steps/",
+      "permanent": true
+    },
+    {
+      "source": "/origami-steps/",
+      "destination": "/en/works/origami-steps/",
       "permanent": true
     },
     {
@@ -2515,6 +2605,16 @@
       "permanent": true
     },
     {
+      "source": "/planet-theatre",
+      "destination": "/en/works/planet-theatre/",
+      "permanent": true
+    },
+    {
+      "source": "/planet-theatre/",
+      "destination": "/en/works/planet-theatre/",
+      "permanent": true
+    },
+    {
       "source": "/playrusty",
       "destination": "/en/works/playrusty/",
       "permanent": true
@@ -2572,6 +2672,16 @@
     {
       "source": "/power-plugs-outlets/",
       "destination": "/en/works/power-plugs-outlets/",
+      "permanent": true
+    },
+    {
+      "source": "/practice-lab",
+      "destination": "/en/works/practice-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/practice-lab/",
+      "destination": "/en/works/practice-lab/",
       "permanent": true
     },
     {
@@ -3105,6 +3215,16 @@
       "permanent": true
     },
     {
+      "source": "/svg-scene-atlas",
+      "destination": "/en/works/svg-scene-atlas/",
+      "permanent": true
+    },
+    {
+      "source": "/svg-scene-atlas/",
+      "destination": "/en/works/svg-scene-atlas/",
+      "permanent": true
+    },
+    {
       "source": "/svt-3d",
       "destination": "/en/works/svt-3d/",
       "permanent": true
@@ -3352,6 +3472,16 @@
     {
       "source": "/vitra-glass/",
       "destination": "/en/works/vitra-glass/",
+      "permanent": true
+    },
+    {
+      "source": "/voyager-light-day",
+      "destination": "/en/works/voyager-light-day/",
+      "permanent": true
+    },
+    {
+      "source": "/voyager-light-day/",
+      "destination": "/en/works/voyager-light-day/",
       "permanent": true
     },
     {
@@ -3895,6 +4025,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/cairn-studio",
+      "destination": "/works/cairn-studio/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/cairn-studio/",
+      "destination": "/works/cairn-studio/",
+      "permanent": true
+    },
+    {
       "source": "/zh/calculus-3d-explorer",
       "destination": "/works/calculus-3d-explorer/",
       "permanent": true
@@ -4255,6 +4395,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/drive-sim",
+      "destination": "/works/drive-sim/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/drive-sim/",
+      "destination": "/works/drive-sim/",
+      "permanent": true
+    },
+    {
       "source": "/zh/drone-lab",
       "destination": "/works/drone-lab/",
       "permanent": true
@@ -4555,6 +4705,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/fizzwick-lab",
+      "destination": "/works/fizzwick-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/fizzwick-lab/",
+      "destination": "/works/fizzwick-lab/",
+      "permanent": true
+    },
+    {
       "source": "/zh/fjord-flight",
       "destination": "/works/fjord-flight/",
       "permanent": true
@@ -4685,6 +4845,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/garden-differences",
+      "destination": "/works/garden-differences/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/garden-differences/",
+      "destination": "/works/garden-differences/",
+      "permanent": true
+    },
+    {
       "source": "/zh/gears",
       "destination": "/works/gears/",
       "permanent": true
@@ -4692,6 +4862,16 @@
     {
       "source": "/zh/gears/",
       "destination": "/works/gears/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/ged-math-practice",
+      "destination": "/works/ged-math-practice/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/ged-math-practice/",
+      "destination": "/works/ged-math-practice/",
       "permanent": true
     },
     {
@@ -5495,6 +5675,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/loves-word-game",
+      "destination": "/works/loves-word-game/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/loves-word-game/",
+      "destination": "/works/loves-word-game/",
+      "permanent": true
+    },
+    {
       "source": "/zh/luminote",
       "destination": "/works/luminote/",
       "permanent": true
@@ -5532,6 +5722,16 @@
     {
       "source": "/zh/math-animals/",
       "destination": "/works/math-animals/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/mathcade",
+      "destination": "/works/mathcade/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/mathcade/",
+      "destination": "/works/mathcade/",
       "permanent": true
     },
     {
@@ -5825,6 +6025,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/one-long-day",
+      "destination": "/works/one-long-day/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/one-long-day/",
+      "destination": "/works/one-long-day/",
+      "permanent": true
+    },
+    {
       "source": "/zh/ooze2orbit",
       "destination": "/works/ooze2orbit/",
       "permanent": true
@@ -5862,6 +6072,16 @@
     {
       "source": "/zh/orbital/",
       "destination": "/works/orbital/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/origami-steps",
+      "destination": "/works/origami-steps/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/origami-steps/",
+      "destination": "/works/origami-steps/",
       "permanent": true
     },
     {
@@ -6045,6 +6265,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/planet-theatre",
+      "destination": "/works/planet-theatre/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/planet-theatre/",
+      "destination": "/works/planet-theatre/",
+      "permanent": true
+    },
+    {
       "source": "/zh/playrusty",
       "destination": "/works/playrusty/",
       "permanent": true
@@ -6102,6 +6332,16 @@
     {
       "source": "/zh/power-plugs-outlets/",
       "destination": "/works/power-plugs-outlets/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/practice-lab",
+      "destination": "/works/practice-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/practice-lab/",
+      "destination": "/works/practice-lab/",
       "permanent": true
     },
     {
@@ -6635,6 +6875,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/svg-scene-atlas",
+      "destination": "/works/svg-scene-atlas/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/svg-scene-atlas/",
+      "destination": "/works/svg-scene-atlas/",
+      "permanent": true
+    },
+    {
       "source": "/zh/svt-3d",
       "destination": "/works/svt-3d/",
       "permanent": true
@@ -6882,6 +7132,16 @@
     {
       "source": "/zh/vitra-glass/",
       "destination": "/works/vitra-glass/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/voyager-light-day",
+      "destination": "/works/voyager-light-day/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/voyager-light-day/",
+      "destination": "/works/voyager-light-day/",
       "permanent": true
     },
     {

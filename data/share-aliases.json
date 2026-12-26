@@ -2,6 +2,84 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "one-long-day",
+      "share_slug": "one-long-day",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "cairn-studio",
+      "share_slug": "cairn-studio",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "planet-theatre",
+      "share_slug": "planet-theatre",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "svg-scene-atlas",
+      "share_slug": "svg-scene-atlas",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "voyager-light-day",
+      "share_slug": "voyager-light-day",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "garden-differences",
+      "share_slug": "garden-differences",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "practice-lab",
+      "share_slug": "practice-lab",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "origami-steps",
+      "share_slug": "origami-steps",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "fizzwick-lab",
+      "share_slug": "fizzwick-lab",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "loves-word-game",
+      "share_slug": "loves-word-game",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "mathcade",
+      "share_slug": "mathcade",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "ged-math-practice",
+      "share_slug": "ged-math-practice",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "drive-sim",
+      "share_slug": "drive-sim",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "regular-division",
       "share_slug": "regular-division",
       "previous_slugs": [],
