@@ -2,6 +2,108 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "oled-backgrounds",
+      "share_slug": "oled-backgrounds",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "astrolabacus",
+      "share_slug": "astrolabacus",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "philosophy-map",
+      "share_slug": "philosophy-map",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "word-wizard",
+      "share_slug": "word-wizard",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "a-dollar-short",
+      "share_slug": "a-dollar-short",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "the-lineage",
+      "share_slug": "the-lineage",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "pocket-arcade",
+      "share_slug": "pocket-arcade",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "control-chart-playground",
+      "share_slug": "control-chart-playground",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "shape-putter",
+      "share_slug": "shape-putter",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "hundred-hanzi",
+      "share_slug": "hundred-hanzi",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "openemoji",
+      "share_slug": "openemoji",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "volleyball-positioning",
+      "share_slug": "volleyball-positioning",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "positional-encoding",
+      "share_slug": "positional-encoding",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "line-or-space",
+      "share_slug": "line-or-space",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "wortkasten",
+      "share_slug": "wortkasten",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "dico-fr-en",
+      "share_slug": "dico-fr-en",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "string-shuffle-picker",
+      "share_slug": "string-shuffle-picker",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "tiny-isles",
       "share_slug": "tiny-isles",
       "previous_slugs": [],

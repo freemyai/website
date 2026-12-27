@@ -1,5 +1,15 @@
 [
   {
+    "source": "/a-dollar-short",
+    "destination": "/en/works/a-dollar-short/",
+    "permanent": true
+  },
+  {
+    "source": "/a-dollar-short/",
+    "destination": "/en/works/a-dollar-short/",
+    "permanent": true
+  },
+  {
     "source": "/a-space-mining-game",
     "destination": "/en/works/a-space-mining-game/",
     "permanent": true
@@ -117,6 +127,16 @@
   {
     "source": "/argon-junior/",
     "destination": "/en/works/argon-junior/",
+    "permanent": true
+  },
+  {
+    "source": "/astrolabacus",
+    "destination": "/en/works/astrolabacus/",
+    "permanent": true
+  },
+  {
+    "source": "/astrolabacus/",
+    "destination": "/en/works/astrolabacus/",
     "permanent": true
   },
   {
@@ -630,6 +650,16 @@
     "permanent": true
   },
   {
+    "source": "/control-chart-playground",
+    "destination": "/en/works/control-chart-playground/",
+    "permanent": true
+  },
+  {
+    "source": "/control-chart-playground/",
+    "destination": "/en/works/control-chart-playground/",
+    "permanent": true
+  },
+  {
     "source": "/copernican-puzzle",
     "destination": "/en/works/copernican-puzzle/",
     "permanent": true
@@ -697,6 +727,16 @@
   {
     "source": "/devre-simulatoru/",
     "destination": "/en/works/devre-simulatoru/",
+    "permanent": true
+  },
+  {
+    "source": "/dico-fr-en",
+    "destination": "/en/works/dico-fr-en/",
+    "permanent": true
+  },
+  {
+    "source": "/dico-fr-en/",
+    "destination": "/en/works/dico-fr-en/",
     "permanent": true
   },
   {
@@ -1540,6 +1580,16 @@
     "permanent": true
   },
   {
+    "source": "/hundred-hanzi",
+    "destination": "/en/works/hundred-hanzi/",
+    "permanent": true
+  },
+  {
+    "source": "/hundred-hanzi/",
+    "destination": "/en/works/hundred-hanzi/",
+    "permanent": true
+  },
+  {
     "source": "/huolong",
     "destination": "/en/works/huolong/",
     "permanent": true
@@ -2020,6 +2070,16 @@
     "permanent": true
   },
   {
+    "source": "/line-or-space",
+    "destination": "/en/works/line-or-space/",
+    "permanent": true
+  },
+  {
+    "source": "/line-or-space/",
+    "destination": "/en/works/line-or-space/",
+    "permanent": true
+  },
+  {
     "source": "/linear-systems-visualizer",
     "destination": "/en/works/linear-systems-visualizer/",
     "permanent": true
@@ -2370,6 +2430,16 @@
     "permanent": true
   },
   {
+    "source": "/oled-backgrounds",
+    "destination": "/en/works/oled-backgrounds/",
+    "permanent": true
+  },
+  {
+    "source": "/oled-backgrounds/",
+    "destination": "/en/works/oled-backgrounds/",
+    "permanent": true
+  },
+  {
     "source": "/omage-1",
     "destination": "/en/works/omage-1/",
     "permanent": true
@@ -2437,6 +2507,16 @@
   {
     "source": "/opendraft/",
     "destination": "/en/works/opendraft/",
+    "permanent": true
+  },
+  {
+    "source": "/openemoji",
+    "destination": "/en/works/openemoji/",
+    "permanent": true
+  },
+  {
+    "source": "/openemoji/",
+    "destination": "/en/works/openemoji/",
     "permanent": true
   },
   {
@@ -2557,6 +2637,16 @@
   {
     "source": "/petalwake/",
     "destination": "/en/works/petalwake/",
+    "permanent": true
+  },
+  {
+    "source": "/philosophy-map",
+    "destination": "/en/works/philosophy-map/",
+    "permanent": true
+  },
+  {
+    "source": "/philosophy-map/",
+    "destination": "/en/works/philosophy-map/",
     "permanent": true
   },
   {
@@ -2690,6 +2780,16 @@
     "permanent": true
   },
   {
+    "source": "/pocket-arcade",
+    "destination": "/en/works/pocket-arcade/",
+    "permanent": true
+  },
+  {
+    "source": "/pocket-arcade/",
+    "destination": "/en/works/pocket-arcade/",
+    "permanent": true
+  },
+  {
     "source": "/polybop",
     "destination": "/en/works/polybop/",
     "permanent": true
@@ -2707,6 +2807,16 @@
   {
     "source": "/port-of-halvard/",
     "destination": "/en/works/port-of-halvard/",
+    "permanent": true
+  },
+  {
+    "source": "/positional-encoding",
+    "destination": "/en/works/positional-encoding/",
+    "permanent": true
+  },
+  {
+    "source": "/positional-encoding/",
+    "destination": "/en/works/positional-encoding/",
     "permanent": true
   },
   {
@@ -3000,6 +3110,16 @@
     "permanent": true
   },
   {
+    "source": "/shape-putter",
+    "destination": "/en/works/shape-putter/",
+    "permanent": true
+  },
+  {
+    "source": "/shape-putter/",
+    "destination": "/en/works/shape-putter/",
+    "permanent": true
+  },
+  {
     "source": "/sixline",
     "destination": "/en/works/sixline/",
     "permanent": true
@@ -3230,6 +3350,16 @@
     "permanent": true
   },
   {
+    "source": "/string-shuffle-picker",
+    "destination": "/en/works/string-shuffle-picker/",
+    "permanent": true
+  },
+  {
+    "source": "/string-shuffle-picker/",
+    "destination": "/en/works/string-shuffle-picker/",
+    "permanent": true
+  },
+  {
     "source": "/substrate-generative-gallery",
     "destination": "/en/works/substrate-generative-gallery/",
     "permanent": true
@@ -3367,6 +3497,16 @@
   {
     "source": "/the-folded-atlas/",
     "destination": "/en/works/the-folded-atlas/",
+    "permanent": true
+  },
+  {
+    "source": "/the-lineage",
+    "destination": "/en/works/the-lineage/",
+    "permanent": true
+  },
+  {
+    "source": "/the-lineage/",
+    "destination": "/en/works/the-lineage/",
     "permanent": true
   },
   {
@@ -3550,6 +3690,16 @@
     "permanent": true
   },
   {
+    "source": "/volleyball-positioning",
+    "destination": "/en/works/volleyball-positioning/",
+    "permanent": true
+  },
+  {
+    "source": "/volleyball-positioning/",
+    "destination": "/en/works/volleyball-positioning/",
+    "permanent": true
+  },
+  {
     "source": "/voyager-light-day",
     "destination": "/en/works/voyager-light-day/",
     "permanent": true
@@ -3710,6 +3860,26 @@
     "permanent": true
   },
   {
+    "source": "/word-wizard",
+    "destination": "/en/works/word-wizard/",
+    "permanent": true
+  },
+  {
+    "source": "/word-wizard/",
+    "destination": "/en/works/word-wizard/",
+    "permanent": true
+  },
+  {
+    "source": "/wortkasten",
+    "destination": "/en/works/wortkasten/",
+    "permanent": true
+  },
+  {
+    "source": "/wortkasten/",
+    "destination": "/en/works/wortkasten/",
+    "permanent": true
+  },
+  {
     "source": "/wrong-physics",
     "destination": "/en/works/wrong-physics/",
     "permanent": true
@@ -3777,6 +3947,16 @@
   {
     "source": "/zen-sand-ui/",
     "destination": "/en/works/zen-sand-ui/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/a-dollar-short",
+    "destination": "/works/a-dollar-short/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/a-dollar-short/",
+    "destination": "/works/a-dollar-short/",
     "permanent": true
   },
   {
@@ -3897,6 +4077,16 @@
   {
     "source": "/zh/argon-junior/",
     "destination": "/works/argon-junior/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/astrolabacus",
+    "destination": "/works/astrolabacus/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/astrolabacus/",
+    "destination": "/works/astrolabacus/",
     "permanent": true
   },
   {
@@ -4410,6 +4600,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/control-chart-playground",
+    "destination": "/works/control-chart-playground/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/control-chart-playground/",
+    "destination": "/works/control-chart-playground/",
+    "permanent": true
+  },
+  {
     "source": "/zh/copernican-puzzle",
     "destination": "/works/copernican-puzzle/",
     "permanent": true
@@ -4477,6 +4677,16 @@
   {
     "source": "/zh/devre-simulatoru/",
     "destination": "/works/devre-simulatoru/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/dico-fr-en",
+    "destination": "/works/dico-fr-en/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/dico-fr-en/",
+    "destination": "/works/dico-fr-en/",
     "permanent": true
   },
   {
@@ -5320,6 +5530,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/hundred-hanzi",
+    "destination": "/works/hundred-hanzi/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/hundred-hanzi/",
+    "destination": "/works/hundred-hanzi/",
+    "permanent": true
+  },
+  {
     "source": "/zh/huolong",
     "destination": "/works/huolong/",
     "permanent": true
@@ -5800,6 +6020,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/line-or-space",
+    "destination": "/works/line-or-space/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/line-or-space/",
+    "destination": "/works/line-or-space/",
+    "permanent": true
+  },
+  {
     "source": "/zh/linear-systems-visualizer",
     "destination": "/works/linear-systems-visualizer/",
     "permanent": true
@@ -6150,6 +6380,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/oled-backgrounds",
+    "destination": "/works/oled-backgrounds/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/oled-backgrounds/",
+    "destination": "/works/oled-backgrounds/",
+    "permanent": true
+  },
+  {
     "source": "/zh/omage-1",
     "destination": "/works/omage-1/",
     "permanent": true
@@ -6217,6 +6457,16 @@
   {
     "source": "/zh/opendraft/",
     "destination": "/works/opendraft/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/openemoji",
+    "destination": "/works/openemoji/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/openemoji/",
+    "destination": "/works/openemoji/",
     "permanent": true
   },
   {
@@ -6337,6 +6587,16 @@
   {
     "source": "/zh/petalwake/",
     "destination": "/works/petalwake/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/philosophy-map",
+    "destination": "/works/philosophy-map/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/philosophy-map/",
+    "destination": "/works/philosophy-map/",
     "permanent": true
   },
   {
@@ -6470,6 +6730,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/pocket-arcade",
+    "destination": "/works/pocket-arcade/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/pocket-arcade/",
+    "destination": "/works/pocket-arcade/",
+    "permanent": true
+  },
+  {
     "source": "/zh/polybop",
     "destination": "/works/polybop/",
     "permanent": true
@@ -6487,6 +6757,16 @@
   {
     "source": "/zh/port-of-halvard/",
     "destination": "/works/port-of-halvard/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/positional-encoding",
+    "destination": "/works/positional-encoding/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/positional-encoding/",
+    "destination": "/works/positional-encoding/",
     "permanent": true
   },
   {
@@ -6780,6 +7060,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/shape-putter",
+    "destination": "/works/shape-putter/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/shape-putter/",
+    "destination": "/works/shape-putter/",
+    "permanent": true
+  },
+  {
     "source": "/zh/sixline",
     "destination": "/works/sixline/",
     "permanent": true
@@ -7010,6 +7300,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/string-shuffle-picker",
+    "destination": "/works/string-shuffle-picker/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/string-shuffle-picker/",
+    "destination": "/works/string-shuffle-picker/",
+    "permanent": true
+  },
+  {
     "source": "/zh/substrate-generative-gallery",
     "destination": "/works/substrate-generative-gallery/",
     "permanent": true
@@ -7147,6 +7447,16 @@
   {
     "source": "/zh/the-folded-atlas/",
     "destination": "/works/the-folded-atlas/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/the-lineage",
+    "destination": "/works/the-lineage/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/the-lineage/",
+    "destination": "/works/the-lineage/",
     "permanent": true
   },
   {
@@ -7330,6 +7640,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/volleyball-positioning",
+    "destination": "/works/volleyball-positioning/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/volleyball-positioning/",
+    "destination": "/works/volleyball-positioning/",
+    "permanent": true
+  },
+  {
     "source": "/zh/voyager-light-day",
     "destination": "/works/voyager-light-day/",
     "permanent": true
@@ -7487,6 +7807,26 @@
   {
     "source": "/zh/woodblock-puzzle/",
     "destination": "/works/woodblock-puzzle/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/word-wizard",
+    "destination": "/works/word-wizard/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/word-wizard/",
+    "destination": "/works/word-wizard/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/wortkasten",
+    "destination": "/works/wortkasten/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/wortkasten/",
+    "destination": "/works/wortkasten/",
     "permanent": true
   },
   {
