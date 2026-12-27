@@ -975,6 +975,16 @@
       "permanent": true
     },
     {
+      "source": "/domino-show",
+      "destination": "/en/works/domino-show/",
+      "permanent": true
+    },
+    {
+      "source": "/domino-show/",
+      "destination": "/en/works/domino-show/",
+      "permanent": true
+    },
+    {
       "source": "/doughnut3d",
       "destination": "/en/works/doughnut3d/",
       "permanent": true
@@ -1062,6 +1072,16 @@
     {
       "source": "/ds-factory/",
       "destination": "/en/works/ds-factory/",
+      "permanent": true
+    },
+    {
+      "source": "/dtw-playground",
+      "destination": "/en/works/dtw-playground/",
+      "permanent": true
+    },
+    {
+      "source": "/dtw-playground/",
+      "destination": "/en/works/dtw-playground/",
       "permanent": true
     },
     {
@@ -2075,6 +2095,16 @@
       "permanent": true
     },
     {
+      "source": "/india-metro-atlas",
+      "destination": "/en/works/india-metro-atlas/",
+      "permanent": true
+    },
+    {
+      "source": "/india-metro-atlas/",
+      "destination": "/en/works/india-metro-atlas/",
+      "permanent": true
+    },
+    {
       "source": "/inference-lab",
       "destination": "/en/works/inference-lab/",
       "permanent": true
@@ -2345,6 +2375,16 @@
       "permanent": true
     },
     {
+      "source": "/lake-ripples",
+      "destination": "/en/works/lake-ripples/",
+      "permanent": true
+    },
+    {
+      "source": "/lake-ripples/",
+      "destination": "/en/works/lake-ripples/",
+      "permanent": true
+    },
+    {
       "source": "/lamplighters-log",
       "destination": "/en/works/lamplighters-log/",
       "permanent": true
@@ -2485,6 +2525,16 @@
       "permanent": true
     },
     {
+      "source": "/life-lab-grid",
+      "destination": "/en/works/life-lab-grid/",
+      "permanent": true
+    },
+    {
+      "source": "/life-lab-grid/",
+      "destination": "/en/works/life-lab-grid/",
+      "permanent": true
+    },
+    {
       "source": "/life-on-a-cube",
       "destination": "/en/works/life-on-a-cube/",
       "permanent": true
@@ -2502,6 +2552,16 @@
     {
       "source": "/light-and-optics/",
       "destination": "/en/works/light-and-optics/",
+      "permanent": true
+    },
+    {
+      "source": "/light-spot-planner",
+      "destination": "/en/works/light-spot-planner/",
+      "permanent": true
+    },
+    {
+      "source": "/light-spot-planner/",
+      "destination": "/en/works/light-spot-planner/",
       "permanent": true
     },
     {
@@ -2532,6 +2592,16 @@
     {
       "source": "/limpide/",
       "destination": "/en/works/limpide/",
+      "permanent": true
+    },
+    {
+      "source": "/line-engine",
+      "destination": "/en/works/line-engine/",
+      "permanent": true
+    },
+    {
+      "source": "/line-engine/",
+      "destination": "/en/works/line-engine/",
       "permanent": true
     },
     {
@@ -2702,6 +2772,16 @@
     {
       "source": "/matrix-typer/",
       "destination": "/en/works/matrix-typer/",
+      "permanent": true
+    },
+    {
+      "source": "/maze-path-lab",
+      "destination": "/en/works/maze-path-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/maze-path-lab/",
+      "destination": "/en/works/maze-path-lab/",
       "permanent": true
     },
     {
@@ -2985,6 +3065,16 @@
       "permanent": true
     },
     {
+      "source": "/ocean-specimens",
+      "destination": "/en/works/ocean-specimens/",
+      "permanent": true
+    },
+    {
+      "source": "/ocean-specimens/",
+      "destination": "/en/works/ocean-specimens/",
+      "permanent": true
+    },
+    {
       "source": "/ocula",
       "destination": "/en/works/ocula/",
       "permanent": true
@@ -3185,6 +3275,16 @@
       "permanent": true
     },
     {
+      "source": "/paper-shadowbox",
+      "destination": "/en/works/paper-shadowbox/",
+      "permanent": true
+    },
+    {
+      "source": "/paper-shadowbox/",
+      "destination": "/en/works/paper-shadowbox/",
+      "permanent": true
+    },
+    {
       "source": "/papertrails",
       "destination": "/en/works/papertrails/",
       "permanent": true
@@ -3222,6 +3322,16 @@
     {
       "source": "/pastel-monsters/",
       "destination": "/en/works/pastel-monsters/",
+      "permanent": true
+    },
+    {
+      "source": "/pattern-garden",
+      "destination": "/en/works/pattern-garden/",
+      "permanent": true
+    },
+    {
+      "source": "/pattern-garden/",
+      "destination": "/en/works/pattern-garden/",
       "permanent": true
     },
     {
@@ -3265,6 +3375,16 @@
       "permanent": true
     },
     {
+      "source": "/petri-patterns",
+      "destination": "/en/works/petri-patterns/",
+      "permanent": true
+    },
+    {
+      "source": "/petri-patterns/",
+      "destination": "/en/works/petri-patterns/",
+      "permanent": true
+    },
+    {
       "source": "/philosophy-map",
       "destination": "/en/works/philosophy-map/",
       "permanent": true
@@ -3282,6 +3402,16 @@
     {
       "source": "/phone-stage/",
       "destination": "/en/works/phone-stage/",
+      "permanent": true
+    },
+    {
+      "source": "/physarum-trails",
+      "destination": "/en/works/physarum-trails/",
+      "permanent": true
+    },
+    {
+      "source": "/physarum-trails/",
+      "destination": "/en/works/physarum-trails/",
       "permanent": true
     },
     {
@@ -3625,6 +3755,16 @@
       "permanent": true
     },
     {
+      "source": "/reptilia-antiqua",
+      "destination": "/en/works/reptilia-antiqua/",
+      "permanent": true
+    },
+    {
+      "source": "/reptilia-antiqua/",
+      "destination": "/en/works/reptilia-antiqua/",
+      "permanent": true
+    },
+    {
       "source": "/rhino-ev",
       "destination": "/en/works/rhino-ev/",
       "permanent": true
@@ -3775,6 +3915,16 @@
       "permanent": true
     },
     {
+      "source": "/science-lab-circuits",
+      "destination": "/en/works/science-lab-circuits/",
+      "permanent": true
+    },
+    {
+      "source": "/science-lab-circuits/",
+      "destination": "/en/works/science-lab-circuits/",
+      "permanent": true
+    },
+    {
       "source": "/seasonal-time-zones",
       "destination": "/en/works/seasonal-time-zones/",
       "permanent": true
@@ -3825,6 +3975,16 @@
       "permanent": true
     },
     {
+      "source": "/singapore-landmarks",
+      "destination": "/en/works/singapore-landmarks/",
+      "permanent": true
+    },
+    {
+      "source": "/singapore-landmarks/",
+      "destination": "/en/works/singapore-landmarks/",
+      "permanent": true
+    },
+    {
       "source": "/sixline",
       "destination": "/en/works/sixline/",
       "permanent": true
@@ -3832,6 +3992,16 @@
     {
       "source": "/sixline/",
       "destination": "/en/works/sixline/",
+      "permanent": true
+    },
+    {
+      "source": "/sketchbook-flow",
+      "destination": "/en/works/sketchbook-flow/",
+      "permanent": true
+    },
+    {
+      "source": "/sketchbook-flow/",
+      "destination": "/en/works/sketchbook-flow/",
       "permanent": true
     },
     {
@@ -3852,6 +4022,16 @@
     {
       "source": "/sky-lab/",
       "destination": "/en/works/sky-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/skyward-islands",
+      "destination": "/en/works/skyward-islands/",
+      "permanent": true
+    },
+    {
+      "source": "/skyward-islands/",
+      "destination": "/en/works/skyward-islands/",
       "permanent": true
     },
     {
@@ -3912,6 +4092,16 @@
     {
       "source": "/soft-machine/",
       "destination": "/en/works/soft-machine/",
+      "permanent": true
+    },
+    {
+      "source": "/solar-clock-orrery",
+      "destination": "/en/works/solar-clock-orrery/",
+      "permanent": true
+    },
+    {
+      "source": "/solar-clock-orrery/",
+      "destination": "/en/works/solar-clock-orrery/",
       "permanent": true
     },
     {
@@ -4175,6 +4365,16 @@
       "permanent": true
     },
     {
+      "source": "/tardigrade-tumble",
+      "destination": "/en/works/tardigrade-tumble/",
+      "permanent": true
+    },
+    {
+      "source": "/tardigrade-tumble/",
+      "destination": "/en/works/tardigrade-tumble/",
+      "permanent": true
+    },
+    {
       "source": "/tea-nook",
       "destination": "/en/works/tea-nook/",
       "permanent": true
@@ -4312,6 +4512,16 @@
     {
       "source": "/tic-tac-go-insane/",
       "destination": "/en/works/tic-tac-go-insane/",
+      "permanent": true
+    },
+    {
+      "source": "/tic-tac-toe-cube",
+      "destination": "/en/works/tic-tac-toe-cube/",
+      "permanent": true
+    },
+    {
+      "source": "/tic-tac-toe-cube/",
+      "destination": "/en/works/tic-tac-toe-cube/",
       "permanent": true
     },
     {
@@ -4642,6 +4852,16 @@
     {
       "source": "/whatcounty/",
       "destination": "/en/works/whatcounty/",
+      "permanent": true
+    },
+    {
+      "source": "/where-words-live",
+      "destination": "/en/works/where-words-live/",
+      "permanent": true
+    },
+    {
+      "source": "/where-words-live/",
+      "destination": "/en/works/where-words-live/",
       "permanent": true
     },
     {
@@ -5735,6 +5955,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/domino-show",
+      "destination": "/works/domino-show/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/domino-show/",
+      "destination": "/works/domino-show/",
+      "permanent": true
+    },
+    {
       "source": "/zh/doughnut3d",
       "destination": "/works/doughnut3d/",
       "permanent": true
@@ -5822,6 +6052,16 @@
     {
       "source": "/zh/ds-factory/",
       "destination": "/works/ds-factory/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/dtw-playground",
+      "destination": "/works/dtw-playground/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/dtw-playground/",
+      "destination": "/works/dtw-playground/",
       "permanent": true
     },
     {
@@ -6835,6 +7075,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/india-metro-atlas",
+      "destination": "/works/india-metro-atlas/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/india-metro-atlas/",
+      "destination": "/works/india-metro-atlas/",
+      "permanent": true
+    },
+    {
       "source": "/zh/inference-lab",
       "destination": "/works/inference-lab/",
       "permanent": true
@@ -7105,6 +7355,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/lake-ripples",
+      "destination": "/works/lake-ripples/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/lake-ripples/",
+      "destination": "/works/lake-ripples/",
+      "permanent": true
+    },
+    {
       "source": "/zh/lamplighters-log",
       "destination": "/works/lamplighters-log/",
       "permanent": true
@@ -7245,6 +7505,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/life-lab-grid",
+      "destination": "/works/life-lab-grid/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/life-lab-grid/",
+      "destination": "/works/life-lab-grid/",
+      "permanent": true
+    },
+    {
       "source": "/zh/life-on-a-cube",
       "destination": "/works/life-on-a-cube/",
       "permanent": true
@@ -7262,6 +7532,16 @@
     {
       "source": "/zh/light-and-optics/",
       "destination": "/works/light-and-optics/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/light-spot-planner",
+      "destination": "/works/light-spot-planner/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/light-spot-planner/",
+      "destination": "/works/light-spot-planner/",
       "permanent": true
     },
     {
@@ -7292,6 +7572,16 @@
     {
       "source": "/zh/limpide/",
       "destination": "/works/limpide/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/line-engine",
+      "destination": "/works/line-engine/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/line-engine/",
+      "destination": "/works/line-engine/",
       "permanent": true
     },
     {
@@ -7462,6 +7752,16 @@
     {
       "source": "/zh/matrix-typer/",
       "destination": "/works/matrix-typer/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/maze-path-lab",
+      "destination": "/works/maze-path-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/maze-path-lab/",
+      "destination": "/works/maze-path-lab/",
       "permanent": true
     },
     {
@@ -7745,6 +8045,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/ocean-specimens",
+      "destination": "/works/ocean-specimens/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/ocean-specimens/",
+      "destination": "/works/ocean-specimens/",
+      "permanent": true
+    },
+    {
       "source": "/zh/ocula",
       "destination": "/works/ocula/",
       "permanent": true
@@ -7945,6 +8255,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/paper-shadowbox",
+      "destination": "/works/paper-shadowbox/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/paper-shadowbox/",
+      "destination": "/works/paper-shadowbox/",
+      "permanent": true
+    },
+    {
       "source": "/zh/papertrails",
       "destination": "/works/papertrails/",
       "permanent": true
@@ -7982,6 +8302,16 @@
     {
       "source": "/zh/pastel-monsters/",
       "destination": "/works/pastel-monsters/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/pattern-garden",
+      "destination": "/works/pattern-garden/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/pattern-garden/",
+      "destination": "/works/pattern-garden/",
       "permanent": true
     },
     {
@@ -8025,6 +8355,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/petri-patterns",
+      "destination": "/works/petri-patterns/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/petri-patterns/",
+      "destination": "/works/petri-patterns/",
+      "permanent": true
+    },
+    {
       "source": "/zh/philosophy-map",
       "destination": "/works/philosophy-map/",
       "permanent": true
@@ -8042,6 +8382,16 @@
     {
       "source": "/zh/phone-stage/",
       "destination": "/works/phone-stage/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/physarum-trails",
+      "destination": "/works/physarum-trails/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/physarum-trails/",
+      "destination": "/works/physarum-trails/",
       "permanent": true
     },
     {
@@ -8385,6 +8735,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/reptilia-antiqua",
+      "destination": "/works/reptilia-antiqua/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/reptilia-antiqua/",
+      "destination": "/works/reptilia-antiqua/",
+      "permanent": true
+    },
+    {
       "source": "/zh/rhino-ev",
       "destination": "/works/rhino-ev/",
       "permanent": true
@@ -8535,6 +8895,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/science-lab-circuits",
+      "destination": "/works/science-lab-circuits/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/science-lab-circuits/",
+      "destination": "/works/science-lab-circuits/",
+      "permanent": true
+    },
+    {
       "source": "/zh/seasonal-time-zones",
       "destination": "/works/seasonal-time-zones/",
       "permanent": true
@@ -8585,6 +8955,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/singapore-landmarks",
+      "destination": "/works/singapore-landmarks/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/singapore-landmarks/",
+      "destination": "/works/singapore-landmarks/",
+      "permanent": true
+    },
+    {
       "source": "/zh/sixline",
       "destination": "/works/sixline/",
       "permanent": true
@@ -8592,6 +8972,16 @@
     {
       "source": "/zh/sixline/",
       "destination": "/works/sixline/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/sketchbook-flow",
+      "destination": "/works/sketchbook-flow/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/sketchbook-flow/",
+      "destination": "/works/sketchbook-flow/",
       "permanent": true
     },
     {
@@ -8612,6 +9002,16 @@
     {
       "source": "/zh/sky-lab/",
       "destination": "/works/sky-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/skyward-islands",
+      "destination": "/works/skyward-islands/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/skyward-islands/",
+      "destination": "/works/skyward-islands/",
       "permanent": true
     },
     {
@@ -8672,6 +9072,16 @@
     {
       "source": "/zh/soft-machine/",
       "destination": "/works/soft-machine/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/solar-clock-orrery",
+      "destination": "/works/solar-clock-orrery/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/solar-clock-orrery/",
+      "destination": "/works/solar-clock-orrery/",
       "permanent": true
     },
     {
@@ -8935,6 +9345,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/tardigrade-tumble",
+      "destination": "/works/tardigrade-tumble/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/tardigrade-tumble/",
+      "destination": "/works/tardigrade-tumble/",
+      "permanent": true
+    },
+    {
       "source": "/zh/tea-nook",
       "destination": "/works/tea-nook/",
       "permanent": true
@@ -9072,6 +9492,16 @@
     {
       "source": "/zh/tic-tac-go-insane/",
       "destination": "/works/tic-tac-go-insane/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/tic-tac-toe-cube",
+      "destination": "/works/tic-tac-toe-cube/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/tic-tac-toe-cube/",
+      "destination": "/works/tic-tac-toe-cube/",
       "permanent": true
     },
     {
@@ -9402,6 +9832,16 @@
     {
       "source": "/zh/whatcounty/",
       "destination": "/works/whatcounty/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/where-words-live",
+      "destination": "/works/where-words-live/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/where-words-live/",
+      "destination": "/works/where-words-live/",
       "permanent": true
     },
     {
