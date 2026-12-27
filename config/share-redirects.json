@@ -30,6 +30,16 @@
     "permanent": true
   },
   {
+    "source": "/aetheris",
+    "destination": "/en/works/aetheris/",
+    "permanent": true
+  },
+  {
+    "source": "/aetheris/",
+    "destination": "/en/works/aetheris/",
+    "permanent": true
+  },
+  {
     "source": "/afterlight",
     "destination": "/en/works/afterlight/",
     "permanent": true
@@ -140,6 +150,16 @@
     "permanent": true
   },
   {
+    "source": "/astrodeck",
+    "destination": "/en/works/astrodeck/",
+    "permanent": true
+  },
+  {
+    "source": "/astrodeck/",
+    "destination": "/en/works/astrodeck/",
+    "permanent": true
+  },
+  {
     "source": "/astrolabacus",
     "destination": "/en/works/astrolabacus/",
     "permanent": true
@@ -187,6 +207,16 @@
   {
     "source": "/attractor-plotter-gazer/",
     "destination": "/en/works/attractor-plotter-gazer/",
+    "permanent": true
+  },
+  {
+    "source": "/aurelia-isle-of-light",
+    "destination": "/en/works/aurelia-isle-of-light/",
+    "permanent": true
+  },
+  {
+    "source": "/aurelia-isle-of-light/",
+    "destination": "/en/works/aurelia-isle-of-light/",
     "permanent": true
   },
   {
@@ -300,6 +330,16 @@
     "permanent": true
   },
   {
+    "source": "/bloom-field",
+    "destination": "/en/works/bloom-field/",
+    "permanent": true
+  },
+  {
+    "source": "/bloom-field/",
+    "destination": "/en/works/bloom-field/",
+    "permanent": true
+  },
+  {
     "source": "/bloom-hop",
     "destination": "/en/works/bloom-hop/",
     "permanent": true
@@ -387,6 +427,16 @@
   {
     "source": "/broccoli-challenge/",
     "destination": "/en/works/broccoli-challenge/",
+    "permanent": true
+  },
+  {
+    "source": "/cabinet-of-curiosities",
+    "destination": "/en/works/cabinet-of-curiosities/",
+    "permanent": true
+  },
+  {
+    "source": "/cabinet-of-curiosities/",
+    "destination": "/en/works/cabinet-of-curiosities/",
     "permanent": true
   },
   {
@@ -740,6 +790,16 @@
     "permanent": true
   },
   {
+    "source": "/cube-lab",
+    "destination": "/en/works/cube-lab/",
+    "permanent": true
+  },
+  {
+    "source": "/cube-lab/",
+    "destination": "/en/works/cube-lab/",
+    "permanent": true
+  },
+  {
     "source": "/deep-catch",
     "destination": "/en/works/deep-catch/",
     "permanent": true
@@ -1037,6 +1097,16 @@
   {
     "source": "/exploded-machines/",
     "destination": "/en/works/exploded-machines/",
+    "permanent": true
+  },
+  {
+    "source": "/eyescapes",
+    "destination": "/en/works/eyescapes/",
+    "permanent": true
+  },
+  {
+    "source": "/eyescapes/",
+    "destination": "/en/works/eyescapes/",
     "permanent": true
   },
   {
@@ -1430,6 +1500,16 @@
     "permanent": true
   },
   {
+    "source": "/groove-sixteen",
+    "destination": "/en/works/groove-sixteen/",
+    "permanent": true
+  },
+  {
+    "source": "/groove-sixteen/",
+    "destination": "/en/works/groove-sixteen/",
+    "permanent": true
+  },
+  {
     "source": "/guia-tv-hoy",
     "destination": "/en/works/guia-tv-hoy/",
     "permanent": true
@@ -1437,6 +1517,16 @@
   {
     "source": "/guia-tv-hoy/",
     "destination": "/en/works/guia-tv-hoy/",
+    "permanent": true
+  },
+  {
+    "source": "/guitar-grimoire",
+    "destination": "/en/works/guitar-grimoire/",
+    "permanent": true
+  },
+  {
+    "source": "/guitar-grimoire/",
+    "destination": "/en/works/guitar-grimoire/",
     "permanent": true
   },
   {
@@ -1697,6 +1787,16 @@
   {
     "source": "/hyperbrick/",
     "destination": "/en/works/hyperbrick/",
+    "permanent": true
+  },
+  {
+    "source": "/hypersynth-4d",
+    "destination": "/en/works/hypersynth-4d/",
+    "permanent": true
+  },
+  {
+    "source": "/hypersynth-4d/",
+    "destination": "/en/works/hypersynth-4d/",
     "permanent": true
   },
   {
@@ -2200,6 +2300,16 @@
     "permanent": true
   },
   {
+    "source": "/lost-valley-turning",
+    "destination": "/en/works/lost-valley-turning/",
+    "permanent": true
+  },
+  {
+    "source": "/lost-valley-turning/",
+    "destination": "/en/works/lost-valley-turning/",
+    "permanent": true
+  },
+  {
     "source": "/loves-word-game",
     "destination": "/en/works/loves-word-game/",
     "permanent": true
@@ -2347,6 +2457,16 @@
   {
     "source": "/mochi-breakout/",
     "destination": "/en/works/mochi-breakout/",
+    "permanent": true
+  },
+  {
+    "source": "/mockscii",
+    "destination": "/en/works/mockscii/",
+    "permanent": true
+  },
+  {
+    "source": "/mockscii/",
+    "destination": "/en/works/mockscii/",
     "permanent": true
   },
   {
@@ -2750,6 +2870,16 @@
     "permanent": true
   },
   {
+    "source": "/percosim",
+    "destination": "/en/works/percosim/",
+    "permanent": true
+  },
+  {
+    "source": "/percosim/",
+    "destination": "/en/works/percosim/",
+    "permanent": true
+  },
+  {
     "source": "/petalwake",
     "destination": "/en/works/petalwake/",
     "permanent": true
@@ -2817,6 +2947,16 @@
   {
     "source": "/pinball-ui/",
     "destination": "/en/works/pinball-ui/",
+    "permanent": true
+  },
+  {
+    "source": "/pixel-princess-platformer",
+    "destination": "/en/works/pixel-princess-platformer/",
+    "permanent": true
+  },
+  {
+    "source": "/pixel-princess-platformer/",
+    "destination": "/en/works/pixel-princess-platformer/",
     "permanent": true
   },
   {
@@ -2970,6 +3110,16 @@
     "permanent": true
   },
   {
+    "source": "/project-chess",
+    "destination": "/en/works/project-chess/",
+    "permanent": true
+  },
+  {
+    "source": "/project-chess/",
+    "destination": "/en/works/project-chess/",
+    "permanent": true
+  },
+  {
     "source": "/project-wednesday",
     "destination": "/en/works/project-wednesday/",
     "permanent": true
@@ -3037,6 +3187,16 @@
   {
     "source": "/quantum-eraser/",
     "destination": "/en/works/quantum-eraser/",
+    "permanent": true
+  },
+  {
+    "source": "/quickdraw-explorer",
+    "destination": "/en/works/quickdraw-explorer/",
+    "permanent": true
+  },
+  {
+    "source": "/quickdraw-explorer/",
+    "destination": "/en/works/quickdraw-explorer/",
     "permanent": true
   },
   {
@@ -3247,6 +3407,16 @@
   {
     "source": "/senbazuru/",
     "destination": "/en/works/senbazuru/",
+    "permanent": true
+  },
+  {
+    "source": "/shadowl",
+    "destination": "/en/works/shadowl/",
+    "permanent": true
+  },
+  {
+    "source": "/shadowl/",
+    "destination": "/en/works/shadowl/",
     "permanent": true
   },
   {
@@ -3507,6 +3677,16 @@
   {
     "source": "/string-shuffle-picker/",
     "destination": "/en/works/string-shuffle-picker/",
+    "permanent": true
+  },
+  {
+    "source": "/study-goal-planner",
+    "destination": "/en/works/study-goal-planner/",
+    "permanent": true
+  },
+  {
+    "source": "/study-goal-planner/",
+    "destination": "/en/works/study-goal-planner/",
     "permanent": true
   },
   {
@@ -4160,6 +4340,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/aetheris",
+    "destination": "/works/aetheris/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/aetheris/",
+    "destination": "/works/aetheris/",
+    "permanent": true
+  },
+  {
     "source": "/zh/afterlight",
     "destination": "/works/afterlight/",
     "permanent": true
@@ -4270,6 +4460,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/astrodeck",
+    "destination": "/works/astrodeck/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/astrodeck/",
+    "destination": "/works/astrodeck/",
+    "permanent": true
+  },
+  {
     "source": "/zh/astrolabacus",
     "destination": "/works/astrolabacus/",
     "permanent": true
@@ -4317,6 +4517,16 @@
   {
     "source": "/zh/attractor-plotter-gazer/",
     "destination": "/works/attractor-plotter-gazer/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/aurelia-isle-of-light",
+    "destination": "/works/aurelia-isle-of-light/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/aurelia-isle-of-light/",
+    "destination": "/works/aurelia-isle-of-light/",
     "permanent": true
   },
   {
@@ -4430,6 +4640,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/bloom-field",
+    "destination": "/works/bloom-field/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/bloom-field/",
+    "destination": "/works/bloom-field/",
+    "permanent": true
+  },
+  {
     "source": "/zh/bloom-hop",
     "destination": "/works/bloom-hop/",
     "permanent": true
@@ -4517,6 +4737,16 @@
   {
     "source": "/zh/broccoli-challenge/",
     "destination": "/works/broccoli-challenge/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/cabinet-of-curiosities",
+    "destination": "/works/cabinet-of-curiosities/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/cabinet-of-curiosities/",
+    "destination": "/works/cabinet-of-curiosities/",
     "permanent": true
   },
   {
@@ -4870,6 +5100,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/cube-lab",
+    "destination": "/works/cube-lab/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/cube-lab/",
+    "destination": "/works/cube-lab/",
+    "permanent": true
+  },
+  {
     "source": "/zh/deep-catch",
     "destination": "/works/deep-catch/",
     "permanent": true
@@ -5167,6 +5407,16 @@
   {
     "source": "/zh/exploded-machines/",
     "destination": "/works/exploded-machines/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/eyescapes",
+    "destination": "/works/eyescapes/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/eyescapes/",
+    "destination": "/works/eyescapes/",
     "permanent": true
   },
   {
@@ -5560,6 +5810,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/groove-sixteen",
+    "destination": "/works/groove-sixteen/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/groove-sixteen/",
+    "destination": "/works/groove-sixteen/",
+    "permanent": true
+  },
+  {
     "source": "/zh/guia-tv-hoy",
     "destination": "/works/guia-tv-hoy/",
     "permanent": true
@@ -5567,6 +5827,16 @@
   {
     "source": "/zh/guia-tv-hoy/",
     "destination": "/works/guia-tv-hoy/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/guitar-grimoire",
+    "destination": "/works/guitar-grimoire/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/guitar-grimoire/",
+    "destination": "/works/guitar-grimoire/",
     "permanent": true
   },
   {
@@ -5827,6 +6097,16 @@
   {
     "source": "/zh/hyperbrick/",
     "destination": "/works/hyperbrick/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/hypersynth-4d",
+    "destination": "/works/hypersynth-4d/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/hypersynth-4d/",
+    "destination": "/works/hypersynth-4d/",
     "permanent": true
   },
   {
@@ -6330,6 +6610,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/lost-valley-turning",
+    "destination": "/works/lost-valley-turning/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/lost-valley-turning/",
+    "destination": "/works/lost-valley-turning/",
+    "permanent": true
+  },
+  {
     "source": "/zh/loves-word-game",
     "destination": "/works/loves-word-game/",
     "permanent": true
@@ -6477,6 +6767,16 @@
   {
     "source": "/zh/mochi-breakout/",
     "destination": "/works/mochi-breakout/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/mockscii",
+    "destination": "/works/mockscii/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/mockscii/",
+    "destination": "/works/mockscii/",
     "permanent": true
   },
   {
@@ -6880,6 +7180,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/percosim",
+    "destination": "/works/percosim/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/percosim/",
+    "destination": "/works/percosim/",
+    "permanent": true
+  },
+  {
     "source": "/zh/petalwake",
     "destination": "/works/petalwake/",
     "permanent": true
@@ -6947,6 +7257,16 @@
   {
     "source": "/zh/pinball-ui/",
     "destination": "/works/pinball-ui/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/pixel-princess-platformer",
+    "destination": "/works/pixel-princess-platformer/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/pixel-princess-platformer/",
+    "destination": "/works/pixel-princess-platformer/",
     "permanent": true
   },
   {
@@ -7100,6 +7420,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/project-chess",
+    "destination": "/works/project-chess/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/project-chess/",
+    "destination": "/works/project-chess/",
+    "permanent": true
+  },
+  {
     "source": "/zh/project-wednesday",
     "destination": "/works/project-wednesday/",
     "permanent": true
@@ -7167,6 +7497,16 @@
   {
     "source": "/zh/quantum-eraser/",
     "destination": "/works/quantum-eraser/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/quickdraw-explorer",
+    "destination": "/works/quickdraw-explorer/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/quickdraw-explorer/",
+    "destination": "/works/quickdraw-explorer/",
     "permanent": true
   },
   {
@@ -7377,6 +7717,16 @@
   {
     "source": "/zh/senbazuru/",
     "destination": "/works/senbazuru/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/shadowl",
+    "destination": "/works/shadowl/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/shadowl/",
+    "destination": "/works/shadowl/",
     "permanent": true
   },
   {
@@ -7637,6 +7987,16 @@
   {
     "source": "/zh/string-shuffle-picker/",
     "destination": "/works/string-shuffle-picker/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/study-goal-planner",
+    "destination": "/works/study-goal-planner/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/study-goal-planner/",
+    "destination": "/works/study-goal-planner/",
     "permanent": true
   },
   {
