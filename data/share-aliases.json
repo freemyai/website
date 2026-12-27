@@ -2,6 +2,42 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "map-of-tectonic-plates",
+      "share_slug": "map-of-tectonic-plates",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "cuohongxian",
+      "share_slug": "cuohongxian",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "convert-cups-to-grams",
+      "share_slug": "convert-cups-to-grams",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "find-my-county",
+      "share_slug": "find-my-county",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "us-school-calendars",
+      "share_slug": "us-school-calendars",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "whatcounty",
+      "share_slug": "whatcounty",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "aurelia-isle-of-light",
       "share_slug": "aurelia-isle-of-light",
       "previous_slugs": [],

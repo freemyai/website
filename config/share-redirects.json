@@ -740,6 +740,16 @@
     "permanent": true
   },
   {
+    "source": "/convert-cups-to-grams",
+    "destination": "/en/works/convert-cups-to-grams/",
+    "permanent": true
+  },
+  {
+    "source": "/convert-cups-to-grams/",
+    "destination": "/en/works/convert-cups-to-grams/",
+    "permanent": true
+  },
+  {
     "source": "/copernican-puzzle",
     "destination": "/en/works/copernican-puzzle/",
     "permanent": true
@@ -797,6 +807,16 @@
   {
     "source": "/cube-lab/",
     "destination": "/en/works/cube-lab/",
+    "permanent": true
+  },
+  {
+    "source": "/cuohongxian",
+    "destination": "/en/works/cuohongxian/",
+    "permanent": true
+  },
+  {
+    "source": "/cuohongxian/",
+    "destination": "/en/works/cuohongxian/",
     "permanent": true
   },
   {
@@ -1197,6 +1217,16 @@
   {
     "source": "/find-books-in-order/",
     "destination": "/en/works/find-books-in-order/",
+    "permanent": true
+  },
+  {
+    "source": "/find-my-county",
+    "destination": "/en/works/find-my-county/",
+    "permanent": true
+  },
+  {
+    "source": "/find-my-county/",
+    "destination": "/en/works/find-my-county/",
     "permanent": true
   },
   {
@@ -2367,6 +2397,16 @@
   {
     "source": "/mancala-stones/",
     "destination": "/en/works/mancala-stones/",
+    "permanent": true
+  },
+  {
+    "source": "/map-of-tectonic-plates",
+    "destination": "/en/works/map-of-tectonic-plates/",
+    "permanent": true
+  },
+  {
+    "source": "/map-of-tectonic-plates/",
+    "destination": "/en/works/map-of-tectonic-plates/",
     "permanent": true
   },
   {
@@ -4020,6 +4060,16 @@
     "permanent": true
   },
   {
+    "source": "/us-school-calendars",
+    "destination": "/en/works/us-school-calendars/",
+    "permanent": true
+  },
+  {
+    "source": "/us-school-calendars/",
+    "destination": "/en/works/us-school-calendars/",
+    "permanent": true
+  },
+  {
     "source": "/v8-engine",
     "destination": "/en/works/v8-engine/",
     "permanent": true
@@ -4167,6 +4217,16 @@
   {
     "source": "/what-the-water-keeps/",
     "destination": "/en/works/what-the-water-keeps/",
+    "permanent": true
+  },
+  {
+    "source": "/whatcounty",
+    "destination": "/en/works/whatcounty/",
+    "permanent": true
+  },
+  {
+    "source": "/whatcounty/",
+    "destination": "/en/works/whatcounty/",
     "permanent": true
   },
   {
@@ -5050,6 +5110,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/convert-cups-to-grams",
+    "destination": "/works/convert-cups-to-grams/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/convert-cups-to-grams/",
+    "destination": "/works/convert-cups-to-grams/",
+    "permanent": true
+  },
+  {
     "source": "/zh/copernican-puzzle",
     "destination": "/works/copernican-puzzle/",
     "permanent": true
@@ -5107,6 +5177,16 @@
   {
     "source": "/zh/cube-lab/",
     "destination": "/works/cube-lab/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/cuohongxian",
+    "destination": "/works/cuohongxian/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/cuohongxian/",
+    "destination": "/works/cuohongxian/",
     "permanent": true
   },
   {
@@ -5507,6 +5587,16 @@
   {
     "source": "/zh/find-books-in-order/",
     "destination": "/works/find-books-in-order/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/find-my-county",
+    "destination": "/works/find-my-county/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/find-my-county/",
+    "destination": "/works/find-my-county/",
     "permanent": true
   },
   {
@@ -6677,6 +6767,16 @@
   {
     "source": "/zh/mancala-stones/",
     "destination": "/works/mancala-stones/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/map-of-tectonic-plates",
+    "destination": "/works/map-of-tectonic-plates/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/map-of-tectonic-plates/",
+    "destination": "/works/map-of-tectonic-plates/",
     "permanent": true
   },
   {
@@ -8330,6 +8430,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/us-school-calendars",
+    "destination": "/works/us-school-calendars/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/us-school-calendars/",
+    "destination": "/works/us-school-calendars/",
+    "permanent": true
+  },
+  {
     "source": "/zh/v8-engine",
     "destination": "/works/v8-engine/",
     "permanent": true
@@ -8477,6 +8587,16 @@
   {
     "source": "/zh/what-the-water-keeps/",
     "destination": "/works/what-the-water-keeps/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/whatcounty",
+    "destination": "/works/whatcounty/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/whatcounty/",
+    "destination": "/works/whatcounty/",
     "permanent": true
   },
   {
