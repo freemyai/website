@@ -80,6 +80,16 @@
     "permanent": true
   },
   {
+    "source": "/aloha-surf",
+    "destination": "/en/works/aloha-surf/",
+    "permanent": true
+  },
+  {
+    "source": "/aloha-surf/",
+    "destination": "/en/works/aloha-surf/",
+    "permanent": true
+  },
+  {
     "source": "/ana-4d",
     "destination": "/en/works/ana-4d/",
     "permanent": true
@@ -210,6 +220,16 @@
     "permanent": true
   },
   {
+    "source": "/base-systems-abacus",
+    "destination": "/en/works/base-systems-abacus/",
+    "permanent": true
+  },
+  {
+    "source": "/base-systems-abacus/",
+    "destination": "/en/works/base-systems-abacus/",
+    "permanent": true
+  },
+  {
     "source": "/battle-drones",
     "destination": "/en/works/battle-drones/",
     "permanent": true
@@ -217,6 +237,16 @@
   {
     "source": "/battle-drones/",
     "destination": "/en/works/battle-drones/",
+    "permanent": true
+  },
+  {
+    "source": "/beanscape",
+    "destination": "/en/works/beanscape/",
+    "permanent": true
+  },
+  {
+    "source": "/beanscape/",
+    "destination": "/en/works/beanscape/",
     "permanent": true
   },
   {
@@ -680,6 +710,16 @@
     "permanent": true
   },
   {
+    "source": "/count-trunk",
+    "destination": "/en/works/count-trunk/",
+    "permanent": true
+  },
+  {
+    "source": "/count-trunk/",
+    "destination": "/en/works/count-trunk/",
+    "permanent": true
+  },
+  {
     "source": "/crab-dash",
     "destination": "/en/works/crab-dash/",
     "permanent": true
@@ -707,6 +747,16 @@
   {
     "source": "/deep-catch/",
     "destination": "/en/works/deep-catch/",
+    "permanent": true
+  },
+  {
+    "source": "/deep-field",
+    "destination": "/en/works/deep-field/",
+    "permanent": true
+  },
+  {
+    "source": "/deep-field/",
+    "destination": "/en/works/deep-field/",
     "permanent": true
   },
   {
@@ -1120,6 +1170,16 @@
     "permanent": true
   },
   {
+    "source": "/flag-studio",
+    "destination": "/en/works/flag-studio/",
+    "permanent": true
+  },
+  {
+    "source": "/flag-studio/",
+    "destination": "/en/works/flag-studio/",
+    "permanent": true
+  },
+  {
     "source": "/flipsmith",
     "destination": "/en/works/flipsmith/",
     "permanent": true
@@ -1357,6 +1417,16 @@
   {
     "source": "/goldfish-tank/",
     "destination": "/en/works/goldfish-tank/",
+    "permanent": true
+  },
+  {
+    "source": "/grass-route",
+    "destination": "/en/works/grass-route/",
+    "permanent": true
+  },
+  {
+    "source": "/grass-route/",
+    "destination": "/en/works/grass-route/",
     "permanent": true
   },
   {
@@ -1810,6 +1880,16 @@
     "permanent": true
   },
   {
+    "source": "/kerr-photon-trails",
+    "destination": "/en/works/kerr-photon-trails/",
+    "permanent": true
+  },
+  {
+    "source": "/kerr-photon-trails/",
+    "destination": "/en/works/kerr-photon-trails/",
+    "permanent": true
+  },
+  {
     "source": "/ketsuro",
     "destination": "/en/works/ketsuro/",
     "permanent": true
@@ -2140,6 +2220,16 @@
     "permanent": true
   },
   {
+    "source": "/macaronnerie",
+    "destination": "/en/works/macaronnerie/",
+    "permanent": true
+  },
+  {
+    "source": "/macaronnerie/",
+    "destination": "/en/works/macaronnerie/",
+    "permanent": true
+  },
+  {
     "source": "/magic-english-buddy",
     "destination": "/en/works/magic-english-buddy/",
     "permanent": true
@@ -2157,6 +2247,16 @@
   {
     "source": "/maher-magic-puzzle/",
     "destination": "/en/works/maher-magic-puzzle/",
+    "permanent": true
+  },
+  {
+    "source": "/mancala-stones",
+    "destination": "/en/works/mancala-stones/",
+    "permanent": true
+  },
+  {
+    "source": "/mancala-stones/",
+    "destination": "/en/works/mancala-stones/",
     "permanent": true
   },
   {
@@ -2227,6 +2327,16 @@
   {
     "source": "/metz-crossroads/",
     "destination": "/en/works/metz-crossroads/",
+    "permanent": true
+  },
+  {
+    "source": "/middle-world-atlas",
+    "destination": "/en/works/middle-world-atlas/",
+    "permanent": true
+  },
+  {
+    "source": "/middle-world-atlas/",
+    "destination": "/en/works/middle-world-atlas/",
     "permanent": true
   },
   {
@@ -2550,6 +2660,16 @@
     "permanent": true
   },
   {
+    "source": "/outfit-avatar",
+    "destination": "/en/works/outfit-avatar/",
+    "permanent": true
+  },
+  {
+    "source": "/outfit-avatar/",
+    "destination": "/en/works/outfit-avatar/",
+    "permanent": true
+  },
+  {
     "source": "/owl-pellet-lab",
     "destination": "/en/works/owl-pellet-lab/",
     "permanent": true
@@ -2790,6 +2910,16 @@
     "permanent": true
   },
   {
+    "source": "/poincare-recurrence",
+    "destination": "/en/works/poincare-recurrence/",
+    "permanent": true
+  },
+  {
+    "source": "/poincare-recurrence/",
+    "destination": "/en/works/poincare-recurrence/",
+    "permanent": true
+  },
+  {
     "source": "/polybop",
     "destination": "/en/works/polybop/",
     "permanent": true
@@ -2910,6 +3040,16 @@
     "permanent": true
   },
   {
+    "source": "/race-to-the-shuk",
+    "destination": "/en/works/race-to-the-shuk/",
+    "permanent": true
+  },
+  {
+    "source": "/race-to-the-shuk/",
+    "destination": "/en/works/race-to-the-shuk/",
+    "permanent": true
+  },
+  {
     "source": "/reefglass",
     "destination": "/en/works/reefglass/",
     "permanent": true
@@ -2957,6 +3097,16 @@
   {
     "source": "/ring-and-roll/",
     "destination": "/en/works/ring-and-roll/",
+    "permanent": true
+  },
+  {
+    "source": "/ring-drift",
+    "destination": "/en/works/ring-drift/",
+    "permanent": true
+  },
+  {
+    "source": "/ring-drift/",
+    "destination": "/en/works/ring-drift/",
     "permanent": true
   },
   {
@@ -3440,6 +3590,16 @@
     "permanent": true
   },
   {
+    "source": "/tee-minus-nine",
+    "destination": "/en/works/tee-minus-nine/",
+    "permanent": true
+  },
+  {
+    "source": "/tee-minus-nine/",
+    "destination": "/en/works/tee-minus-nine/",
+    "permanent": true
+  },
+  {
     "source": "/telepage",
     "destination": "/en/works/telepage/",
     "permanent": true
@@ -3517,6 +3677,26 @@
   {
     "source": "/there-is-a-sofa/",
     "destination": "/en/works/there-is-a-sofa/",
+    "permanent": true
+  },
+  {
+    "source": "/threejs-scenes",
+    "destination": "/en/works/threejs-scenes/",
+    "permanent": true
+  },
+  {
+    "source": "/threejs-scenes/",
+    "destination": "/en/works/threejs-scenes/",
+    "permanent": true
+  },
+  {
+    "source": "/tic-tac-go-insane",
+    "destination": "/en/works/tic-tac-go-insane/",
+    "permanent": true
+  },
+  {
+    "source": "/tic-tac-go-insane/",
+    "destination": "/en/works/tic-tac-go-insane/",
     "permanent": true
   },
   {
@@ -4030,6 +4210,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/aloha-surf",
+    "destination": "/works/aloha-surf/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/aloha-surf/",
+    "destination": "/works/aloha-surf/",
+    "permanent": true
+  },
+  {
     "source": "/zh/ana-4d",
     "destination": "/works/ana-4d/",
     "permanent": true
@@ -4160,6 +4350,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/base-systems-abacus",
+    "destination": "/works/base-systems-abacus/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/base-systems-abacus/",
+    "destination": "/works/base-systems-abacus/",
+    "permanent": true
+  },
+  {
     "source": "/zh/battle-drones",
     "destination": "/works/battle-drones/",
     "permanent": true
@@ -4167,6 +4367,16 @@
   {
     "source": "/zh/battle-drones/",
     "destination": "/works/battle-drones/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/beanscape",
+    "destination": "/works/beanscape/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/beanscape/",
+    "destination": "/works/beanscape/",
     "permanent": true
   },
   {
@@ -4630,6 +4840,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/count-trunk",
+    "destination": "/works/count-trunk/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/count-trunk/",
+    "destination": "/works/count-trunk/",
+    "permanent": true
+  },
+  {
     "source": "/zh/crab-dash",
     "destination": "/works/crab-dash/",
     "permanent": true
@@ -4657,6 +4877,16 @@
   {
     "source": "/zh/deep-catch/",
     "destination": "/works/deep-catch/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/deep-field",
+    "destination": "/works/deep-field/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/deep-field/",
+    "destination": "/works/deep-field/",
     "permanent": true
   },
   {
@@ -5070,6 +5300,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/flag-studio",
+    "destination": "/works/flag-studio/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/flag-studio/",
+    "destination": "/works/flag-studio/",
+    "permanent": true
+  },
+  {
     "source": "/zh/flipsmith",
     "destination": "/works/flipsmith/",
     "permanent": true
@@ -5307,6 +5547,16 @@
   {
     "source": "/zh/goldfish-tank/",
     "destination": "/works/goldfish-tank/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/grass-route",
+    "destination": "/works/grass-route/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/grass-route/",
+    "destination": "/works/grass-route/",
     "permanent": true
   },
   {
@@ -5760,6 +6010,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/kerr-photon-trails",
+    "destination": "/works/kerr-photon-trails/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/kerr-photon-trails/",
+    "destination": "/works/kerr-photon-trails/",
+    "permanent": true
+  },
+  {
     "source": "/zh/ketsuro",
     "destination": "/works/ketsuro/",
     "permanent": true
@@ -6090,6 +6350,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/macaronnerie",
+    "destination": "/works/macaronnerie/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/macaronnerie/",
+    "destination": "/works/macaronnerie/",
+    "permanent": true
+  },
+  {
     "source": "/zh/magic-english-buddy",
     "destination": "/works/magic-english-buddy/",
     "permanent": true
@@ -6107,6 +6377,16 @@
   {
     "source": "/zh/maher-magic-puzzle/",
     "destination": "/works/maher-magic-puzzle/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/mancala-stones",
+    "destination": "/works/mancala-stones/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/mancala-stones/",
+    "destination": "/works/mancala-stones/",
     "permanent": true
   },
   {
@@ -6177,6 +6457,16 @@
   {
     "source": "/zh/metz-crossroads/",
     "destination": "/works/metz-crossroads/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/middle-world-atlas",
+    "destination": "/works/middle-world-atlas/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/middle-world-atlas/",
+    "destination": "/works/middle-world-atlas/",
     "permanent": true
   },
   {
@@ -6500,6 +6790,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/outfit-avatar",
+    "destination": "/works/outfit-avatar/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/outfit-avatar/",
+    "destination": "/works/outfit-avatar/",
+    "permanent": true
+  },
+  {
     "source": "/zh/owl-pellet-lab",
     "destination": "/works/owl-pellet-lab/",
     "permanent": true
@@ -6740,6 +7040,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/poincare-recurrence",
+    "destination": "/works/poincare-recurrence/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/poincare-recurrence/",
+    "destination": "/works/poincare-recurrence/",
+    "permanent": true
+  },
+  {
     "source": "/zh/polybop",
     "destination": "/works/polybop/",
     "permanent": true
@@ -6860,6 +7170,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/race-to-the-shuk",
+    "destination": "/works/race-to-the-shuk/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/race-to-the-shuk/",
+    "destination": "/works/race-to-the-shuk/",
+    "permanent": true
+  },
+  {
     "source": "/zh/reefglass",
     "destination": "/works/reefglass/",
     "permanent": true
@@ -6907,6 +7227,16 @@
   {
     "source": "/zh/ring-and-roll/",
     "destination": "/works/ring-and-roll/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/ring-drift",
+    "destination": "/works/ring-drift/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/ring-drift/",
+    "destination": "/works/ring-drift/",
     "permanent": true
   },
   {
@@ -7390,6 +7720,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/tee-minus-nine",
+    "destination": "/works/tee-minus-nine/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/tee-minus-nine/",
+    "destination": "/works/tee-minus-nine/",
+    "permanent": true
+  },
+  {
     "source": "/zh/telepage",
     "destination": "/works/telepage/",
     "permanent": true
@@ -7467,6 +7807,26 @@
   {
     "source": "/zh/there-is-a-sofa/",
     "destination": "/works/there-is-a-sofa/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/threejs-scenes",
+    "destination": "/works/threejs-scenes/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/threejs-scenes/",
+    "destination": "/works/threejs-scenes/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/tic-tac-go-insane",
+    "destination": "/works/tic-tac-go-insane/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/tic-tac-go-insane/",
+    "destination": "/works/tic-tac-go-insane/",
     "permanent": true
   },
   {

@@ -2,6 +2,114 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "aloha-surf",
+      "share_slug": "aloha-surf",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "deep-field",
+      "share_slug": "deep-field",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "macaronnerie",
+      "share_slug": "macaronnerie",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "middle-world-atlas",
+      "share_slug": "middle-world-atlas",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "race-to-the-shuk",
+      "share_slug": "race-to-the-shuk",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "flag-studio",
+      "share_slug": "flag-studio",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "beanscape",
+      "share_slug": "beanscape",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "ring-drift",
+      "share_slug": "ring-drift",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "grass-route",
+      "share_slug": "grass-route",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "base-systems-abacus",
+      "share_slug": "base-systems-abacus",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "threejs-scenes",
+      "share_slug": "threejs-scenes",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "tee-minus-nine",
+      "share_slug": "tee-minus-nine",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "poincare-recurrence",
+      "share_slug": "poincare-recurrence",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "outfit-avatar",
+      "share_slug": "outfit-avatar",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "kerr-photon-trails",
+      "share_slug": "kerr-photon-trails",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "mancala-stones",
+      "share_slug": "mancala-stones",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "count-trunk",
+      "share_slug": "count-trunk",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "tic-tac-go-insane",
+      "share_slug": "tic-tac-go-insane",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "oled-backgrounds",
       "share_slug": "oled-backgrounds",
       "previous_slugs": [],
