@@ -7,8 +7,8 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-11-16T09:44:56.394Z",
-      "last_checked_at": "2026-12-24T22:09:27+00:00",
-      "reason": "原站两次返回 200，保留既有菜单证据，未进一步核验玩法。",
+      "last_checked_at": "2026-12-27T18:05:55+00:00",
+      "reason": "原站两次 GET 均为 200。桌面浏览器显示标题和 Loading 0%，未验证后续体验。保留展示，继续跟踪。",
       "evidence": [
         {
           "checked_at": "2026-11-16T09:44:56.394Z",
@@ -94,6 +94,18 @@
           "checked_at": "2026-12-24T22:09:27+00:00",
           "method": "HTTP GET and repeat GET",
           "observation": "原站两次均返回 HTTP 200。仅确认页面响应，保留原复核状态。"
+        },
+        {
+          "checked_at": "2026-12-27T18:05:55+00:00",
+          "method": "Repeated GET and desktop Chromium 156.0.8078.4",
+          "observation": "原站两次 GET 均为 200。桌面浏览器显示标题和 Loading 0%，未验证后续体验。保留展示，继续跟踪。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261228-0156/knockbots-start-before.png",
+              "bytes": 25611,
+              "sha256": "a3485ed1d0b3fc46a7ac51aa9dc77d4e9cfcaa0f0d4922f1d5b6bed116b739a8"
+            }
+          ]
         }
       ],
       "action": "保留上架并继续复查",
@@ -106,8 +118,8 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-11-16T09:50:14.962Z",
-      "last_checked_at": "2026-12-24T22:09:27+00:00",
-      "reason": "12 月 22 日复查，两次 GET 和桌面浏览器均为 200，浏览器等候后读取正文超时。仍无法排除本机渲染限制，继续待核验。",
+      "last_checked_at": "2026-12-27T18:13:00.421Z",
+      "reason": "两次 GET 和桌面访问均为 200。浏览器显示 Compiling shaders，两次截图分别在 60 秒和 35 秒超时，无法排除本机渲染限制。保留展示，继续跟踪。",
       "evidence": [
         {
           "checked_at": "2026-11-16T09:50:14.962Z",
@@ -203,6 +215,11 @@
           "checked_at": "2026-12-24T22:09:27+00:00",
           "method": "HTTP GET and repeat GET",
           "observation": "原站两次均返回 HTTP 200。仅确认页面响应，保留原复核状态。"
+        },
+        {
+          "checked_at": "2026-12-27T18:13:00.421Z",
+          "method": "Repeated GET and desktop Chromium 156.0.8078.4",
+          "observation": "两次 GET 和桌面访问均为 200。浏览器显示 Compiling shaders，两次截图分别在 60 秒和 35 秒超时，无法排除本机渲染限制。保留展示，继续跟踪。"
         }
       ],
       "action": "保留上架并继续复查",
@@ -215,8 +232,8 @@
       "previous_editorial_status": "published",
       "status": "recovered_pending_review",
       "first_detected_at": "2026-11-25T09:58:59+08:00",
-      "last_checked_at": "2026-12-24T22:09:28+00:00",
-      "reason": "12 月 22 日复查，两次 GET 均为 200，桌面浏览器可见访客学习工作台，未提交推理请求。维持下架待复审。",
+      "last_checked_at": "2026-12-27T18:10:39.762Z",
+      "reason": "两次 GET 均为 200。桌面以访客身份打开知识地图，显示 107 个概念、141 条关系。未提交推理请求。仍待复审。",
       "evidence": [
         {
           "checked_at": "2026-11-25T09:58:59+08:00",
@@ -337,6 +354,18 @@
           "checked_at": "2026-12-24T22:09:28+00:00",
           "method": "HTTP GET and repeat GET",
           "observation": "原站两次均返回 HTTP 200。仅确认页面响应，保留原复核状态。"
+        },
+        {
+          "checked_at": "2026-12-27T18:10:39.762Z",
+          "method": "Repeated GET and desktop Chromium 156.0.8078.4",
+          "observation": "两次 GET 均为 200。桌面以访客身份打开知识地图，显示 107 个概念、141 条关系。未提交推理请求。仍待复审。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261228-0156/inference-lab-check3-after.png",
+              "bytes": 177322,
+              "sha256": "0f14a7a16d3f9d0d9e701ffd98842f707edcd193c73605f51ba1569dd6968b64"
+            }
+          ]
         }
       ],
       "action": "记录原站恢复迹象、待复审。保持作品 verification.availability=unavailable，保留原始资料、中英文详情和原分享短链，不自动恢复推荐、列表或合集。",
@@ -349,8 +378,8 @@
       "previous_editorial_status": "published",
       "status": "recovered_pending_review",
       "first_detected_at": "2026-12-01T10:00:46+08:00",
-      "last_checked_at": "2026-12-24T22:09:29+00:00",
-      "reason": "12 月 22 日复查，两次 GET 均为 200，桌面浏览器显示金色河面的 Loading 页面，点击 Push off 超时。保留之前进入船景的证据，维持下架待复审。",
+      "last_checked_at": "2026-12-27T18:12:31.284Z",
+      "reason": "两次 GET 均为 200。两次桌面检查均显示 Loading，尝试点击 Push off 均超时。尚未重现早先可进入的船景，继续等待复审。",
       "evidence": [
         {
           "checked_at": "2026-12-01T10:00:46+08:00",
@@ -437,6 +466,18 @@
           "checked_at": "2026-12-24T22:09:29+00:00",
           "method": "HTTP GET and repeat GET",
           "observation": "原站两次均返回 HTTP 200。仅确认页面响应，保留原复核状态。"
+        },
+        {
+          "checked_at": "2026-12-27T18:12:31.284Z",
+          "method": "Repeated GET and desktop Chromium 156.0.8078.4",
+          "observation": "两次 GET 均为 200。两次桌面检查均显示 Loading，尝试点击 Push off 均超时。尚未重现早先可进入的船景，继续等待复审。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261228-0156/what-the-water-keeps-check3-before.png",
+              "bytes": 529681,
+              "sha256": "2326ef6ca82a65c2aeb2da578096ccb356345f4529d00a186b77d53151839114"
+            }
+          ]
         }
       ],
       "action": "暂时下架作品推荐、列表、合集，保留 published、中英文详情、原始资料及原分享短链和历史；后续复查恢复，不能自动恢复上架。",
@@ -449,8 +490,8 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-12-01T10:00:45+08:00",
-      "last_checked_at": "2026-12-24T22:09:29+00:00",
-      "reason": "两次 GET 均为 429 和 Vercel Security Checkpoint，保留待核验。",
+      "last_checked_at": "2026-12-27T18:05:58+00:00",
+      "reason": "两次 GET 均返回 429 和 Vercel Security Checkpoint。未绕过验证，未进入体验，无法据此判断失效。",
       "evidence": [
         {
           "checked_at": "2026-12-01T10:00:45+08:00",
@@ -496,6 +537,11 @@
           "checked_at": "2026-12-24T22:09:29+00:00",
           "method": "HTTP GET and repeat GET",
           "observation": "原站两次均返回 HTTP 429。遇到安全检查，保留待核验。"
+        },
+        {
+          "checked_at": "2026-12-27T18:05:58+00:00",
+          "method": "Repeated GET",
+          "observation": "两次 GET 均返回 429 和 Vercel Security Checkpoint。未绕过验证，未进入体验，无法据此判断失效。"
         }
       ],
       "action": "记录待核验，保持原上架状态；后续只做普通可用性复查。"
@@ -506,8 +552,8 @@
       "previous_editorial_status": "published",
       "status": "pending_verification",
       "first_detected_at": "2026-12-07T10:08:38+08:00",
-      "last_checked_at": "2026-12-24T22:09:30+00:00",
-      "reason": "两次 GET 和桌面访问均遇到 403 验证页，无法确认下线，保留待核验。",
+      "last_checked_at": "2026-12-27T18:06:03+00:00",
+      "reason": "两次 GET 和桌面浏览器均返回 403 和 Just a moment… 验证页。无法据此判断失效，保留展示。",
       "evidence": [
         {
           "checked_at": "2026-12-07T10:08:38+08:00",
@@ -555,6 +601,11 @@
           "checked_at": "2026-12-24T22:09:30+00:00",
           "method": "HTTP GET and repeat GET",
           "observation": "原站两次均返回 HTTP 403。遇到浏览器验证，保留待核验。"
+        },
+        {
+          "checked_at": "2026-12-27T18:06:03+00:00",
+          "method": "Repeated GET and desktop Chromium 156.0.8078.4",
+          "observation": "两次 GET 和桌面浏览器均返回 403 和 Just a moment… 验证页。无法据此判断失效，保留展示。"
         }
       ],
       "action": "保留上架，待正常网络环境复核。"
@@ -565,8 +616,8 @@
       "previous_editorial_status": "published",
       "status": "unavailable",
       "first_detected_at": "2026-12-15T17:59:42+00:00",
-      "last_checked_at": "2026-12-24T22:09:25+00:00",
-      "reason": "HTTP 404。多次公开访问和桌面浏览器均确认原站作品页面不存在，未核实可替代的作者入口。",
+      "last_checked_at": "2026-12-27T18:05:52+00:00",
+      "reason": "两次 GET 和桌面浏览器访问原地址均返回 404，显示 Page Not Found。保留原下架状态。",
       "evidence": [
         {
           "checked_at": "2026-12-15T17:59:42+00:00",
@@ -633,6 +684,18 @@
           "checked_at": "2026-12-24T22:09:25+00:00",
           "method": "HTTP GET and repeat GET",
           "observation": "原站两次均返回 HTTP 404。原地址仍不存在，维持下架。"
+        },
+        {
+          "checked_at": "2026-12-27T18:05:52+00:00",
+          "method": "Repeated GET and desktop Chromium 156.0.8078.4",
+          "observation": "两次 GET 和桌面浏览器访问原地址均返回 404，显示 Page Not Found。保留原下架状态。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261228-0156/chimeway-start-before.png",
+              "bytes": 57420,
+              "sha256": "ea885da56e1436c26663aff1f9172efc5890e830ee20ab421992ed829123c727"
+            }
+          ]
         }
       ],
       "action": "暂停展示和推荐，保留原作品、双语详情和全部分享短链。后续如恢复则先标记 recovered_pending_review，待复审。"
@@ -643,8 +706,8 @@
       "previous_editorial_status": "published",
       "status": "unavailable",
       "first_detected_at": "2026-12-18T18:08:23+00:00",
-      "last_checked_at": "2026-12-24T22:09:30+00:00",
-      "reason": "HTTP 404。GitHub Pages 的体验入口持续不存在，作者的 itch.io 备用页也返回 404。",
+      "last_checked_at": "2026-12-27T18:06:01+00:00",
+      "reason": "两次 GET 和桌面浏览器访问原地址均返回 404，GitHub Pages 显示站点不存在。保留原下架状态。",
       "evidence": [
         {
           "checked_at": "2026-12-18T18:08:23+00:00",
@@ -711,6 +774,18 @@
           "checked_at": "2026-12-24T22:09:30+00:00",
           "method": "HTTP GET and repeat GET",
           "observation": "原站两次均返回 HTTP 404。原地址仍不存在，维持下架。"
+        },
+        {
+          "checked_at": "2026-12-27T18:06:01+00:00",
+          "method": "Repeated GET and desktop Chromium 156.0.8078.4",
+          "observation": "两次 GET 和桌面浏览器访问原地址均返回 404，GitHub Pages 显示站点不存在。保留原下架状态。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261228-0156/karagoz-shadow-theatre-start-before.png",
+              "bytes": 17949,
+              "sha256": "cf97ebe110421879556b8c09a6cc97c0fb75aadcbd160bdca15affc582b8d81b"
+            }
+          ]
         }
       ],
       "action": "暂停展示与推荐，隐藏失效的原站、备用页及仓库链接。保留双语详情、短链和历史资料。恢复时先记录 recovered_pending_review，复审后再决定是否上架。"
@@ -719,10 +794,10 @@
       "work_id": "robot-arm",
       "original_url": "https://www.aiagentslibrary.com/robots/free-robot-arm-simulator/",
       "previous_editorial_status": "published",
-      "status": "unavailable",
+      "status": "recovered_pending_review",
       "first_detected_at": "2026-12-24T22:08:13+00:00",
-      "last_checked_at": "2026-12-25T06:15:00+08:00",
-      "reason": "原体验页和域名首页持续返回 HTTP 404，无迁移提示。",
+      "last_checked_at": "2026-12-27T18:24:24.278Z",
+      "reason": "三次 GET 均为 200。桌面可见双关节机械臂，能展开计算步骤。两次拖动手柄后读数仍为 x 30.0、y 12.0 cm，页面已恢复访问，交互仍待复审。",
       "evidence": [
         {
           "checked_at": "2026-12-25T06:15:00+08:00",
@@ -750,9 +825,77 @@
               "sha256": "80bb9584d2e7744c3325d56376a2f2611ff62a71750e55f5efcbc5b9f19313d5"
             }
           ]
+        },
+        {
+          "checked_at": "2026-12-27T18:24:24.278Z",
+          "method": "Repeated GET and desktop Chromium 156.0.8078.4",
+          "observation": "三次 GET 均为 200。桌面可见双关节机械臂，能展开计算步骤。两次拖动手柄后读数仍为 x 30.0、y 12.0 cm，页面已恢复访问，交互仍待复审。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261228-0156/robot-arm-drag-hand.png",
+              "bytes": 153596,
+              "sha256": "b39e7e4eb6d0cd1d444f2cf2c03df2c816048d839887937722420d865d85b005"
+            },
+            {
+              "path": "outbox/codex-availability-20261228-0156/robot-arm-drag-move.png",
+              "bytes": 153282,
+              "sha256": "8aa30b7ef708522ad4fe5d0e9e59725ba07ccdb134425017e050770a667f8e32"
+            }
+          ]
         }
       ],
-      "action": "暂停展示与推荐，保留原始资料、双语详情和短链。恢复后先复审。"
+      "action": "记录原站恢复访问，保留原始资料、双语详情及短链。继续暂停展示和推荐，实际交互及上架条件复审通过前不自动恢复。"
+    },
+    {
+      "work_id": "tide-atlas",
+      "original_url": "https://tide-atlas-six.vercel.app/",
+      "previous_editorial_status": "published",
+      "status": "unavailable",
+      "first_detected_at": "2026-12-27T18:02:18+00:00",
+      "last_checked_at": "2026-12-27T18:20:04.234Z",
+      "reason": "原站三次 GET 均为 HTTP 402 和 DEPLOYMENT_DISABLED，两次桌面浏览器检查均显示 Vercel 部署暂停。",
+      "evidence": [
+        {
+          "checked_at": "2026-12-27T18:02:18+00:00",
+          "method": "GET original URL",
+          "observation": "原地址未跳转，HTTP 402，响应头 x-vercel-error 为 DEPLOYMENT_DISABLED，标题为 Deployment Paused。"
+        },
+        {
+          "checked_at": "2026-12-27T18:06:00+00:00",
+          "method": "GET original URL",
+          "observation": "原地址未跳转，HTTP 402，响应头 x-vercel-error 为 DEPLOYMENT_DISABLED，标题为 Deployment Paused。"
+        },
+        {
+          "checked_at": "2026-12-27T18:06:38.619Z",
+          "method": "Desktop Chromium 156.0.8078.4 (1280×800)",
+          "observation": "原地址返回 HTTP 402，浏览器显示 “This deployment is temporarily paused”，未进入作品。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261228-0156/tide-atlas-check2-before.png",
+              "bytes": 11501,
+              "sha256": "8a20127157276fd6609549e37394082a2a364e4c9374bf09b7162d58854928fd"
+            }
+          ]
+        },
+        {
+          "checked_at": "2026-12-27T18:09:07+00:00",
+          "method": "GET original URL",
+          "observation": "原地址未跳转，HTTP 402，响应头 x-vercel-error 为 DEPLOYMENT_DISABLED，标题为 Deployment Paused。"
+        },
+        {
+          "checked_at": "2026-12-27T18:20:04.234Z",
+          "method": "Desktop Chromium 156.0.8078.4 (1280×800)",
+          "observation": "原地址返回 HTTP 402，浏览器显示 “This deployment is temporarily paused”，未进入作品。",
+          "screenshots": [
+            {
+              "path": "outbox/codex-availability-20261228-0156/tide-atlas-confirm-before.png",
+              "bytes": 11530,
+              "sha256": "da2b985e8205dde4ae4febbad0f8c679cf4d0309b52588f7e23c123402d43f68"
+            }
+          ]
+        }
+      ],
+      "action": "暂停列表、合集和推荐展示，保留原始资料、双语详情和原分享短链。恢复后先标记 recovered_pending_review，复审通过前不自动上架。"
     }
   ]
 }

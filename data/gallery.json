@@ -10203,8 +10203,8 @@
     ],
     "verification": {
       "level": "interaction_tested",
-      "availability": "available",
-      "last_checked_at": "2026-11-21",
+      "availability": "unavailable",
+      "last_checked_at": "2026-12-28",
       "note": "Grok 桌面在 Eclipse Sea 使用 WASD 向 Armillary 移动，距离从约37米变为23米。",
       "note_en": "Grok used WASD in Eclipse Sea and approached the Armillary, reducing the displayed distance from about 37 m to 23 m."
     },
