@@ -255,6 +255,16 @@
       "permanent": true
     },
     {
+      "source": "/aurora-courier",
+      "destination": "/en/works/aurora-courier/",
+      "permanent": true
+    },
+    {
+      "source": "/aurora-courier/",
+      "destination": "/en/works/aurora-courier/",
+      "permanent": true
+    },
+    {
       "source": "/aurora-synth",
       "destination": "/en/works/aurora-synth/",
       "permanent": true
@@ -515,6 +525,16 @@
       "permanent": true
     },
     {
+      "source": "/canvas2code",
+      "destination": "/en/works/canvas2code/",
+      "permanent": true
+    },
+    {
+      "source": "/canvas2code/",
+      "destination": "/en/works/canvas2code/",
+      "permanent": true
+    },
+    {
       "source": "/capybara-roam",
       "destination": "/en/works/capybara-roam/",
       "permanent": true
@@ -552,6 +572,16 @@
     {
       "source": "/cd-case/",
       "destination": "/en/works/cd-case/",
+      "permanent": true
+    },
+    {
+      "source": "/chad-bohannan-sudoku",
+      "destination": "/en/works/chad-bohannan-sudoku/",
+      "permanent": true
+    },
+    {
+      "source": "/chad-bohannan-sudoku/",
+      "destination": "/en/works/chad-bohannan-sudoku/",
       "permanent": true
     },
     {
@@ -1095,6 +1125,16 @@
       "permanent": true
     },
     {
+      "source": "/equilibria-studio",
+      "destination": "/en/works/equilibria-studio/",
+      "permanent": true
+    },
+    {
+      "source": "/equilibria-studio/",
+      "destination": "/en/works/equilibria-studio/",
+      "permanent": true
+    },
+    {
       "source": "/escape-rooms-keep",
       "destination": "/en/works/escape-rooms-keep/",
       "permanent": true
@@ -1325,6 +1365,16 @@
       "permanent": true
     },
     {
+      "source": "/focus-ledger",
+      "destination": "/en/works/focus-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/focus-ledger/",
+      "destination": "/en/works/focus-ledger/",
+      "permanent": true
+    },
+    {
       "source": "/form-01",
       "destination": "/en/works/form-01/",
       "permanent": true
@@ -1522,6 +1572,16 @@
     {
       "source": "/glasswood/",
       "destination": "/en/works/glasswood/",
+      "permanent": true
+    },
+    {
+      "source": "/glowbug",
+      "destination": "/en/works/glowbug/",
+      "permanent": true
+    },
+    {
+      "source": "/glowbug/",
+      "destination": "/en/works/glowbug/",
       "permanent": true
     },
     {
@@ -1902,6 +1962,16 @@
     {
       "source": "/inference-lab/",
       "destination": "/en/works/inference-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/infinite-flow",
+      "destination": "/en/works/infinite-flow/",
+      "permanent": true
+    },
+    {
+      "source": "/infinite-flow/",
+      "destination": "/en/works/infinite-flow/",
       "permanent": true
     },
     {
@@ -2525,6 +2595,16 @@
       "permanent": true
     },
     {
+      "source": "/mind-grid-daily",
+      "destination": "/en/works/mind-grid-daily/",
+      "permanent": true
+    },
+    {
+      "source": "/mind-grid-daily/",
+      "destination": "/en/works/mind-grid-daily/",
+      "permanent": true
+    },
+    {
       "source": "/mochi-breakout",
       "destination": "/en/works/mochi-breakout/",
       "permanent": true
@@ -2562,6 +2642,16 @@
     {
       "source": "/monitor-size-comparison/",
       "destination": "/en/works/monitor-size-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/monotile-sculptor",
+      "destination": "/en/works/monotile-sculptor/",
+      "permanent": true
+    },
+    {
+      "source": "/monotile-sculptor/",
+      "destination": "/en/works/monotile-sculptor/",
       "permanent": true
     },
     {
@@ -2722,6 +2812,16 @@
     {
       "source": "/ocula/",
       "destination": "/en/works/ocula/",
+      "permanent": true
+    },
+    {
+      "source": "/odia-lekha-studio",
+      "destination": "/en/works/odia-lekha-studio/",
+      "permanent": true
+    },
+    {
+      "source": "/odia-lekha-studio/",
+      "destination": "/en/works/odia-lekha-studio/",
       "permanent": true
     },
     {
@@ -3795,6 +3895,16 @@
       "permanent": true
     },
     {
+      "source": "/sundial-maker",
+      "destination": "/en/works/sundial-maker/",
+      "permanent": true
+    },
+    {
+      "source": "/sundial-maker/",
+      "destination": "/en/works/sundial-maker/",
+      "permanent": true
+    },
+    {
       "source": "/svg-scene-atlas",
       "destination": "/en/works/svg-scene-atlas/",
       "permanent": true
@@ -3812,6 +3922,16 @@
     {
       "source": "/svt-3d/",
       "destination": "/en/works/svt-3d/",
+      "permanent": true
+    },
+    {
+      "source": "/synthlab",
+      "destination": "/en/works/synthlab/",
+      "permanent": true
+    },
+    {
+      "source": "/synthlab/",
+      "destination": "/en/works/synthlab/",
       "permanent": true
     },
     {
@@ -3945,6 +4065,16 @@
       "permanent": true
     },
     {
+      "source": "/through-the-frame",
+      "destination": "/en/works/through-the-frame/",
+      "permanent": true
+    },
+    {
+      "source": "/through-the-frame/",
+      "destination": "/en/works/through-the-frame/",
+      "permanent": true
+    },
+    {
       "source": "/tic-tac-go-insane",
       "destination": "/en/works/tic-tac-go-insane/",
       "permanent": true
@@ -3972,6 +4102,16 @@
     {
       "source": "/tide-pool-channels/",
       "destination": "/en/works/tide-pool-channels/",
+      "permanent": true
+    },
+    {
+      "source": "/tidewright",
+      "destination": "/en/works/tidewright/",
+      "permanent": true
+    },
+    {
+      "source": "/tidewright/",
+      "destination": "/en/works/tidewright/",
       "permanent": true
     },
     {
@@ -4165,6 +4305,16 @@
       "permanent": true
     },
     {
+      "source": "/wandermaze",
+      "destination": "/en/works/wandermaze/",
+      "permanent": true
+    },
+    {
+      "source": "/wandermaze/",
+      "destination": "/en/works/wandermaze/",
+      "permanent": true
+    },
+    {
       "source": "/wave-tank",
       "destination": "/en/works/wave-tank/",
       "permanent": true
@@ -4282,6 +4432,16 @@
     {
       "source": "/whitepoint-neon-alley/",
       "destination": "/en/works/whitepoint-neon-alley/",
+      "permanent": true
+    },
+    {
+      "source": "/why-q-is-next-to-w",
+      "destination": "/en/works/why-q-is-next-to-w/",
+      "permanent": true
+    },
+    {
+      "source": "/why-q-is-next-to-w/",
+      "destination": "/en/works/why-q-is-next-to-w/",
       "permanent": true
     },
     {
@@ -4625,6 +4785,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/aurora-courier",
+      "destination": "/works/aurora-courier/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/aurora-courier/",
+      "destination": "/works/aurora-courier/",
+      "permanent": true
+    },
+    {
       "source": "/zh/aurora-synth",
       "destination": "/works/aurora-synth/",
       "permanent": true
@@ -4885,6 +5055,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/canvas2code",
+      "destination": "/works/canvas2code/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/canvas2code/",
+      "destination": "/works/canvas2code/",
+      "permanent": true
+    },
+    {
       "source": "/zh/capybara-roam",
       "destination": "/works/capybara-roam/",
       "permanent": true
@@ -4922,6 +5102,16 @@
     {
       "source": "/zh/cd-case/",
       "destination": "/works/cd-case/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/chad-bohannan-sudoku",
+      "destination": "/works/chad-bohannan-sudoku/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/chad-bohannan-sudoku/",
+      "destination": "/works/chad-bohannan-sudoku/",
       "permanent": true
     },
     {
@@ -5465,6 +5655,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/equilibria-studio",
+      "destination": "/works/equilibria-studio/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/equilibria-studio/",
+      "destination": "/works/equilibria-studio/",
+      "permanent": true
+    },
+    {
       "source": "/zh/escape-rooms-keep",
       "destination": "/works/escape-rooms-keep/",
       "permanent": true
@@ -5695,6 +5895,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/focus-ledger",
+      "destination": "/works/focus-ledger/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/focus-ledger/",
+      "destination": "/works/focus-ledger/",
+      "permanent": true
+    },
+    {
       "source": "/zh/form-01",
       "destination": "/works/form-01/",
       "permanent": true
@@ -5892,6 +6102,16 @@
     {
       "source": "/zh/glasswood/",
       "destination": "/works/glasswood/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/glowbug",
+      "destination": "/works/glowbug/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/glowbug/",
+      "destination": "/works/glowbug/",
       "permanent": true
     },
     {
@@ -6272,6 +6492,16 @@
     {
       "source": "/zh/inference-lab/",
       "destination": "/works/inference-lab/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/infinite-flow",
+      "destination": "/works/infinite-flow/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/infinite-flow/",
+      "destination": "/works/infinite-flow/",
       "permanent": true
     },
     {
@@ -6895,6 +7125,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/mind-grid-daily",
+      "destination": "/works/mind-grid-daily/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/mind-grid-daily/",
+      "destination": "/works/mind-grid-daily/",
+      "permanent": true
+    },
+    {
       "source": "/zh/mochi-breakout",
       "destination": "/works/mochi-breakout/",
       "permanent": true
@@ -6932,6 +7172,16 @@
     {
       "source": "/zh/monitor-size-comparison/",
       "destination": "/works/monitor-size-comparison/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/monotile-sculptor",
+      "destination": "/works/monotile-sculptor/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/monotile-sculptor/",
+      "destination": "/works/monotile-sculptor/",
       "permanent": true
     },
     {
@@ -7092,6 +7342,16 @@
     {
       "source": "/zh/ocula/",
       "destination": "/works/ocula/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/odia-lekha-studio",
+      "destination": "/works/odia-lekha-studio/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/odia-lekha-studio/",
+      "destination": "/works/odia-lekha-studio/",
       "permanent": true
     },
     {
@@ -8165,6 +8425,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/sundial-maker",
+      "destination": "/works/sundial-maker/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/sundial-maker/",
+      "destination": "/works/sundial-maker/",
+      "permanent": true
+    },
+    {
       "source": "/zh/svg-scene-atlas",
       "destination": "/works/svg-scene-atlas/",
       "permanent": true
@@ -8182,6 +8452,16 @@
     {
       "source": "/zh/svt-3d/",
       "destination": "/works/svt-3d/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/synthlab",
+      "destination": "/works/synthlab/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/synthlab/",
+      "destination": "/works/synthlab/",
       "permanent": true
     },
     {
@@ -8315,6 +8595,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/through-the-frame",
+      "destination": "/works/through-the-frame/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/through-the-frame/",
+      "destination": "/works/through-the-frame/",
+      "permanent": true
+    },
+    {
       "source": "/zh/tic-tac-go-insane",
       "destination": "/works/tic-tac-go-insane/",
       "permanent": true
@@ -8342,6 +8632,16 @@
     {
       "source": "/zh/tide-pool-channels/",
       "destination": "/works/tide-pool-channels/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/tidewright",
+      "destination": "/works/tidewright/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/tidewright/",
+      "destination": "/works/tidewright/",
       "permanent": true
     },
     {
@@ -8535,6 +8835,16 @@
       "permanent": true
     },
     {
+      "source": "/zh/wandermaze",
+      "destination": "/works/wandermaze/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/wandermaze/",
+      "destination": "/works/wandermaze/",
+      "permanent": true
+    },
+    {
       "source": "/zh/wave-tank",
       "destination": "/works/wave-tank/",
       "permanent": true
@@ -8652,6 +8962,16 @@
     {
       "source": "/zh/whitepoint-neon-alley/",
       "destination": "/works/whitepoint-neon-alley/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/why-q-is-next-to-w",
+      "destination": "/works/why-q-is-next-to-w/",
+      "permanent": true
+    },
+    {
+      "source": "/zh/why-q-is-next-to-w/",
+      "destination": "/works/why-q-is-next-to-w/",
       "permanent": true
     },
     {
