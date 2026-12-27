@@ -280,6 +280,16 @@
     "permanent": true
   },
   {
+    "source": "/beacons-daily",
+    "destination": "/en/works/beacons-daily/",
+    "permanent": true
+  },
+  {
+    "source": "/beacons-daily/",
+    "destination": "/en/works/beacons-daily/",
+    "permanent": true
+  },
+  {
     "source": "/beanscape",
     "destination": "/en/works/beanscape/",
     "permanent": true
@@ -437,6 +447,16 @@
   {
     "source": "/broccoli-challenge/",
     "destination": "/en/works/broccoli-challenge/",
+    "permanent": true
+  },
+  {
+    "source": "/brownian-thermal-puzzle",
+    "destination": "/en/works/brownian-thermal-puzzle/",
+    "permanent": true
+  },
+  {
+    "source": "/brownian-thermal-puzzle/",
+    "destination": "/en/works/brownian-thermal-puzzle/",
     "permanent": true
   },
   {
@@ -800,6 +820,16 @@
     "permanent": true
   },
   {
+    "source": "/cosmic-merge",
+    "destination": "/en/works/cosmic-merge/",
+    "permanent": true
+  },
+  {
+    "source": "/cosmic-merge/",
+    "destination": "/en/works/cosmic-merge/",
+    "permanent": true
+  },
+  {
     "source": "/count-trunk",
     "destination": "/en/works/count-trunk/",
     "permanent": true
@@ -900,6 +930,16 @@
     "permanent": true
   },
   {
+    "source": "/dmc-pattern-designer",
+    "destination": "/en/works/dmc-pattern-designer/",
+    "permanent": true
+  },
+  {
+    "source": "/dmc-pattern-designer/",
+    "destination": "/en/works/dmc-pattern-designer/",
+    "permanent": true
+  },
+  {
     "source": "/doughnut3d",
     "destination": "/en/works/doughnut3d/",
     "permanent": true
@@ -937,6 +977,16 @@
   {
     "source": "/drift-neon-survival/",
     "destination": "/en/works/drift-neon-survival/",
+    "permanent": true
+  },
+  {
+    "source": "/driftwing",
+    "destination": "/en/works/driftwing/",
+    "permanent": true
+  },
+  {
+    "source": "/driftwing/",
+    "destination": "/en/works/driftwing/",
     "permanent": true
   },
   {
@@ -1037,6 +1087,16 @@
   {
     "source": "/electric-motor/",
     "destination": "/en/works/electric-motor/",
+    "permanent": true
+  },
+  {
+    "source": "/eleven-dimensions",
+    "destination": "/en/works/eleven-dimensions/",
+    "permanent": true
+  },
+  {
+    "source": "/eleven-dimensions/",
+    "destination": "/en/works/eleven-dimensions/",
     "permanent": true
   },
   {
@@ -1320,6 +1380,16 @@
     "permanent": true
   },
   {
+    "source": "/flame-shader",
+    "destination": "/en/works/flame-shader/",
+    "permanent": true
+  },
+  {
+    "source": "/flame-shader/",
+    "destination": "/en/works/flame-shader/",
+    "permanent": true
+  },
+  {
     "source": "/flipsmith",
     "destination": "/en/works/flipsmith/",
     "permanent": true
@@ -1447,6 +1517,16 @@
   {
     "source": "/galerie-nocturne/",
     "destination": "/en/works/galerie-nocturne/",
+    "permanent": true
+  },
+  {
+    "source": "/galton-board-averages",
+    "destination": "/en/works/galton-board-averages/",
+    "permanent": true
+  },
+  {
+    "source": "/galton-board-averages/",
+    "destination": "/en/works/galton-board-averages/",
     "permanent": true
   },
   {
@@ -1670,6 +1750,16 @@
     "permanent": true
   },
   {
+    "source": "/haru-korean",
+    "destination": "/en/works/haru-korean/",
+    "permanent": true
+  },
+  {
+    "source": "/haru-korean/",
+    "destination": "/en/works/haru-korean/",
+    "permanent": true
+  },
+  {
     "source": "/heart-and-blood",
     "destination": "/en/works/heart-and-blood/",
     "permanent": true
@@ -1677,6 +1767,16 @@
   {
     "source": "/heart-and-blood/",
     "destination": "/en/works/heart-and-blood/",
+    "permanent": true
+  },
+  {
+    "source": "/hearth-farming-frontier",
+    "destination": "/en/works/hearth-farming-frontier/",
+    "permanent": true
+  },
+  {
+    "source": "/hearth-farming-frontier/",
+    "destination": "/en/works/hearth-farming-frontier/",
     "permanent": true
   },
   {
@@ -1830,6 +1930,16 @@
     "permanent": true
   },
   {
+    "source": "/hundred-clocks",
+    "destination": "/en/works/hundred-clocks/",
+    "permanent": true
+  },
+  {
+    "source": "/hundred-clocks/",
+    "destination": "/en/works/hundred-clocks/",
+    "permanent": true
+  },
+  {
     "source": "/hundred-hanzi",
     "destination": "/en/works/hundred-hanzi/",
     "permanent": true
@@ -1887,6 +1997,16 @@
   {
     "source": "/hypersynth-4d/",
     "destination": "/en/works/hypersynth-4d/",
+    "permanent": true
+  },
+  {
+    "source": "/hyperwell",
+    "destination": "/en/works/hyperwell/",
+    "permanent": true
+  },
+  {
+    "source": "/hyperwell/",
+    "destination": "/en/works/hyperwell/",
     "permanent": true
   },
   {
@@ -1957,6 +2077,16 @@
   {
     "source": "/ink-echo-studio/",
     "destination": "/en/works/ink-echo-studio/",
+    "permanent": true
+  },
+  {
+    "source": "/ink-flow-field",
+    "destination": "/en/works/ink-flow-field/",
+    "permanent": true
+  },
+  {
+    "source": "/ink-flow-field/",
+    "destination": "/en/works/ink-flow-field/",
     "permanent": true
   },
   {
@@ -2180,6 +2310,16 @@
     "permanent": true
   },
   {
+    "source": "/lamplighters-log",
+    "destination": "/en/works/lamplighters-log/",
+    "permanent": true
+  },
+  {
+    "source": "/lamplighters-log/",
+    "destination": "/en/works/lamplighters-log/",
+    "permanent": true
+  },
+  {
     "source": "/lampward",
     "destination": "/en/works/lampward/",
     "permanent": true
@@ -2310,6 +2450,16 @@
     "permanent": true
   },
   {
+    "source": "/life-on-a-cube",
+    "destination": "/en/works/life-on-a-cube/",
+    "permanent": true
+  },
+  {
+    "source": "/life-on-a-cube/",
+    "destination": "/en/works/life-on-a-cube/",
+    "permanent": true
+  },
+  {
     "source": "/light-and-optics",
     "destination": "/en/works/light-and-optics/",
     "permanent": true
@@ -2377,6 +2527,16 @@
   {
     "source": "/live-solar-system/",
     "destination": "/en/works/live-solar-system/",
+    "permanent": true
+  },
+  {
+    "source": "/logic-rhythm",
+    "destination": "/en/works/logic-rhythm/",
+    "permanent": true
+  },
+  {
+    "source": "/logic-rhythm/",
+    "destination": "/en/works/logic-rhythm/",
     "permanent": true
   },
   {
@@ -2550,6 +2710,16 @@
     "permanent": true
   },
   {
+    "source": "/micro-racers-bedroom",
+    "destination": "/en/works/micro-racers-bedroom/",
+    "permanent": true
+  },
+  {
+    "source": "/micro-racers-bedroom/",
+    "destination": "/en/works/micro-racers-bedroom/",
+    "permanent": true
+  },
+  {
     "source": "/middle-world-atlas",
     "destination": "/en/works/middle-world-atlas/",
     "permanent": true
@@ -2717,6 +2887,16 @@
   {
     "source": "/nectar-bee-garden/",
     "destination": "/en/works/nectar-bee-garden/",
+    "permanent": true
+  },
+  {
+    "source": "/night-drop",
+    "destination": "/en/works/night-drop/",
+    "permanent": true
+  },
+  {
+    "source": "/night-drop/",
+    "destination": "/en/works/night-drop/",
     "permanent": true
   },
   {
@@ -2890,6 +3070,16 @@
     "permanent": true
   },
   {
+    "source": "/orbit-explorer",
+    "destination": "/en/works/orbit-explorer/",
+    "permanent": true
+  },
+  {
+    "source": "/orbit-explorer/",
+    "destination": "/en/works/orbit-explorer/",
+    "permanent": true
+  },
+  {
     "source": "/orbital",
     "destination": "/en/works/orbital/",
     "permanent": true
@@ -2977,6 +3167,16 @@
   {
     "source": "/paradise-os-ui/",
     "destination": "/en/works/paradise-os-ui/",
+    "permanent": true
+  },
+  {
+    "source": "/particle-quo-vadis",
+    "destination": "/en/works/particle-quo-vadis/",
+    "permanent": true
+  },
+  {
+    "source": "/particle-quo-vadis/",
+    "destination": "/en/works/particle-quo-vadis/",
     "permanent": true
   },
   {
@@ -3247,6 +3447,16 @@
   {
     "source": "/practice-lab/",
     "destination": "/en/works/practice-lab/",
+    "permanent": true
+  },
+  {
+    "source": "/procedural-dubai",
+    "destination": "/en/works/procedural-dubai/",
+    "permanent": true
+  },
+  {
+    "source": "/procedural-dubai/",
+    "destination": "/en/works/procedural-dubai/",
     "permanent": true
   },
   {
@@ -3620,6 +3830,16 @@
     "permanent": true
   },
   {
+    "source": "/slide-quest",
+    "destination": "/en/works/slide-quest/",
+    "permanent": true
+  },
+  {
+    "source": "/slide-quest/",
+    "destination": "/en/works/slide-quest/",
+    "permanent": true
+  },
+  {
     "source": "/snowfall-card",
     "destination": "/en/works/snowfall-card/",
     "permanent": true
@@ -3967,6 +4187,16 @@
   {
     "source": "/terrain-rover/",
     "destination": "/en/works/terrain-rover/",
+    "permanent": true
+  },
+  {
+    "source": "/tesseracting",
+    "destination": "/en/works/tesseracting/",
+    "permanent": true
+  },
+  {
+    "source": "/tesseracting/",
+    "destination": "/en/works/tesseracting/",
     "permanent": true
   },
   {
@@ -4810,6 +5040,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/beacons-daily",
+    "destination": "/works/beacons-daily/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/beacons-daily/",
+    "destination": "/works/beacons-daily/",
+    "permanent": true
+  },
+  {
     "source": "/zh/beanscape",
     "destination": "/works/beanscape/",
     "permanent": true
@@ -4967,6 +5207,16 @@
   {
     "source": "/zh/broccoli-challenge/",
     "destination": "/works/broccoli-challenge/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/brownian-thermal-puzzle",
+    "destination": "/works/brownian-thermal-puzzle/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/brownian-thermal-puzzle/",
+    "destination": "/works/brownian-thermal-puzzle/",
     "permanent": true
   },
   {
@@ -5330,6 +5580,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/cosmic-merge",
+    "destination": "/works/cosmic-merge/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/cosmic-merge/",
+    "destination": "/works/cosmic-merge/",
+    "permanent": true
+  },
+  {
     "source": "/zh/count-trunk",
     "destination": "/works/count-trunk/",
     "permanent": true
@@ -5430,6 +5690,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/dmc-pattern-designer",
+    "destination": "/works/dmc-pattern-designer/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/dmc-pattern-designer/",
+    "destination": "/works/dmc-pattern-designer/",
+    "permanent": true
+  },
+  {
     "source": "/zh/doughnut3d",
     "destination": "/works/doughnut3d/",
     "permanent": true
@@ -5467,6 +5737,16 @@
   {
     "source": "/zh/drift-neon-survival/",
     "destination": "/works/drift-neon-survival/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/driftwing",
+    "destination": "/works/driftwing/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/driftwing/",
+    "destination": "/works/driftwing/",
     "permanent": true
   },
   {
@@ -5567,6 +5847,16 @@
   {
     "source": "/zh/electric-motor/",
     "destination": "/works/electric-motor/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/eleven-dimensions",
+    "destination": "/works/eleven-dimensions/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/eleven-dimensions/",
+    "destination": "/works/eleven-dimensions/",
     "permanent": true
   },
   {
@@ -5850,6 +6140,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/flame-shader",
+    "destination": "/works/flame-shader/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/flame-shader/",
+    "destination": "/works/flame-shader/",
+    "permanent": true
+  },
+  {
     "source": "/zh/flipsmith",
     "destination": "/works/flipsmith/",
     "permanent": true
@@ -5977,6 +6277,16 @@
   {
     "source": "/zh/galerie-nocturne/",
     "destination": "/works/galerie-nocturne/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/galton-board-averages",
+    "destination": "/works/galton-board-averages/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/galton-board-averages/",
+    "destination": "/works/galton-board-averages/",
     "permanent": true
   },
   {
@@ -6200,6 +6510,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/haru-korean",
+    "destination": "/works/haru-korean/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/haru-korean/",
+    "destination": "/works/haru-korean/",
+    "permanent": true
+  },
+  {
     "source": "/zh/heart-and-blood",
     "destination": "/works/heart-and-blood/",
     "permanent": true
@@ -6207,6 +6527,16 @@
   {
     "source": "/zh/heart-and-blood/",
     "destination": "/works/heart-and-blood/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/hearth-farming-frontier",
+    "destination": "/works/hearth-farming-frontier/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/hearth-farming-frontier/",
+    "destination": "/works/hearth-farming-frontier/",
     "permanent": true
   },
   {
@@ -6360,6 +6690,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/hundred-clocks",
+    "destination": "/works/hundred-clocks/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/hundred-clocks/",
+    "destination": "/works/hundred-clocks/",
+    "permanent": true
+  },
+  {
     "source": "/zh/hundred-hanzi",
     "destination": "/works/hundred-hanzi/",
     "permanent": true
@@ -6417,6 +6757,16 @@
   {
     "source": "/zh/hypersynth-4d/",
     "destination": "/works/hypersynth-4d/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/hyperwell",
+    "destination": "/works/hyperwell/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/hyperwell/",
+    "destination": "/works/hyperwell/",
     "permanent": true
   },
   {
@@ -6487,6 +6837,16 @@
   {
     "source": "/zh/ink-echo-studio/",
     "destination": "/works/ink-echo-studio/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/ink-flow-field",
+    "destination": "/works/ink-flow-field/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/ink-flow-field/",
+    "destination": "/works/ink-flow-field/",
     "permanent": true
   },
   {
@@ -6710,6 +7070,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/lamplighters-log",
+    "destination": "/works/lamplighters-log/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/lamplighters-log/",
+    "destination": "/works/lamplighters-log/",
+    "permanent": true
+  },
+  {
     "source": "/zh/lampward",
     "destination": "/works/lampward/",
     "permanent": true
@@ -6840,6 +7210,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/life-on-a-cube",
+    "destination": "/works/life-on-a-cube/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/life-on-a-cube/",
+    "destination": "/works/life-on-a-cube/",
+    "permanent": true
+  },
+  {
     "source": "/zh/light-and-optics",
     "destination": "/works/light-and-optics/",
     "permanent": true
@@ -6907,6 +7287,16 @@
   {
     "source": "/zh/live-solar-system/",
     "destination": "/works/live-solar-system/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/logic-rhythm",
+    "destination": "/works/logic-rhythm/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/logic-rhythm/",
+    "destination": "/works/logic-rhythm/",
     "permanent": true
   },
   {
@@ -7080,6 +7470,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/micro-racers-bedroom",
+    "destination": "/works/micro-racers-bedroom/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/micro-racers-bedroom/",
+    "destination": "/works/micro-racers-bedroom/",
+    "permanent": true
+  },
+  {
     "source": "/zh/middle-world-atlas",
     "destination": "/works/middle-world-atlas/",
     "permanent": true
@@ -7247,6 +7647,16 @@
   {
     "source": "/zh/nectar-bee-garden/",
     "destination": "/works/nectar-bee-garden/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/night-drop",
+    "destination": "/works/night-drop/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/night-drop/",
+    "destination": "/works/night-drop/",
     "permanent": true
   },
   {
@@ -7420,6 +7830,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/orbit-explorer",
+    "destination": "/works/orbit-explorer/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/orbit-explorer/",
+    "destination": "/works/orbit-explorer/",
+    "permanent": true
+  },
+  {
     "source": "/zh/orbital",
     "destination": "/works/orbital/",
     "permanent": true
@@ -7507,6 +7927,16 @@
   {
     "source": "/zh/paradise-os-ui/",
     "destination": "/works/paradise-os-ui/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/particle-quo-vadis",
+    "destination": "/works/particle-quo-vadis/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/particle-quo-vadis/",
+    "destination": "/works/particle-quo-vadis/",
     "permanent": true
   },
   {
@@ -7777,6 +8207,16 @@
   {
     "source": "/zh/practice-lab/",
     "destination": "/works/practice-lab/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/procedural-dubai",
+    "destination": "/works/procedural-dubai/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/procedural-dubai/",
+    "destination": "/works/procedural-dubai/",
     "permanent": true
   },
   {
@@ -8150,6 +8590,16 @@
     "permanent": true
   },
   {
+    "source": "/zh/slide-quest",
+    "destination": "/works/slide-quest/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/slide-quest/",
+    "destination": "/works/slide-quest/",
+    "permanent": true
+  },
+  {
     "source": "/zh/snowfall-card",
     "destination": "/works/snowfall-card/",
     "permanent": true
@@ -8497,6 +8947,16 @@
   {
     "source": "/zh/terrain-rover/",
     "destination": "/works/terrain-rover/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/tesseracting",
+    "destination": "/works/tesseracting/",
+    "permanent": true
+  },
+  {
+    "source": "/zh/tesseracting/",
+    "destination": "/works/tesseracting/",
     "permanent": true
   },
   {
