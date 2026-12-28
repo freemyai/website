@@ -27,7 +27,44 @@ export function buildShareRedirects(manifest){
   return result.sort((a,b)=>a.source.localeCompare(b.source,'en'));
 }
 
-export function mergeShareRedirects(config,previous,generated){
+// Only group literal, registered aliases whose spelling is also their canonical slug.
+// Older names and custom short names must retain their explicit destinations.
+export function compactShareRedirects(exact){
+  const rules=[], groups=new Map();
+  for(const rule of exact){
+    const match=/^(\/zh)?\/([a-z0-9-]+)(\/?)$/.exec(rule.source);
+    if(!match||!slugOk(match[2])||rule.permanent!==true)throw new Error('Invalid share route');
+    const [,prefix='',slug,slash]=match;
+    const base=prefix?'/works/':'/en/works/';
+    if(rule.destination!==base+slug+'/'){
+      rules.push(rule);
+      continue;
+    }
+    const key=prefix+'/:work'+slash;
+    if(!groups.has(key))groups.set(key,{prefix,base,slash,slugs:[]});
+    groups.get(key).slugs.push(slug);
+  }
+  for(const {prefix,base,slash,slugs} of groups.values()){
+    const emit=part=>rules.push({
+      source:prefix+'/:work('+part.join('|')+')'+slash,
+      destination:base+':work/',
+      permanent:true
+    });
+    // Bound both matcher size and alternation count. Slugs cannot contain regex syntax.
+    let batch=[],length=0;
+    for(const slug of slugs){
+      if(batch.length>=48||length+slug.length>900){
+        emit(batch);
+        batch=[];length=0;
+      }
+      batch.push(slug);length+=slug.length+1;
+    }
+    if(batch.length)emit(batch);
+  }
+  return rules;
+}
+
+export function mergeShareRedirects(config,previous,generated,exact=generated){
   if(!config||!Array.isArray(config.redirects)||!Array.isArray(previous)||!Array.isArray(generated))throw new Error('Invalid redirect configuration');
   const old=new Map(previous.map(rule=>[rule.source,rule]));
   if(old.size!==previous.length)throw new Error('Duplicate managed route');
@@ -39,7 +76,7 @@ export function mergeShareRedirects(config,previous,generated){
   for(const [source,rule] of old)if(!actual.has(source)||!equal(actual.get(source),rule))throw new Error(`Managed route changed: ${source}`);
   const manual=config.redirects.filter(rule=>!old.has(rule.source));
   const manualSources=new Set(manual.map(rule=>rule.source));
-  for(const rule of generated)if(manualSources.has(rule.source))throw new Error(`Share route conflicts with existing route: ${rule.source}`);
+  for(const rule of [...exact,...generated])if(manualSources.has(rule.source))throw new Error(`Share route conflicts with existing route: ${rule.source}`);
   return {...config,redirects:[...manual,...generated]};
 }
 
@@ -66,13 +103,14 @@ export function checkShareRoutes({write=false}={}){
   const registry=JSON.parse(fs.readFileSync(path.join(root,'data','share-aliases.json'),'utf8'));
   const nextHistory=mergeShareHistory(registry,history);
   const generated=buildShareRedirects(loadCatalog().shareManifest);
-  const merged=mergeShareRedirects(config,old,generated);
+  const managed=compactShareRedirects(generated);
+  const merged=mergeShareRedirects(config,old,managed,generated);
   if(!write){
-    if(!equal(old,generated)||!equal(merged,config)||!equal(history,nextHistory))throw new Error('Share redirects or history are out of sync; run npm run share:sync');
+    if(!equal(old,managed)||!equal(merged,config)||!equal(history,nextHistory))throw new Error('Share redirects or history are out of sync; run npm run share:sync');
   }else{
     fs.mkdirSync(path.dirname(managedPath),{recursive:true});
     fs.writeFileSync(configPath,JSON.stringify(merged,null,2)+'\n');
-    fs.writeFileSync(managedPath,JSON.stringify(generated,null,2)+'\n');
+    fs.writeFileSync(managedPath,JSON.stringify(managed,null,2)+'\n');
     fs.writeFileSync(historyPath,JSON.stringify(nextHistory,null,2)+'\n');
   }
   const count=(merged.redirects?.length||0)+(merged.rewrites?.length||0)+(merged.headers?.length||0)+(merged.routes?.length||0);

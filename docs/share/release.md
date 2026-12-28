@@ -7,6 +7,12 @@ before committing; retain old and retired names so they cannot be reassigned.
 `config/share-history.json` records every alias owner; synchronization refuses
 to remove or reassign historical names and adds newly registered aliases.
 The build runs a read-only route check and never rewrites Vercel configuration.
+Grouped rules in `config/share-redirects.json` and `vercel.json` match only
+registered slugs. These rules separate languages and trailing slash variants.
+Custom and historical names with a different destination stay literal.
+Use `buildShareRedirects(loadCatalog().shareManifest)` for the full set of
+individual paths when testing a release. Check both forms of existing links,
+unknown slugs, and the first and last alternatives in each group.
 
 Run the following sequentially where builds write the same `dist` directory:
 

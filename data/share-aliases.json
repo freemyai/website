@@ -2,6 +2,150 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "feathercourt",
+      "share_slug": "feathercourt",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "backbone-rally",
+      "share_slug": "backbone-rally",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "mental-models-in-3d",
+      "share_slug": "mental-models-in-3d",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "physics-interactive-lab",
+      "share_slug": "physics-interactive-lab",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "mycelium-first-bloom",
+      "share_slug": "mycelium-first-bloom",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "flux-living-canvas",
+      "share_slug": "flux-living-canvas",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "zoo-kajillionaire",
+      "share_slug": "zoo-kajillionaire",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "candlelight-vigil",
+      "share_slug": "candlelight-vigil",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "droste-lab",
+      "share_slug": "droste-lab",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "webcad",
+      "share_slug": "webcad",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "fowl-mily-feud",
+      "share_slug": "fowl-mily-feud",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "visual-explainers",
+      "share_slug": "visual-explainers",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "voronoi-cells",
+      "share_slug": "voronoi-cells",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "marble-descent",
+      "share_slug": "marble-descent",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "crswrd",
+      "share_slug": "crswrd",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "mix-it-up-colors",
+      "share_slug": "mix-it-up-colors",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "charlie-road",
+      "share_slug": "charlie-road",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "flood-risk-explorer",
+      "share_slug": "flood-risk-explorer",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "getaway-city",
+      "share_slug": "getaway-city",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "santa-sleigh-rush",
+      "share_slug": "santa-sleigh-rush",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "sorting-in-motion",
+      "share_slug": "sorting-in-motion",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "odd-sock",
+      "share_slug": "odd-sock",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "metaballs-studio",
+      "share_slug": "metaballs-studio",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "foal-rescue-meadow",
+      "share_slug": "foal-rescue-meadow",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "paper-shadowbox",
       "share_slug": "paper-shadowbox",
       "previous_slugs": [],
