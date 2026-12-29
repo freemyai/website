@@ -2,6 +2,168 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "planets-overhead",
+      "share_slug": "planets-overhead",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "dusk-delivery",
+      "share_slug": "dusk-delivery",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "xm5-flight-school",
+      "share_slug": "xm5-flight-school",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "wavemind",
+      "share_slug": "wavemind",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "keyhole-coast",
+      "share_slug": "keyhole-coast",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "who-gets-the-bus",
+      "share_slug": "who-gets-the-bus",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "horizon-base",
+      "share_slug": "horizon-base",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "rocket-atlas",
+      "share_slug": "rocket-atlas",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "dusk-run",
+      "share_slug": "dusk-run",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "halftone-cloud",
+      "share_slug": "halftone-cloud",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "packet-courier",
+      "share_slug": "packet-courier",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "geoquest-map",
+      "share_slug": "geoquest-map",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "cube-solver-wasm",
+      "share_slug": "cube-solver-wasm",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "football-frenzy",
+      "share_slug": "football-frenzy",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "cosmic-chronometer",
+      "share_slug": "cosmic-chronometer",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "fin-and-fry",
+      "share_slug": "fin-and-fry",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "hexbin-towers",
+      "share_slug": "hexbin-towers",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "memory-allocation",
+      "share_slug": "memory-allocation",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "rebel-reef",
+      "share_slug": "rebel-reef",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "sql-boss-battle",
+      "share_slug": "sql-boss-battle",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "castle-kaboom",
+      "share_slug": "castle-kaboom",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "paleheart",
+      "share_slug": "paleheart",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "ruck-in-a-rug",
+      "share_slug": "ruck-in-a-rug",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "periodic-miner",
+      "share_slug": "periodic-miner",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "thwackalypse",
+      "share_slug": "thwackalypse",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "symula",
+      "share_slug": "symula",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "dont-fall-mountain",
+      "share_slug": "dont-fall-mountain",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "feathercourt",
       "share_slug": "feathercourt",
       "previous_slugs": [],

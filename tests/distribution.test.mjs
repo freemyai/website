@@ -10,6 +10,14 @@ import { detail, collectionPage, explore } from '../src/pages.mjs';
 import { campaignPlacement, createTracker } from '../assets/analytics.mjs';
 
 const c=loadCatalog(), pages=buildPageManifest(c);
+test('RSS readers preserve punctuation and literal entity text in artwork titles',()=>{
+  const work=c.gallery.find(w=>w.verification?.level==='interaction_tested'&&w.verification.availability==='available');
+  const title=`Don't Fall & "Roll" <again> &#39;`;
+  const xml=renderFeed('en',{gallery:[{...work,added_at:'2026-12-30',locales:{en:{...work.locales.en,title}}}]});
+  assert.equal(XMLValidator.validate(xml),true);
+  assert.equal(new XMLParser().parse(xml).rss.channel.item.title,title);
+});
+
 for(const lang of ['en','zh']){
   const prefix=lang==='en'?'/en':'';
   test(lang+' RSS has stable IDs, correct localized URLs and verified works only',()=>{

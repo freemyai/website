@@ -1,6 +1,9 @@
-import { escapeHtml as xml } from './catalog.mjs';
+import { escapeHtml } from './catalog.mjs';
 import { urlFor, creatorName } from './i18n.mjs';
 import { siteUrl } from './site-config.mjs';
+
+// Some RSS readers decode only the five predefined XML entities.
+const xml=value=>escapeHtml(value).replaceAll('&#39;', '&apos;');
 
 export function feedPath(lang){return lang==='zh'?'/zh/feed.xml':'/feed.xml';}
 
