@@ -2,6 +2,126 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "any-night-planetarium",
+      "share_slug": "any-night-planetarium",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "shutterpine",
+      "share_slug": "shutterpine",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "motion-primer",
+      "share_slug": "motion-primer",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "bernal-xray-camera",
+      "share_slug": "bernal-xray-camera",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "going-cuckoo",
+      "share_slug": "going-cuckoo",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "cie-color-lab",
+      "share_slug": "cie-color-lab",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "new-year-express",
+      "share_slug": "new-year-express",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "into-the-glow",
+      "share_slug": "into-the-glow",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "accurate-map",
+      "share_slug": "accurate-map",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "reading-room-library",
+      "share_slug": "reading-room-library",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "applebee-acres",
+      "share_slug": "applebee-acres",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "what-year-daily",
+      "share_slug": "what-year-daily",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "circuit-siege",
+      "share_slug": "circuit-siege",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "handscombe-triangle",
+      "share_slug": "handscombe-triangle",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "sunflower-quest",
+      "share_slug": "sunflower-quest",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "one-slice-any-tilt",
+      "share_slug": "one-slice-any-tilt",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "one-letter-ladder",
+      "share_slug": "one-letter-ladder",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "turtlequest-maze",
+      "share_slug": "turtlequest-maze",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "tfidf-dictionary",
+      "share_slug": "tfidf-dictionary",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "sleep-tight-lamp",
+      "share_slug": "sleep-tight-lamp",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "buscador-de-palabras",
       "share_slug": "buscador-de-palabras",
       "previous_slugs": [],
