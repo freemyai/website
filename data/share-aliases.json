@@ -2,6 +2,24 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "buscador-de-palabras",
+      "share_slug": "buscador-de-palabras",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "which-invoices",
+      "share_slug": "which-invoices",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
+      "work_id": "winter-workdays-2027",
+      "share_slug": "winter-workdays-2027",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "planets-overhead",
       "share_slug": "planets-overhead",
       "previous_slugs": [],
