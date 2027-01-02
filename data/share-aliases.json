@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "work_id": "twinpet",
+      "share_slug": "twinpet",
+      "previous_slugs": [],
+      "state": "active"
+    },
+    {
       "work_id": "any-night-planetarium",
       "share_slug": "any-night-planetarium",
       "previous_slugs": [],
